@@ -1,0 +1,5337 @@
+[
+ {
+  "id": "al-hvarizmi",
+  "name": "Al-Hvárizmi",
+  "sortName": "Al-Hvárizmi",
+  "fields": [
+   "matematika",
+   "csillagaszat"
+  ],
+  "specialties": [
+   "Algebra",
+   "Algoritmusok"
+  ],
+  "countries": [
+   "Perzsia (Abbászida Kalifátus)"
+  ],
+  "born": "780",
+  "died": "850",
+  "approx": true,
+  "bio": "Perzsa matematikus, csillagász és földrajztudós, a bagdadi Bölcsesség Házának tudósa. Az „al-dzsabr” szót tartalmazó műve adta az algebra nevét, a nevéből ered az „algoritmus” szó. Segített elterjeszteni a hindu számjegyeket és a tízes számrendszert.",
+  "discoveries": [
+   "Az algebra rendszerezése",
+   "A hindu számjegyek és a helyiértékes számírás terjesztése"
+  ],
+  "works": [
+   "Al-kitáb al-mukhtaszar fí hiszáb al-dzsabr va-l-mukábala"
+  ],
+  "aliases": [
+   "Al-Khwarizmi",
+   "Khwarizmi"
+  ],
+  "image":"https://upload.wikimedia.org/wikipedia/commons/7/7d/Madrid_-_Ciudad_Universitaria%2C_Monumento_a_Muhammad_al-Juarismi_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+ },
+ {
+  "id": "andre-marie-ampere",
+  "legacyId": "67b5e883ac33cd0a30bffc0c",
+  "name": "André-Marie Ampère",
+  "sortName": "Ampère",
+  "fields": [
+   "fizika",
+   "matematika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1775-01-20",
+  "died": "1836-06-10",
+  "image": "uploads/tudos_1739975630962.jpg",
+  "bio": "Francia fizikus és matematikus, az elektrodinamika megalapítója. Ørsted felfedezése után pár hét alatt leírta az áramvezetők közötti mágneses erőhatást, és megfogalmazta az áram és a mágneses tér kapcsolatát. Az áramerősség mértékegysége, az amper az ő nevét viseli.",
+  "discoveries": [
+   "Elektrodinamika alapjai",
+   "Ampère törvényei"
+  ],
+  "works": [
+   "Mémoire sur la théorie mathématique des phénomènes électrodynamiques"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "mary-anning",
+  "name": "Mary Anning",
+  "sortName": "Anning",
+  "fields": [
+   "foldtudomanyok",
+   "biologia"
+  ],
+  "specialties": [
+   "Paleontológia"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1799-05-21",
+  "died": "1847-03-09",
+  "bio": "Angol fosszíliagyűjtő és őslénykutató. A dél-angliai Lyme Regis kövületekben gazdag partjain több fontos leletet tárt fel, köztük ichthyosaurus- és plezioszaurusz-csontvázakat. Nőként és a munkásosztályból származva a korabeli tudományos közösségből kirekesztették; ma a paleontológia úttörőjeként tisztelik.",
+  "discoveries": [
+   "Ichthyosaurus-csontvázak feltárása",
+   "Az első teljes plezioszaurusz-csontváz"
+  ],
+  "works": [],
+  "aliases": []
+ },
+ {
+  "id": "archimedesz",
+  "legacyId": "67b5e883ac33cd0a30bffc0e",
+  "name": "Archimédész",
+  "sortName": "Archimédész",
+  "fields": [
+   "matematika",
+   "fizika",
+   "mernoki"
+  ],
+  "specialties": [],
+  "countries": [
+   "Ókori Görögország"
+  ],
+  "born": "-0287",
+  "died": "-0212",
+  "approx": true,
+  "image": "uploads/tudos_1739975589033.jpg",
+  "bio": "Szürakuszai görög matematikus, fizikus és mérnök. Megfogalmazta a felhajtóerő törvényét, kiszámította a gömb felszínét és térfogatát, közelítette a pi értékét, és leírta az emelő törvényét. Szürakuszai római ostroma közben halt meg.",
+  "discoveries": [
+   "Felhajtóerő törvénye",
+   "Csavarorsó (Archimédész-csavar)"
+  ],
+  "works": [
+   "A kör méreteiről",
+   "A spirálokról"
+  ],
+  "aliases": [
+   "Archimedes"
+  ]
+ },
+ {
+  "id": "arisztotelesz",
+  "name": "Arisztotelész",
+  "sortName": "Arisztotelész",
+  "fields": [
+   "filozofia",
+   "biologia"
+  ],
+  "specialties": [
+   "Logika",
+   "Zoológia",
+   "Fizika"
+  ],
+  "countries": [
+   "Ókori Görögország"
+  ],
+  "born": "-0384",
+  "died": "-0322",
+  "bio": "Ókori görög filozófus, Platón tanítványa és Nagy Sándor nevelője. Az első nagy rendszerező: megalapozta a formális logikát, a zoológiát és a biológiai osztályozást, és a fizika, az etika és a retorika terén is nagy hatást gyakorolt. Gondolatai évszázadokig meghatározták a nyugati és az iszlám tudományt.",
+  "discoveries": [
+   "A formális logika (szillogizmus) megalapozása",
+   "A biológiai osztályozás első rendszere",
+   "Természetfilozófia, etika és retorika"
+  ],
+  "works": [
+   "Organon",
+   "Fizika",
+   "Az állatok története"
+  ],
+  "aliases": [
+   "Aristotle"
+  ],
+  "image":"https://upload.wikimedia.org/wikipedia/commons/a/a4/Aristoteles_Louvre.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+ },
+ {
+  "id": "amedeo-avogadro",
+  "name": "Amedeo Avogadro",
+  "sortName": "Avogadro",
+  "fields": [
+   "kemia",
+   "fizika"
+  ],
+  "specialties": [
+   "Gázok",
+   "Molekulák"
+  ],
+  "countries": [
+   "Olaszország"
+  ],
+  "born": "1776-08-09",
+  "died": "1856-07-09",
+  "bio": "Olasz fizikus és kémikus. 1811-ben kimondta, hogy azonos hőmérsékleten és nyomáson az azonos térfogatú gázokban azonos számú molekula van (Avogadro-törvény), és megkülönböztette az atomot a molekulától. Munkáját életében alig ismerték el; az Avogadro-szám az ő nevét viseli.",
+  "discoveries": [
+   "Avogadro-törvény",
+   "Az atom és a molekula megkülönböztetése"
+  ],
+  "works": [
+   "Essai d'une manière de déterminer les masses relatives des molécules élémentaires des corps (1811)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "charles-babbage",
+  "legacyId": "67b5ec76ac33cd0a30bffc31",
+  "name": "Charles Babbage",
+  "sortName": "Babbage",
+  "fields": [
+   "matematika",
+   "informatika"
+  ],
+  "specialties": [
+   "Számítástechnika"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1791-12-26",
+  "died": "1871-10-18",
+  "image": "uploads/tudos_1739996234875.jpg",
+  "bio": "Brit matematikus és mérnök, aki megtervezte az első általános célú, programozható gép, az Analitikai gép koncepcióját. Gépeit életében nem fejezték be, de a Differenciagép 2. számú tervei alapján 1991-ben megépített példány hibátlanul működött.",
+  "discoveries": [
+   "Analitikai gép",
+   "Diferenciálgép"
+  ],
+  "works": [
+   "On the Economy of Machinery and Manufactures"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "zoltan-bay",
+  "name": "Zoltán Bay",
+  "sortName": "Bay",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Radar",
+   "Elektronika",
+   "Metrológia"
+  ],
+  "countries": [
+   "Magyarország",
+   "Egyesült Államok"
+  ],
+  "born": "1900-07-24",
+  "died": "1992-10-04",
+  "bio": "Magyar fizikus. 1946-ban kutatócsoportjával az amerikaiakkal egy időben radarvisszhangot kapott a Holdról, ami a radarcsillagászat kezdetét jelentette. Később az Egyesült Államokban a hosszúságmérték fénysebességgel való definiálásának előkészítésén dolgozott. Szegeden és Budapesten tanított.",
+  "discoveries": [
+   "Hold-radar kísérlet (1946)",
+   "Elektronsokszorozó fejlesztése",
+   "A fénysebességen alapuló hosszúság-definíció előkészítése"
+  ],
+  "works": [],
+  "aliases": [
+   "Bay Zoltán"
+  ]
+ },
+ {
+  "id": "henri-becquerel",
+  "legacyId": "67b5ec76ac33cd0a30bffc32",
+  "name": "Henri Becquerel",
+  "sortName": "Becquerel",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1852-12-15",
+  "died": "1908-08-25",
+  "image": "uploads/tudos_1739996342374.jpg",
+  "bio": "Francia fizikus. 1896-ban felfedezte a radioaktivitást, amikor észrevette, hogy az uránsók sötétben is megfeketítik a fényképlemezt. Felfedezéséért 1903-ban Pierre és Marie Curie-vel megosztva kapott fizikai Nobel-díjat; a radioaktív bomlás SI-mértékegysége a becquerel.",
+  "discoveries": [
+   "Radioaktivitás felfedezése"
+  ],
+  "works": [
+   "Recherches sur une Propriété Nouvelle de la Matière"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gyorgy-bekesy",
+  "name": "György Békésy",
+  "sortName": "Békésy",
+  "fields": [
+   "fizika",
+   "orvostudomany"
+  ],
+  "specialties": [
+   "Biofizika",
+   "Hallásfiziológia"
+  ],
+  "countries": [
+   "Magyarország",
+   "Egyesült Államok"
+  ],
+  "born": "1899-06-03",
+  "died": "1972-06-13",
+  "bio": "Magyar fizikus és biofizikus. Megmutatta, hogy a hangok a belső fül csigájában haladóhullámokat keltenek, amelyek maximumának helye a hang frekvenciáját kódolja; ezért 1961-ben orvosi-élettani Nobel-díjat kapott. Kutatásait a magyar Posta kísérleti laboratóriumában kezdte.",
+  "discoveries": [
+   "A belső fül csigájában terjedő haladóhullámok",
+   "A hallás helyelmélete"
+  ],
+  "works": [
+   "Experiments in Hearing (1960)"
+  ],
+  "aliases": [
+   "Békésy György",
+   "Georg von Békésy"
+  ]
+ },
+ {
+  "id": "jocelyn-bell-burnell",
+  "name": "Jocelyn Bell Burnell",
+  "sortName": "Bell Burnell",
+  "fields": [
+   "csillagaszat"
+  ],
+  "specialties": [
+   "Rádiócsillagászat",
+   "Pulzárok"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1943-07-15",
+  "died": null,
+  "bio": "Észak-ír csillagász. Doktoranduszként 1967-ben rádióteleszkóp-adatokban szabályos jelsorozatot fedezett fel; ezek voltak az első azonosított pulzárok (gyorsan forgó neutroncsillagok). A felfedezésért témavezetője kapott Nobel-díjat. Később egy tudományos díj pénzjutalmát fizikus ösztöndíjakra fordította.",
+  "discoveries": [
+   "Az első pulzárok felfedezése (1967)"
+  ],
+  "works": [
+   "Observation of a Rapidly Pulsating Radio Source (1968)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "tim-berners-lee",
+  "name": "Tim Berners-Lee",
+  "sortName": "Berners-Lee",
+  "fields": [
+   "informatika"
+  ],
+  "specialties": [
+   "Világháló",
+   "Hálózatok"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1955-06-08",
+  "died": null,
+  "bio": "Brit számítástechnikus. 1989–91-ben a CERN-ben megalkotta a World Wide Webet: a HTTP-t, a HTML-t, valamint az első böngészőt és webszervert. Találmányát nem szabadalmaztatta, hanem szabadon hozzáférhetővé tette, később megalapította a World Wide Web Consortiumot.",
+  "discoveries": [
+   "A World Wide Web (1989–91)",
+   "HTTP, HTML, az első webböngésző és webszerver"
+  ],
+  "works": [
+   "Information Management: A Proposal (1989)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "daniel-bernoulli",
+  "legacyId": "67b9a40cd8fc8e84bd0293bd",
+  "name": "Daniel Bernoulli",
+  "sortName": "Bernoulli",
+  "fields": [
+   "fizika",
+   "matematika",
+   "orvostudomany"
+  ],
+  "specialties": [],
+  "countries": [
+   "Svájc"
+  ],
+  "born": "1700-02-08",
+  "died": "1782-03-17",
+  "image": "uploads/tudos_1740219404958.jpg",
+  "bio": "Svájci matematikus és fizikus. 1738-as „Hydrodynamica” című művében megfogalmazta a folyadékok és gázok áramlását leíró Bernoulli-elvet (az áramlási sebesség növekedésével a nyomás csökken), és a gázok kinetikus elméletének előfutára volt.",
+  "discoveries": [
+   "Bernoulli-egyenlet",
+   "Hidrodinamika alapelvei"
+  ],
+  "works": [
+   "Hydrodynamica (1738)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "hans-albrecht-bethe",
+  "legacyId": "67b8a8405d46ce61c609114d",
+  "name": "Hans Albrecht Bethe",
+  "sortName": "Bethe",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország",
+   "Egyesült Államok"
+  ],
+  "born": "1906-07-02",
+  "died": "2005-03-06",
+  "image": "uploads/tudos_1740154944779.jpg",
+  "bio": "Német–amerikai fizikus. 1938-ban kimutatta, hogy a csillagok energiáját magfúziós folyamatok adják (proton–proton lánc és CNO-ciklus), amiért 1967-ben Nobel-díjat kapott. A Manhattan-terv elméleti osztályát vezette.",
+  "discoveries": [
+   "Csillagok nukleáris fúziójának magyarázata"
+  ],
+  "works": [
+   "Energy Production in Stars (1939)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "xavier-bichat",
+  "legacyId": "67b65246ac33cd0a30bffcdb",
+  "name": "Xavier Bichat",
+  "sortName": "Bichat",
+  "fields": [
+   "orvostudomany"
+  ],
+  "specialties": [
+   "Anatómia"
+  ],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1771-11-14",
+  "died": "1802-07-22",
+  "image": "uploads/tudos_1740138377654.jpg",
+  "bio": "Francia anatómus és fiziológus, a modern szövettan előfutára. Megmutatta, hogy a szervek különböző szövetekből épülnek fel, és a betegségek e szövetek károsodásaiként értelmezhetők. 30 évesen hunyt el.",
+  "discoveries": [
+   "Szövetelmélet az orvostudományban"
+  ],
+  "works": [
+   "Anatomie générale"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "niels-bohr",
+  "legacyId": "67b5ec76ac33cd0a30bffc33",
+  "name": "Niels Bohr",
+  "sortName": "Bohr",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Dánia"
+  ],
+  "born": "1885-10-07",
+  "died": "1962-11-18",
+  "image": "uploads/tudos_1739996676641.jpg",
+  "bio": "Dán fizikus. 1913-ban megalkotta az atom kvantált energiaszintekre épülő modelljét, amely a hidrogén színképét magyarázta. A kvantummechanika koppenhágai értelmezésének egyik fő alakja, a komplementaritás elvének megfogalmazója. 1922-ben kapott fizikai Nobel-díjat.",
+  "discoveries": [
+   "Bohr-féle atommodell",
+   "Kvantummechanika alapjai"
+  ],
+  "works": [
+   "On the Constitution of Atoms and Molecules"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ludwig-boltzmann",
+  "legacyId": "67b5ec76ac33cd0a30bffc34",
+  "name": "Ludwig Boltzmann",
+  "sortName": "Boltzmann",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Ausztria"
+  ],
+  "born": "1844-02-20",
+  "died": "1906-09-05",
+  "image": "uploads/tudos_1739996628076.jpg",
+  "bio": "Osztrák fizikus, a statisztikus mechanika egyik megalapítója. Az entrópiát a mikroállapotok számával kapcsolta össze (S = k·ln W), és a gázok viselkedését a molekulák mozgásából vezette le. Atomelméletét kortársai közül sokan elutasították.",
+  "discoveries": [
+   "Boltzmann-állandó",
+   "Statisztikus mechanika"
+  ],
+  "works": [
+   "Lectures on Gas Theory"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "janos-bolyai",
+  "name": "János Bolyai",
+  "sortName": "Bolyai",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Geometria"
+  ],
+  "countries": [
+   "Magyarország"
+  ],
+  "born": "1802-12-15",
+  "died": "1860-01-27",
+  "bio": "Erdélyi magyar matematikus, Kolozsváron született. Gaussól és Lobacsevszkijtől függetlenül felfedezte a nem-euklideszi (hiperbolikus) geometriát, amelyet apja, Bolyai Farkas könyvének függelékében (Appendix, 1832) tett közzé. Életében nem kapott elismerést, de felfedezése megnyitotta az utat a modern geometria és a relativitáselmélet előtt.",
+  "discoveries": [
+   "Nem-euklideszi (hiperbolikus) geometria",
+   "Az abszolút geometria elmélete"
+  ],
+  "works": [
+   "Appendix – Scientiam spatii absolute veram exhibens (1832)"
+  ],
+  "aliases": [
+   "Bolyai János"
+  ]
+ },
+ {
+  "id": "max-born",
+  "legacyId": "67b8fefa5d46ce61c6091184",
+  "name": "Max Born",
+  "sortName": "Born",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1882-12-11",
+  "died": "1970-01-05",
+  "image": "uploads/tudos_1740178795818.jpg",
+  "bio": "Német fizikus. A kvantummechanika egyik megalapítója: a hullámfüggvény valószínűségi értelmezését adta, amiért 1954-ben Nobel-díjat kapott. Heisenberg és Jordan munkatársaként részt vett a mátrixmechanika kidolgozásában.",
+  "discoveries": [
+   "Kvantummechanika matematikai alapjai"
+  ],
+  "works": [
+   "Atomic Physics"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "satyendra-nath-bose",
+  "name": "Satyendra Nath Bose",
+  "sortName": "Bose",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Kvantummechanika",
+   "Statisztikus mechanika"
+  ],
+  "countries": [
+   "India"
+  ],
+  "born": "1894-01-01",
+  "died": "1974-02-04",
+  "bio": "Indiai fizikus. 1924-ben levezette a fotonok statisztikáját; Einstein felismerte jelentőségét és kiterjesztette (Bose–Einstein-statisztika). A bozon részecsketípus az ő nevét viseli; a Bose–Einstein-kondenzátumot csak 1995-ben állították elő kísérletileg.",
+  "discoveries": [
+   "Bose–Einstein-statisztika",
+   "A bozon fogalma"
+  ],
+  "works": [
+   "Plancks Gesetz und Lichtquantenhypothese (1924)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "robert-boyle",
+  "legacyId": "67b5ec76ac33cd0a30bffc35",
+  "name": "Robert Boyle",
+  "sortName": "Boyle",
+  "fields": [
+   "kemia",
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Írország"
+  ],
+  "born": "1627-01-25",
+  "died": "1691-12-31",
+  "image": "uploads/tudos_1739996731536.jpg",
+  "bio": "Ír természettudós, a modern kémia úttörője. A Boyle-törvény szerint állandó hőmérsékleten a gáz nyomása és térfogata fordítottan arányos. „A kételkedő kémikus” című művében szakított az alkímiai hagyománnyal, és a kísérleti módszert hirdette.",
+  "discoveries": [
+   "Boyle-törvény",
+   "Gázok viselkedésének tanulmányozása"
+  ],
+  "works": [
+   "The Sceptical Chymist"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "william-henry-bragg",
+  "legacyId": "67b5ec76ac33cd0a30bffc37",
+  "name": "William Henry Bragg",
+  "sortName": "Bragg",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1862-07-02",
+  "died": "1942-03-12",
+  "image": "uploads/tudos_1739996914162.jpg",
+  "bio": "Brit fizikus. Fiával, W. L. Bragg-gel kidolgozta a röntgensugarak kristályokon való elhajlásának elemzését, amellyel meghatározható a kristályok atomi szerkezete. Munkájukért 1915-ben közösen kaptak fizikai Nobel-díjat.",
+  "discoveries": [
+   "Röntgenkrisztallográfia",
+   "Bragg-törvény"
+  ],
+  "works": [
+   "X-rays and Crystal Structure"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "william-lawrence-bragg",
+  "legacyId": "67b5ec76ac33cd0a30bffc38",
+  "name": "William Lawrence Bragg",
+  "sortName": "Bragg",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Ausztrália"
+  ],
+  "born": "1890-03-31",
+  "died": "1971-07-01",
+  "image": "uploads/tudos_1739996998601.jpg",
+  "bio": "Ausztráliában született brit fizikus. Apjával megalkotta a Bragg-törvényt, majd a röntgenkrisztallográfia módszerét fejlesztette tovább fehérjék szerkezetének vizsgálatáig. 25 évesen kapott Nobel-díjat, és máig ő a legfiatalabb fizikai Nobel-díjas.",
+  "discoveries": [
+   "Röntgenkrisztallográfia",
+   "Kristályszerkezet elemzés"
+  ],
+  "works": [
+   "The Crystalline State"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "tycho-brahe",
+  "legacyId": "67b5ec76ac33cd0a30bffc36",
+  "name": "Tycho Brahe",
+  "sortName": "Brahe",
+  "fields": [
+   "csillagaszat"
+  ],
+  "specialties": [],
+  "countries": [
+   "Dánia"
+  ],
+  "born": "1546-12-14",
+  "died": "1601-10-24",
+  "image": "uploads/tudos_1739996184320.jpg",
+  "bio": "Dán csillagász, a távcső előtti kor legpontosabb megfigyelője. Évtizedeken át mérte a bolygók és csillagok helyzetét; az 1572-es szupernóva megfigyelése cáfolta az égi szféra változatlanságáról szóló tant. Adataiból Kepler vezette le a bolygómozgás törvényeit.",
+  "discoveries": [
+   "Pontos bolygópálya-megfigyelések",
+   "Tycho-rendszer"
+  ],
+  "works": [
+   "De Nova Stella"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "louis-de-broglie",
+  "legacyId": "67b5ec76ac33cd0a30bffc39",
+  "name": "Louis de Broglie",
+  "sortName": "Broglie",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1892-08-15",
+  "died": "1987-03-19",
+  "image": "uploads/tudos_1739996585033.jpg",
+  "bio": "Francia fizikus. 1924-es doktori értekezésében felvetette, hogy az anyagi részecskéknek is vannak hullámtulajdonságaik, amit később elektronokkal kísérletileg igazoltak. 1929-ben kapott fizikai Nobel-díjat.",
+  "discoveries": [
+   "Hullám-részecske kettősség",
+   "De Broglie-hullámhossz"
+  ],
+  "works": [
+   "Recherches sur la théorie des quanta"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "robert-bunsen",
+  "legacyId": "67b5ec76ac33cd0a30bffc3a",
+  "name": "Robert Bunsen",
+  "sortName": "Bunsen",
+  "fields": [
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1811-03-31",
+  "died": "1899-08-16",
+  "image": "uploads/tudos_1739996807838.jpg",
+  "bio": "Német vegyész, akinek nevét a tiszta, színtelen lángot adó Bunsen-égő viseli. Kirchhoff-fal kidolgozta a színképelemzést, amellyel új elemeket (cézium, rubídium) fedeztek fel, és amellyel a Nap összetételét is vizsgálni lehetett.",
+  "discoveries": [
+   "Bunsen-égő",
+   "Spektroszkópia"
+  ],
+  "works": [
+   "Gasometry: The Chemistry of Gases"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "georg-cantor",
+  "name": "Georg Cantor",
+  "sortName": "Cantor",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Halmazelmélet"
+  ],
+  "countries": [
+   "Oroszország",
+   "Németország"
+  ],
+  "born": "1845-03-03",
+  "died": "1918-01-06",
+  "bio": "Oroszországban született német matematikus, a halmazelmélet megalapítója. Megmutatta, hogy a végtelen különböző „nagyságú” lehet: a valós számok halmaza számosságra nagyobb, mint a természetes számoké. Elmélete kezdetben heves ellenállást váltott ki, ma a modern matematika alapja.",
+  "discoveries": [
+   "Halmazelmélet",
+   "Transzfinit számok",
+   "Cantor-féle átlós eljárás",
+   "Kontinuumhipotézis"
+  ],
+  "works": [
+   "Beiträge zur Begründung der transfiniten Mengenlehre (1895–97)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "nicolas-leonard-sadi-carnot",
+  "legacyId": "67b866111cf60455b4cbe530",
+  "name": "Nicolas Léonard Sadi Carnot",
+  "sortName": "Carnot",
+  "fields": [
+   "matematika",
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1791-06-01",
+  "died": "1832-08-24",
+  "image": "uploads/tudos_1740138001292.jpg",
+  "bio": "Francia mérnök és fizikus, a termodinamika megalapítója. 1824-ben leírta a hőerőgépek ideális körfolyamatát (Carnot-ciklus), és megmutatta, hogy a hatásfokot a hőmérséklet-különbség korlátozza. Munkája nyomán fogalmazták meg a termodinamika második főtételét.",
+  "discoveries": [
+   "Carnot-körfolyamat",
+   "termodinamika második főtételének alapjai"
+  ],
+  "works": [
+   "Réflexions sur la puissance motrice du feu (1824)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rachel-carson",
+  "legacyId": "67b644e0ac33cd0a30bffc62",
+  "name": "Rachel Carson",
+  "sortName": "Carson",
+  "fields": [
+   "biologia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1907-05-27",
+  "died": "1964-04-14",
+  "image": "uploads/tudos_1740148756767.jpg",
+  "bio": "Amerikai tengerbiológus és író. Az 1962-ben megjelent „Néma tavasz” a vegyi növényvédő szerek, különösen a DDT környezeti hatásaira hívta fel a figyelmet, és a modern környezetvédelmi mozgalom egyik elindítója lett.",
+  "discoveries": [
+   "Ökológiai veszélyek felismerése",
+   "DDT és egyéb peszticidek hatásainak feltárása"
+  ],
+  "works": [
+   "Silent Spring"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "augustin-louis-cauchy",
+  "name": "Augustin-Louis Cauchy",
+  "sortName": "Cauchy",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Analízis",
+   "Komplex függvénytan"
+  ],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1789-08-21",
+  "died": "1857-05-23",
+  "bio": "Francia matematikus, aki szigorú alapokra helyezte az analízist: pontosan definiálta a határértéket, a folytonosságot és a sorok konvergenciáját. A komplex függvénytan (Cauchy-integráltétel) megalapítója. Több mint 700 cikket publikált, nevét számos tétel és fogalom őrzi.",
+  "discoveries": [
+   "Az analízis szigorú megalapozása (határérték, folytonosság)",
+   "Cauchy-integráltétel",
+   "Cauchy-sorozatok",
+   "Cauchy–Riemann-egyenletek"
+  ],
+  "works": [
+   "Cours d'analyse (1821)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "henry-cavendish",
+  "legacyId": "67b644e0ac33cd0a30bffc63",
+  "name": "Henry Cavendish",
+  "sortName": "Cavendish",
+  "fields": [
+   "kemia",
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1731-10-10",
+  "died": "1810-02-24",
+  "image": "uploads/tudos_1740148859195.jpg",
+  "bio": "Brit fizikus és kémikus, visszahúzódó természetű, kiváló kísérletező. Izolálta a hidrogént, és 1798-ban torziós ingával megmérte a Föld sűrűségét, ami közvetve a gravitációs állandó meghatározását is jelentette.",
+  "discoveries": [
+   "Hidrogén izolálása",
+   "Föld tömegének és sűrűségének meghatározása"
+  ],
+  "works": [
+   "Experiments on Air"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "james-chadwick",
+  "legacyId": "67b644e0ac33cd0a30bffc64",
+  "name": "James Chadwick",
+  "sortName": "Chadwick",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1891-10-20",
+  "died": "1974-07-24",
+  "image": "uploads/tudos_1740148908453.jpg",
+  "bio": "Brit fizikus. 1932-ben felfedezte a neutront, amiért 1935-ben Nobel-díjat kapott. A semleges részecske kulcsfontosságú volt az atommag szerkezetének megértésében és a maghasadás felfedezésében.",
+  "discoveries": [
+   "Neutron felfedezése"
+  ],
+  "works": [
+   "Possible Existence of a Neutron"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "subrahmanyan-chandrasekhar",
+  "name": "Subrahmanyan Chandrasekhar",
+  "sortName": "Chandrasekhar",
+  "fields": [
+   "csillagaszat",
+   "fizika"
+  ],
+  "specialties": [
+   "Asztrofizika",
+   "Csillagfejlődés"
+  ],
+  "countries": [
+   "India",
+   "Egyesült Államok"
+  ],
+  "born": "1910-10-19",
+  "died": "1995-08-21",
+  "bio": "Indiai származású amerikai asztrofizikus. Kiszámította, hogy a fehér törpe csillagok tömege legfeljebb kb. 1,4 naptömeg lehet (Chandrasekhar-határ); efölött a csillag neutroncsillaggá vagy fekete lyukká omlik össze. 1983-ban kapott Nobel-díjat, a NASA Chandra röntgentávcsövét is róla nevezték el.",
+  "discoveries": [
+   "Chandrasekhar-határ (kb. 1,4 naptömeg)",
+   "A csillagok szerkezetének és fejlődésének elmélete"
+  ],
+  "works": [
+   "An Introduction to the Study of Stellar Structure (1939)",
+   "The Mathematical Theory of Black Holes (1983)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jacques-charles",
+  "legacyId": "67b644e0ac33cd0a30bffc65",
+  "name": "Jacques Charles",
+  "sortName": "Charles",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1746-11-12",
+  "died": "1823-04-07",
+  "image": "uploads/tudos_1740148941637.jpg",
+  "bio": "Francia fizikus és feltaláló. Felismerte a gázok térfogata és hőmérséklete közti összefüggést (Charles-törvény), amelyet Gay-Lussac publikált. 1783-ban hidrogénnel töltött léggömbbel emelkedett a magasba.",
+  "discoveries": [
+   "Charles-törvény"
+  ],
+  "works": [],
+  "aliases": []
+ },
+ {
+  "id": "charles-augustin-de-coulomb",
+  "name": "Charles-Augustin de Coulomb",
+  "sortName": "Coulomb",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Elektrosztatika",
+   "Mágnesesség"
+  ],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1736-06-14",
+  "died": "1806-08-23",
+  "bio": "Francia fizikus. Torziós mérleggel mérte az elektromos töltések közötti erőt, és 1785-ben megfogalmazta a róla elnevezett törvényt, amely szerint az erő a töltések szorzatával egyenesen, a távolság négyzetével fordítottan arányos. A töltés SI-egysége a coulomb.",
+  "discoveries": [
+   "Coulomb-törvény",
+   "A súrlódás törvényei"
+  ],
+  "works": [
+   "Premier mémoire sur l'électricité et le magnétisme (1785)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "francis-crick",
+  "name": "Francis Crick",
+  "sortName": "Crick",
+  "fields": [
+   "biologia"
+  ],
+  "specialties": [
+   "Molekuláris biológia",
+   "Idegtudomány"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1916-06-08",
+  "died": "2004-07-28",
+  "bio": "Brit molekuláris biológus. James Watsonnal 1953-ban javasolta a DNS kettős spirál szerkezetét, amiért 1962-ben Watsonnal és Wilkinsszel megosztva orvosi-élettani Nobel-díjat kapott. Megfogalmazta a molekuláris biológia „központi dogmáját”, később az agy és a tudat kutatásával foglalkozott.",
+  "discoveries": [
+   "A DNS kettős spirál szerkezete (James Watsonnal, 1953)",
+   "A molekuláris biológia „központi dogmája”"
+  ],
+  "works": [
+   "Molecular Structure of Nucleic Acids (1953, Watsonnal)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "marie-curie",
+  "legacyId": "67b644e0ac33cd0a30bffc66",
+  "name": "Marie Curie",
+  "sortName": "Curie",
+  "fields": [
+   "fizika",
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1867-11-07",
+  "died": "1934-07-04",
+  "image": "uploads/tudos_1740148976108.jpg",
+  "bio": "Lengyel származású francia fizikus és kémikus, az első nő, aki Nobel-díjat kapott, és az egyetlen, aki két különböző tudományterületen is nyert (1903 fizika, 1911 kémia). Férjével felfedezte a polóniumot és a rádiumot, és ő használta először a „radioaktivitás” szót.",
+  "discoveries": [
+   "Rádium és polónium felfedezése",
+   "Radioaktivitás kutatása"
+  ],
+  "works": [
+   "Radioactive Substances"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pierre-curie",
+  "legacyId": "67b644e0ac33cd0a30bffc67",
+  "name": "Pierre Curie",
+  "sortName": "Curie",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1859-05-15",
+  "died": "1906-04-19",
+  "image": "uploads/tudos_1740149002003.jpg",
+  "bio": "Francia fizikus. Bátyjával, Jacques-kal felfedezte a piezoelektromosságot, majd feleségével a radioaktivitás kutatásába kezdett. 1903-ban megosztott fizikai Nobel-díjat kapott. 1906-ban közlekedési balesetben hunyt el.",
+  "discoveries": [
+   "Piezoelektromosság (Jacques Curie-vel)",
+   "Curie-pont, a mágnesség hőmérsékletfüggése",
+   "Radioaktivitás kutatása"
+  ],
+  "works": [
+   "Sur la symétrie dans les phénomènes physiques (1894)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "john-dalton",
+  "legacyId": "67b644e0ac33cd0a30bffc68",
+  "name": "John Dalton",
+  "sortName": "Dalton",
+  "fields": [
+   "kemia",
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1766-09-06",
+  "died": "1844-07-27",
+  "image": "uploads/tudos_1740149029847.jpg",
+  "bio": "Angol kémikus és fizikus, aki tudományos alapra helyezte az atomelméletet: az elemek azonos atomokból állnak, és egyszerű arányokban egyesülnek vegyületekké. Megfogalmazta a gázelegyek parciális nyomásáról szóló törvényt, és elsőként írta le tudományosan a színtévesztést.",
+  "discoveries": [
+   "Atomelmélet",
+   "Dalton-törvény"
+  ],
+  "works": [
+   "A New System of Chemical Philosophy"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "charles-darwin",
+  "legacyId": "67b644e0ac33cd0a30bffc69",
+  "name": "Charles Darwin",
+  "sortName": "Darwin",
+  "fields": [
+   "biologia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1809-02-12",
+  "died": "1882-04-19",
+  "image": "uploads/tudos_1740149054926.jpg",
+  "bio": "Angol természettudós, a természetes szelekción alapuló evolúció elméletének kidolgozója. A Beagle-expedíció megfigyeléseire építve 1859-ben jelent meg „A fajok eredete” című műve, amely a modern biológia alapja.",
+  "discoveries": [
+   "Természetes szelekció elmélete",
+   "Evolúciós elmélet"
+  ],
+  "works": [
+   "On the Origin of Species"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "clinton-davisson",
+  "legacyId": "67b644e0ac33cd0a30bffc6a",
+  "name": "Clinton Davisson",
+  "sortName": "Davisson",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1881-10-22",
+  "died": "1958-02-01",
+  "image": "uploads/tudos_1740149086736.jpg",
+  "bio": "Amerikai fizikus. Lester Germerrel nikkelkristályon elektronokat szórt, és kimutatta azok elhajlását, ami a részecskék hullámtermészetének első kísérleti bizonyítéka volt. 1937-ben G. P. Thomsonnal megosztva kapott Nobel-díjat.",
+  "discoveries": [
+   "Elektronok hullámtermészete"
+  ],
+  "works": [
+   "The Scattering of Electrons by a Single Crystal of Nickel"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "richard-dedekind",
+  "name": "Richard Dedekind",
+  "sortName": "Dedekind",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Algebrai számelmélet",
+   "Analízis alapjai"
+  ],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1831-10-06",
+  "died": "1916-02-12",
+  "bio": "Német matematikus, Gauss utolsó doktoranduszainak egyike. A valós számokat a racionális számok „szeleteivel” (Dedekind-szeletekkel) definiálta, bevezette az ideál fogalmát az algebrai számelméletben, és hozzájárult a természetes számok axiomatikus leírásához.",
+  "discoveries": [
+   "Dedekind-szelet (a valós számok definíciója)",
+   "Ideálelmélet az algebrai számelméletben",
+   "A természetes számok axiomatikus leírása"
+  ],
+  "works": [
+   "Stetigkeit und irrationale Zahlen (1872)",
+   "Was sind und was sollen die Zahlen? (1888)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rene-descartes",
+  "legacyId": "67b644e0ac33cd0a30bffc6b",
+  "name": "René Descartes",
+  "sortName": "Descartes",
+  "fields": [
+   "matematika",
+   "filozofia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1596-03-31",
+  "died": "1650-02-11",
+  "image": "uploads/tudos_1740136815146.jpg",
+  "bio": "Francia filozófus és matematikus. Az analitikus geometria megalapítója: a geometriai alakzatokat egyenletekkel írta le, a derékszögű koordináta-rendszer az ő nevét viseli. „Gondolkodom, tehát vagyok” tétele a modern filozófia kiindulópontja.",
+  "discoveries": [
+   "Analitikus geometria",
+   "Descartes-féle koordináta-rendszer"
+  ],
+  "works": [
+   "Discourse on the Method"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "edsger-wybe-dijkstra",
+  "legacyId": "67b863363799707028146fe8",
+  "name": "Edsger Wybe Dijkstra",
+  "sortName": "Dijkstra",
+  "fields": [
+   "matematika",
+   "informatika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Hollandia"
+  ],
+  "born": "1930-05-11",
+  "died": "2002-08-06",
+  "image": "uploads/tudos_1740137270771.jpg",
+  "bio": "Holland informatikus. Kidolgozta a legrövidebb utat kereső Dijkstra-algoritmust, és úttörő volt a strukturált programozás és a párhuzamos folyamatok szinkronizálása (szemaforok) terén. 1972-ben Turing-díjat kapott.",
+  "discoveries": [
+   "Dijkstra-algoritmus"
+  ],
+  "works": [
+   "A Note on Two Problems in Connexion with Graphs (1959)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "paul-dirac",
+  "legacyId": "67b644e0ac33cd0a30bffc6c",
+  "name": "Paul Dirac",
+  "sortName": "Dirac",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1902-08-08",
+  "died": "1984-10-20",
+  "image": "uploads/tudos_1740149288030.jpg",
+  "bio": "Brit elméleti fizikus, a kvantummechanika egyik alapító alakja. 1928-ban felírta az elektron relativisztikus egyenletét (Dirac-egyenlet), amely megjósolta az antianyag létezését. 1933-ban Schrödingerrel megosztva kapott Nobel-díjat.",
+  "discoveries": [
+   "Dirac-egyenlet",
+   "Antianyag"
+  ],
+  "works": [
+   "The Principles of Quantum Mechanics"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "christian-doppler",
+  "legacyId": "67b644e0ac33cd0a30bffc6d",
+  "name": "Christian Doppler",
+  "sortName": "Doppler",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Ausztria"
+  ],
+  "born": "1803-11-29",
+  "died": "1853-03-17",
+  "image": "uploads/tudos_1740154977997.jpg",
+  "bio": "Osztrák fizikus és matematikus. 1842-ben leírta, hogy a hullámforrás és a megfigyelő relatív mozgása megváltoztatja az észlelt frekvenciát. A Doppler-effektus ma a csillagászattól az orvosi ultrahangig és a sebességmérő radarokig sok területen alapvető.",
+  "discoveries": [
+   "Doppler-effektus"
+  ],
+  "works": [
+   "Über das farbige Licht der Doppelsterne"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pierre-dulong",
+  "legacyId": "67b644e0ac33cd0a30bffc6e",
+  "name": "Pierre Dulong",
+  "sortName": "Dulong",
+  "fields": [
+   "fizika",
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1785-02-12",
+  "died": "1838-07-18",
+  "image": "uploads/tudos_1740155736137.jpg",
+  "bio": "Francia fizikus és kémikus. Alexis Petit-vel megfogalmazta a Dulong–Petit-szabályt, amely szerint sok szilárd elem moláris hőkapacitása közel azonos, és ez segített az atomtömegek meghatározásában.",
+  "discoveries": [
+   "Dulong-Petit törvény"
+  ],
+  "works": [
+   "Recherches sur quelques points importants de la théorie de la chaleur (1819, Petit-vel)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "thomas-edison",
+  "legacyId": "67b64660ac33cd0a30bffc7f",
+  "name": "Thomas Edison",
+  "sortName": "Edison",
+  "fields": [
+   "fizika",
+   "mernoki"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1847-02-11",
+  "died": "1931-10-18",
+  "image": "uploads/tudos_1740155758517.jpg",
+  "bio": "Amerikai feltaláló és vállalkozó, több mint ezer amerikai szabadalom birtokosa. Gyakorlatban használható szénszálas izzólámpát fejlesztett, megalkotta a fonográfot, és a menlo parki laboratóriummal az ipari kutatás-fejlesztés úttörője lett.",
+  "discoveries": [
+   "Izzólámpa fejlesztése",
+   "Fonográf",
+   "Filmfelvevő"
+  ],
+  "works": [
+   "Több mint 1000 amerikai szabadalom"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "paul-ehrlich",
+  "legacyId": "67b64660ac33cd0a30bffc80",
+  "name": "Paul Ehrlich",
+  "sortName": "Ehrlich",
+  "fields": [
+   "orvostudomany"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1854-03-14",
+  "died": "1915-08-20",
+  "image": "uploads/tudos_1740155787663.jpg",
+  "bio": "Német orvos, az immunológia és a kemoterápia úttörője. Megalkotta az oldallánc-elméletet az ellenanyagokról, és munkatársával kifejlesztette a szifilisz elleni Salvarsant, az első célzott vegyi gyógyszert. 1908-ban Mecsnyikovval megosztva kapott orvosi Nobel-díjat.",
+  "discoveries": [
+   "Kemoterápia alapjai",
+   "Immunológia fejlesztése"
+  ],
+  "works": [
+   "Experimental Chemotherapy"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "albert-einstein",
+  "legacyId": "67b495bd4e690e2ff73d9cf2",
+  "name": "Albert Einstein",
+  "sortName": "Einstein",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1879-03-14",
+  "died": "1955-04-18",
+  "image": "uploads/albert_einstein.jpg",
+  "bio": "Német származású elméleti fizikus, a modern fizika egyik legnagyobb alakja. 1905-ben, élete „csodaévében” megalkotta a speciális relativitáselméletet, magyarázatot adott a fényelektromos jelenségre és a Brown-mozgásra, majd 1915-re kidolgozta az általános relativitáselméletet, amely a gravitációt a téridő görbületeként írja le. 1921-ben a fényelektromos jelenség magyarázatáért kapott fizikai Nobel-díjat.",
+  "discoveries": [
+   "Relativitáselmélet",
+   "Fotoelektromos jelenség"
+  ],
+  "works": [
+   "Zur Elektrodynamik bewegter Körper (1905)",
+   "Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig? (1905)",
+   "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung (Brown-mozgás, 1905)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "george-francis-rayner-ellis",
+  "legacyId": "67b650a3ac33cd0a30bffcc7",
+  "name": "George Francis Rayner Ellis",
+  "sortName": "Ellis",
+  "fields": [
+   "csillagaszat",
+   "matematika"
+  ],
+  "specialties": [
+   "Kozmológia"
+  ],
+  "countries": [
+   "Dél-afrikai Köztársaság"
+  ],
+  "born": "1939-08-11",
+  "died": null,
+  "image": "uploads/tudos_1740155826158.jpg",
+  "bio": "Dél-afrikai kozmológus. Stephen Hawkinggal közösen írta a „The Large Scale Structure of Space-Time” című alapművet az általános relativitáselmélet és a kozmológia matematikai alapjairól. A tudomány és a filozófia határterületeiről is rendszeresen publikál.",
+  "discoveries": [
+   "Általános relativitáselmélet",
+   "Kozmológiai modellek"
+  ],
+  "works": [
+   "The Large Scale Structure of Space-Time"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lorand-eotvos",
+  "name": "Loránd Eötvös",
+  "sortName": "Eötvös",
+  "fields": [
+   "fizika",
+   "foldtudomanyok"
+  ],
+  "specialties": [
+   "Gravitáció",
+   "Geofizika"
+  ],
+  "countries": [
+   "Magyarország"
+  ],
+  "born": "1848-07-27",
+  "died": "1919-04-08",
+  "bio": "Magyar fizikus. Eötvös-ingájával a Föld nehézségi erőterét vizsgálta, és nagy pontossággal igazolta a tehetetlen és a súlyos tömeg egyenlőségét, ami az általános relativitáselmélet egyik alappillére. Mérési módszere a geofizikai kutatásban és az ásványkincskutatásban is használhatónak bizonyult. Nevét viseli az ELTE.",
+  "discoveries": [
+   "Eötvös-inga",
+   "A súlyos és a tehetetlen tömeg egyenlőségének kísérleti vizsgálata",
+   "Eötvös-törvény (felületi feszültség)"
+  ],
+  "works": [
+   "Über die Anziehung der Erde auf verschiedene Substanzen (1890)"
+  ],
+  "aliases": [
+   "Eötvös Loránd"
+  ]
+ },
+ {
+  "id": "eratoszthenesz",
+  "name": "Eratoszthenész",
+  "sortName": "Eratoszthenész",
+  "fields": [
+   "csillagaszat",
+   "matematika"
+  ],
+  "specialties": [
+   "Földrajz",
+   "Számelmélet"
+  ],
+  "countries": [
+   "Ókori Görögország"
+  ],
+  "born": "-0276",
+  "died": "-0194",
+  "approx": true,
+  "bio": "Görög matematikus, földrajztudós és csillagász Alexandriában. Két város Nap-állásszögének különbségéből meglepően pontosan megbecsülte a Föld kerületét, és kidolgozta a prímszámok kiszűrésére szolgáló szitát. Az alexandriai könyvtár vezetője volt.",
+  "discoveries": [
+   "A Föld kerületének megbecsülése",
+   "Eratoszthenész szitája (prímszámok szűrése)"
+  ],
+  "works": [
+   "Geographika"
+  ],
+  "aliases": [
+   "Eratosthenes"
+  ]
+ },
+ {
+  "id": "pal-erdos",
+  "name": "Pál Erdős",
+  "sortName": "Erdős",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Kombinatorika",
+   "Gráfelmélet",
+   "Számelmélet",
+   "Valószínűségszámítás"
+  ],
+  "countries": [
+   "Magyarország"
+  ],
+  "born": "1913-03-26",
+  "died": "1996-09-20",
+  "bio": "Magyar matematikus, a 20. század egyik legtermékenyebb szerzője: mintegy másfélezer cikket írt több száz társszerzővel. Élete nagy részét utazással töltötte, egyik matematikustól a másikhoz, és közös munkáit az „Erdős-szám” segítségével követik nyomon. Maradandót alkotott a számelmélet, a kombinatorika, a gráfelmélet és a valószínűségszámítás határterületén.",
+  "discoveries": [
+   "A valószínűségi módszer a kombinatorikában",
+   "Erdős–Rényi véletlen gráfok (Rényi Alfréddal)",
+   "Prímszámtétel elemi bizonyítása (Selberggel párhuzamosan)",
+   "Ramsey-elmélet eredményei"
+  ],
+  "works": [
+   "Some Remarks on the Theory of Graphs (1947)",
+   "On the Evolution of Random Graphs (1960, Rényi Alfréddal)"
+  ],
+  "aliases": [
+   "Erdős Pál",
+   "Paul Erdős"
+  ]
+ },
+ {
+  "id": "euclid",
+  "legacyId": "67b64660ac33cd0a30bffc81",
+  "name": "Euclid",
+  "sortName": "Euclid",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Ókori Görögország"
+  ],
+  "born": null,
+  "died": null,
+  "period": "i. e. 300 körül élt",
+  "sortYear": -300,
+  "image": "uploads/tudos_1740155853582.jpg",
+  "bio": "Alexandriai görög matematikus, az „Elemek” szerzője, amelyben néhány axiómából kiindulva, bizonyításokkal építette fel a geometriát. A mű több mint két évezredig a matematikai gondolkodás mintaképe volt. Életéről szinte semmit sem tudunk.",
+  "discoveries": [
+   "Euklideszi geometria"
+  ],
+  "works": [
+   "Elements"
+  ],
+  "aliases": [
+   "Eukleidész",
+   "Euklidész"
+  ]
+ },
+ {
+  "id": "leonhard-euler",
+  "legacyId": "67b8fefa5d46ce61c609117b",
+  "name": "Leonhard Euler",
+  "sortName": "Euler",
+  "fields": [
+   "matematika",
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Svájc"
+  ],
+  "born": "1707-04-15",
+  "died": "1783-09-18",
+  "image": "uploads/tudos_1740178820823.jpg",
+  "bio": "Svájci matematikus és fizikus, minden idők egyik legtermékenyebb tudósa. Bevezette a függvényjelölést, az e és i jelöléseket, megoldotta a königsbergi hidak problémáját (a gráfelmélet kezdete); az Euler-azonosság (e^(iπ) + 1 = 0) a matematika egyik legszebb összefüggése. Élete végén megvakult, de tovább dolgozott.",
+  "discoveries": [
+   "Euler-formula",
+   "Euler-szög",
+   "Topológiai gráfelmélet"
+  ],
+  "works": [
+   "Introductio in analysin infinitorum"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "michael-faraday",
+  "legacyId": "67b64660ac33cd0a30bffc82",
+  "name": "Michael Faraday",
+  "sortName": "Faraday",
+  "fields": [
+   "fizika",
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1791-09-22",
+  "died": "1867-08-25",
+  "image": "uploads/tudos_1740155877399.jpg",
+  "bio": "Angol fizikus és kémikus, autodidakta kísérletező. 1831-ben felfedezte az elektromágneses indukciót, ezzel megalapozta a dinamó és a transzformátor működését, bevezette az erővonal és a mező fogalmát, és megfogalmazta az elektrolízis törvényeit.",
+  "discoveries": [
+   "Elektromágneses indukció",
+   "Elektrolízis törvényei"
+  ],
+  "works": [
+   "Experimental Researches in Electricity"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pierre-de-fermat",
+  "legacyId": "67b64660ac33cd0a30bffc83",
+  "name": "Pierre de Fermat",
+  "sortName": "Fermat",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1607-08-17",
+  "died": "1665-01-12",
+  "image": "uploads/tudos_1740177323191.jpg",
+  "bio": "Francia jogász és matematikus, a modern számelmélet megalapítója, a valószínűségszámítás és a differenciálszámítás előfutára. Híres sejtését (utolsó tételét) 1637 körül jegyezte fel egy könyv margójára, bizonyítását Andrew Wiles találta meg 1994-ben.",
+  "discoveries": [
+   "Fermat utolsó tétele",
+   "Végtelen leszállás módszere"
+  ],
+  "works": [
+   "Arithmetica marginalia"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "enrico-fermi",
+  "legacyId": "67b64660ac33cd0a30bffc84",
+  "name": "Enrico Fermi",
+  "sortName": "Fermi",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Olaszország"
+  ],
+  "born": "1901-09-29",
+  "died": "1954-11-28",
+  "image": "uploads/tudos_1740149746461.jpg",
+  "bio": "Olasz–amerikai fizikus, az elméleti és a kísérleti fizikában egyaránt kiváló. Neutronbesugárzással új radioaktív elemeket állított elő, 1942-ben Chicagóban megépítette az első működő atomreaktort, és kidolgozta a fermionok statisztikáját. 1938-ban kapott fizikai Nobel-díjat.",
+  "discoveries": [
+   "Neutronok lassítása",
+   "Első atommáglya"
+  ],
+  "works": [
+   "Nuclear Physics"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "richard-feynman",
+  "legacyId": "67b895245d46ce61c609111d",
+  "name": "Richard Feynman",
+  "sortName": "Feynman",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1918-05-11",
+  "died": "1988-02-15",
+  "image": "uploads/tudos_1740150052917.jpg",
+  "bio": "Amerikai elméleti fizikus. A kvantumelektrodinamika újrafogalmazásáért (Feynman-diagramok, útintegrál) 1965-ben Tomonagával és Schwingerrel megosztva kapott Nobel-díjat. Kiváló tanár volt: a Feynman Lectures on Physics ma is klasszikus. A Challenger-baleset kivizsgálásában is részt vett.",
+  "discoveries": [
+   "Feynman-diagram"
+  ],
+  "works": [
+   "The Feynman Lectures on Physics (1963)",
+   "QED: The Strange Theory of Light and Matter (1985)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "fibonacci",
+  "name": "Fibonacci",
+  "sortName": "Fibonacci",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Számelmélet",
+   "Aritmetika"
+  ],
+  "countries": [
+   "Olaszország"
+  ],
+  "born": "1170",
+  "died": "1250",
+  "approx": true,
+  "bio": "Pisai matematikus. 1202-es Liber Abaci című könyve bevezette Európába a hindu–arab számjegyeket és a tízes számrendszerrel való számolást. A róla elnevezett számsor (1, 1, 2, 3, 5, 8…) egy nyúlpopulációs feladatból ismert, bár a sorozat Indiában már korábban is megjelent.",
+  "discoveries": [
+   "A hindu–arab számrendszer európai elterjesztése",
+   "A Fibonacci-sorozat bemutatása"
+  ],
+  "works": [
+   "Liber Abaci (1202)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "alexander-fleming",
+  "legacyId": "67b64660ac33cd0a30bffc85",
+  "name": "Alexander Fleming",
+  "sortName": "Fleming",
+  "fields": [
+   "orvostudomany"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1881-08-06",
+  "died": "1955-03-11",
+  "image": "uploads/tudos_1740137059619.jpg",
+  "bio": "Skót bakteriológus. 1928-ban észrevette, hogy a Penicillium penészgomba elpusztítja a baktériumokat; a penicillin felfedezése az antibiotikumok korszakát nyitotta meg. 1945-ben Florey-val és Chainnel megosztva kapott orvosi Nobel-díjat.",
+  "discoveries": [
+   "Penicillin felfedezése"
+  ],
+  "works": [
+   "On the Antibacterial Action of Penicillium Moulds"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "joseph-fourier",
+  "legacyId": "67b64958ac33cd0a30bffc9e",
+  "name": "Joseph Fourier",
+  "sortName": "Fourier",
+  "fields": [
+   "matematika",
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1768-03-21",
+  "died": "1830-05-16",
+  "image": "uploads/tudos_1740177359508.jpg",
+  "bio": "Francia matematikus és fizikus. Megalkotta a hővezetés egyenletét, és megmutatta, hogy a függvények trigonometrikus sorokkal (Fourier-sorokkal) írhatók le. A Fourier-analízis a jelfeldolgozás, a képfeldolgozás és az akusztika alapeszköze.",
+  "discoveries": [
+   "Fourier-sorok",
+   "Hővezetés egyenlete"
+  ],
+  "works": [
+   "Théorie analytique de la chaleur"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "benjamin-franklin",
+  "legacyId": "67b64660ac33cd0a30bffc86",
+  "name": "Benjamin Franklin",
+  "sortName": "Franklin",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1706-01-17",
+  "died": "1790-04-17",
+  "image": "uploads/tudos_1740137099921.jpg",
+  "bio": "Amerikai államférfi, feltaláló és természettudós. Az elektromossággal végzett kísérletei során bevezette a pozitív és negatív töltés fogalmát, és feltalálta a villámhárítót. Az Egyesült Államok egyik alapító atyja.",
+  "discoveries": [
+   "Villámhárító",
+   "Elektromosság kutatása"
+  ],
+  "works": [
+   "Experiments and Observations on Electricity"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rosalind-franklin",
+  "name": "Rosalind Franklin",
+  "sortName": "Franklin",
+  "fields": [
+   "kemia",
+   "biologia"
+  ],
+  "specialties": [
+   "Röntgenkrisztallográfia",
+   "Molekuláris biológia"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1920-07-25",
+  "died": "1958-04-16",
+  "bio": "Brit kémikus és röntgenkrisztallográfus. Az általa és tanítványa, Raymond Gosling által készített „Photo 51” DNS-felvétel kulcsbizonyíték volt a kettős spirál szerkezetének felismerésében. A Nobel-díjat 1962-ben Watson, Crick és Wilkins kapta; Franklin 37 évesen, 1958-ban hunyt el.",
+  "discoveries": [
+   "A DNS röntgendiffrakciós képei („Photo 51”)",
+   "A dohánymozaik-vírus szerkezetének kutatása",
+   "A szén szerkezetének vizsgálata"
+  ],
+  "works": [],
+  "aliases": []
+ },
+ {
+  "id": "denes-gabor",
+  "name": "Dénes Gábor",
+  "sortName": "Gábor",
+  "fields": [
+   "fizika",
+   "mernoki"
+  ],
+  "specialties": [
+   "Optika",
+   "Holográfia"
+  ],
+  "countries": [
+   "Magyarország",
+   "Egyesült Királyság"
+  ],
+  "born": "1900-06-05",
+  "died": "1979-02-09",
+  "bio": "Magyar származású brit mérnök és fizikus. 1947-ben kitalálta a holográfiát, a háromdimenziós képrögzítés elvét, amely a lézer megjelenése után vált igazán használhatóvá. 1971-ben kapott fizikai Nobel-díjat. 1933-ban elhagyta Németországot, és 1934-től Angliában dolgozott.",
+  "discoveries": [
+   "A holográfia (1947)",
+   "Információelméleti munkák az optikában"
+  ],
+  "works": [
+   "A New Microscopic Principle (1948)"
+  ],
+  "aliases": [
+   "Gábor Dénes",
+   "Dennis Gabor"
+  ]
+ },
+ {
+  "id": "galileo-galilei",
+  "legacyId": "67b64660ac33cd0a30bffc87",
+  "name": "Galileo Galilei",
+  "sortName": "Galilei",
+  "fields": [
+   "csillagaszat",
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Olaszország"
+  ],
+  "born": "1564-02-15",
+  "died": "1642-01-08",
+  "image": "uploads/tudos_1740177385274.jpg",
+  "bio": "Olasz csillagász, fizikus és matematikus, a modern természettudomány egyik megalapítója. Távcsövével felfedezte a Jupiter holdjait és a Vénusz fázisait, a mozgás törvényeit pedig kísérletekkel vizsgálta. A heliocentrikus világkép melletti kiállása miatt az inkvizíció elítélte.",
+  "discoveries": [
+   "Távcsöves csillagászat úttörője",
+   "Mozgástörvények"
+  ],
+  "works": [
+   "Dialogue Concerning the Two Chief World Systems"
+  ],
+  "aliases": [
+   "Galilei Galileo"
+  ]
+ },
+ {
+  "id": "evariste-galois",
+  "legacyId": "67b65246ac33cd0a30bffcde",
+  "name": "Évariste Galois",
+  "sortName": "Galois",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1811-10-25",
+  "died": "1832-05-31",
+  "image": "uploads/tudos_1740177421644.jpg",
+  "bio": "Francia matematikus. Rövid élete alatt (20 évesen halt meg egy párbajban) megalapozta a csoportelméletet, és megmutatta, hogy az ötödfokú egyenletnek nincs általános gyökképlete. Munkáját életében nem értették meg, ma a modern algebra egyik alapja.",
+  "discoveries": [
+   "Galois-elmélet"
+  ],
+  "works": [
+   "Memoire sur les conditions de resolubilité des équations par radicaux"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "carl-friedrich-gauss",
+  "legacyId": "67b64660ac33cd0a30bffc88",
+  "name": "Carl Friedrich Gauss",
+  "sortName": "Gauss",
+  "fields": [
+   "matematika",
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1777-04-30",
+  "died": "1855-02-23",
+  "image": "uploads/tudos_1740137747787.jpg",
+  "bio": "Német matematikus, a „matematikusok fejedelme”. A számelmélet, az algebra, a geometria, a csillagászat és a mágnesesség terén is alapvető eredményeket ért el; 19 évesen szerkesztette meg a szabályos 17-szöget. A Disquisitiones Arithmeticae (1801) a modern számelmélet alapműve.",
+  "discoveries": [
+   "Gauss-elimináció",
+   "Gauss-törvény"
+  ],
+  "works": [
+   "Disquisitiones Arithmeticae"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "hans-geiger",
+  "legacyId": "67b64660ac33cd0a30bffc8a",
+  "name": "Hans Geiger",
+  "sortName": "Geiger",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1882-09-30",
+  "died": "1945-09-24",
+  "image": "uploads/tudos_1740154373029.jpg",
+  "bio": "Német fizikus. Rutherforddal az alfa-részecskék szórását vizsgálta, ami az atommag felfedezéséhez vezetett. Walther Müllerrel kifejlesztette a róluk elnevezett részecskeszámlálót, a radioaktív sugárzás mérésének egyik legismertebb eszközét.",
+  "discoveries": [
+   "Geiger-Müller számláló"
+  ],
+  "works": [
+   "On the Scattering of α-Particles"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "josiah-willard-gibbs",
+  "name": "Josiah Willard Gibbs",
+  "sortName": "Gibbs",
+  "fields": [
+   "fizika",
+   "kemia"
+  ],
+  "specialties": [
+   "Termodinamika",
+   "Statisztikus mechanika"
+  ],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1839-02-11",
+  "died": "1903-04-28",
+  "bio": "Amerikai fizikus és kémikus. Megalapozta a kémiai termodinamikát (Gibbs-féle szabadenergia, fázisszabály) és a statisztikus mechanikát. Kortársai közül kevesen értették meg munkáját; ma a termodinamika és a fizikai kémia egyik legnagyobb alakjaként tartják számon.",
+  "discoveries": [
+   "Gibbs-féle szabadenergia",
+   "Fázisszabály",
+   "A statisztikus mechanika kidolgozása",
+   "A vektoranalízis modern jelölései"
+  ],
+  "works": [
+   "On the Equilibrium of Heterogeneous Substances (1875–78)",
+   "Elementary Principles in Statistical Mechanics (1902)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "william-gilbert",
+  "legacyId": "67b64660ac33cd0a30bffc89",
+  "name": "William Gilbert",
+  "sortName": "Gilbert",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1544-05-24",
+  "died": "1603-11-30",
+  "image": "uploads/tudos_1740177445527.jpg",
+  "bio": "Angol orvos és természetfilozófus, az elektromosság és a mágnesesség tudományos vizsgálatának úttörője. Az 1600-ban megjelent De Magnete című művében megmutatta, hogy a Föld maga is hatalmas mágnes, és bevezette az „elektromosság” szót.",
+  "discoveries": [
+   "Föld mágneses mezőjének leírása"
+  ],
+  "works": [
+   "De Magnete"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "maria-goeppert-mayer",
+  "name": "Maria Goeppert Mayer",
+  "sortName": "Goeppert Mayer",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Magfizika"
+  ],
+  "countries": [
+   "Németország",
+   "Egyesült Államok"
+  ],
+  "born": "1906-06-28",
+  "died": "1972-02-20",
+  "bio": "Németországban született amerikai elméleti fizikus. Megalkotta az atommag héjmodelljét, amely magyarázta a „mágikus számú” magok különös stabilitását, amiért 1963-ban Wignerrel és Jensennel megosztva kapott Nobel-díjat. Marie Curie után a második nő, aki fizikai Nobel-díjat kapott.",
+  "discoveries": [
+   "Az atommag héjmodellje",
+   "Kétfotonos abszorpció elmélete"
+  ],
+  "works": [
+   "Elementary Theory of Nuclear Shell Structure (1955, Jensennel)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kurt-godel",
+  "legacyId": "67b64660ac33cd0a30bffc8b",
+  "name": "Kurt Gödel",
+  "sortName": "Gödel",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Logika"
+  ],
+  "countries": [
+   "Ausztria",
+   "Egyesült Államok"
+  ],
+  "born": "1906-04-28",
+  "died": "1978-01-14",
+  "image": "uploads/tudos_1740177465541.jpg",
+  "bio": "Osztrák–amerikai logikus és matematikus. 1931-es nemteljességi tételei szerint minden elég erős, ellentmondásmentes axiómarendszerben léteznek bizonyíthatatlan igaz állítások, ami alapjaiban változtatta meg a matematika és a logika megértését. Princetonban szoros barátságban állt Einsteinnel.",
+  "discoveries": [
+   "Gödel-féle nemteljességi tételek"
+  ],
+  "works": [
+   "On Formally Undecidable Propositions"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "fritz-haber",
+  "legacyId": "67b8fefa5d46ce61c609117d",
+  "name": "Fritz Haber",
+  "sortName": "Haber",
+  "fields": [
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1868-12-09",
+  "died": "1934-01-29",
+  "image": "uploads/tudos_1740178846395.jpg",
+  "bio": "Német vegyész. Kifejlesztette az ammónia szintézisét nitrogénből és hidrogénből (Haber–Bosch-eljárás), amely lehetővé tette a műtrágyák tömeges gyártását; ugyanakkor vitatott szerepet játszott az első világháború vegyi fegyvereinek bevezetésében. 1918-ban kapott kémiai Nobel-díjat.",
+  "discoveries": [
+   "Haber–Bosch eljárás"
+  ],
+  "works": [
+   "Thermodynamics of Technical Gas Reactions"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "edmond-halley",
+  "name": "Edmond Halley",
+  "sortName": "Halley",
+  "fields": [
+   "csillagaszat",
+   "matematika"
+  ],
+  "specialties": [
+   "Üstökösök",
+   "Geofizika"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1656",
+  "died": "1742",
+  "bio": "Angol csillagász és matematikus. Észrevette, hogy az 1531-es, 1607-es és 1682-es üstökös ugyanaz az égitest, és megjósolta visszatérését 1758-ra; az üstököst róla nevezték el. Newton felkérésére és költségén kiadta a Principiát.",
+  "discoveries": [
+   "A Halley-üstökös visszatérésének megjósolása",
+   "Az első időjárási térképek",
+   "Csillagok sajátmozgásának felfedezése"
+  ],
+  "works": [
+   "Synopsis Astronomiae Cometicae (1705)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "william-harvey",
+  "name": "William Harvey",
+  "sortName": "Harvey",
+  "fields": [
+   "orvostudomany"
+  ],
+  "specialties": [
+   "Élettan",
+   "Anatómia"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1578-04-01",
+  "died": "1657-06-03",
+  "bio": "Angol orvos. 1628-ban kísérletekkel és számolással kimutatta, hogy a szív pumpálja a vért, amely zárt rendszerben kering a testben, szemben Galénosz évszázadokig uralkodó tanával. A De Motu Cordis a modern élettan egyik kiindulópontja.",
+  "discoveries": [
+   "A vérkeringés felfedezése",
+   "A szív pumpafunkciójának leírása"
+  ],
+  "works": [
+   "De Motu Cordis (1628)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "stephen-hawking",
+  "legacyId": "67b64958ac33cd0a30bffc91",
+  "name": "Stephen Hawking",
+  "sortName": "Hawking",
+  "fields": [
+   "fizika",
+   "csillagaszat"
+  ],
+  "specialties": [
+   "Elméleti fizika",
+   "Kozmológia"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1942-01-08",
+  "died": "2018-03-14",
+  "image": "uploads/tudos_1740177497692.jpg",
+  "bio": "Brit elméleti fizikus és kozmológus. A fekete lyukak és az univerzum eredete foglalkoztatta; kimutatta, hogy a fekete lyukak elméletileg sugároznak (Hawking-sugárzás). Súlyos betegsége ellenére évtizedekig dolgozott, az „Idő rövid története” (1988) világsikert aratott.",
+  "discoveries": [
+   "Hawking-sugárzás",
+   "Fekete lyukak termodinamikája"
+  ],
+  "works": [
+   "A Brief History of Time"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "werner-heisenberg",
+  "legacyId": "67b85a2c3799707028146fa9",
+  "name": "Werner Heisenberg",
+  "sortName": "Heisenberg",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Kvantummechanika"
+  ],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1901-12-05",
+  "died": "1976-02-01",
+  "image": "uploads/tudos_1740134956198.jpg",
+  "bio": "Német fizikus, a kvantummechanika egyik megalapítója. 1925-ben kidolgozta a mátrixmechanikát, 1927-ben pedig megfogalmazta a határozatlansági relációt, amely szerint a hely és a lendület nem mérhető egyszerre tetszőleges pontossággal. 1932-ben kapott Nobel-díjat. A második világháborúban a német atomprogram tudományos vezetője volt.",
+  "discoveries": [
+   "Határozatlansági reláció",
+   "A kvantummechanika egyik megalapítója"
+  ],
+  "works": [
+   "Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen (1925)",
+   "Die physikalischen Prinzipien der Quantentheorie (1930)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "hermann-von-helmholtz",
+  "name": "Hermann von Helmholtz",
+  "sortName": "Helmholtz",
+  "fields": [
+   "fizika",
+   "orvostudomany"
+  ],
+  "specialties": [
+   "Termodinamika",
+   "Fiziológia",
+   "Akusztika"
+  ],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1821-08-31",
+  "died": "1894-09-08",
+  "bio": "Német orvos és fizikus. 1847-ben megfogalmazta az energiamegmaradás elvét, feltalálta a szemtükröt, és alapvető munkákat írt a hallás és a látás fiziológiájáról, valamint a hangok elméletéről. Az orvostudomány és a fizika határterületének egyik legnagyobb alakja.",
+  "discoveries": [
+   "Az energiamegmaradás elvének megfogalmazása",
+   "Szemtükör",
+   "A hallás és a látás fiziológiája",
+   "Helmholtz-rezonátor"
+  ],
+  "works": [
+   "Über die Erhaltung der Kraft (1847)",
+   "Die Lehre von den Tonempfindungen (1863)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "william-herschel",
+  "name": "William Herschel",
+  "sortName": "Herschel",
+  "fields": [
+   "csillagaszat"
+  ],
+  "specialties": [
+   "Megfigyelő csillagászat"
+  ],
+  "countries": [
+   "Németország",
+   "Egyesült Királyság"
+  ],
+  "born": "1738-11-15",
+  "died": "1822-08-25",
+  "bio": "Németországban született brit csillagász és zenész. 1781-ben felfedezte az Uránuszt, 1800-ban az infravörös sugárzást, és saját építésű távcsöveivel kettőscsillagokat és ködöket katalogizált. Húga, Caroline Herschel is jelentős csillagász volt.",
+  "discoveries": [
+   "Az Uránusz felfedezése (1781)",
+   "Az infravörös sugárzás felfedezése (1800)",
+   "Kettőscsillagok és ködök katalógusa"
+  ],
+  "works": [
+   "Catalogue of One Thousand New Nebulae and Clusters of Stars (1786)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "heinrich-hertz",
+  "legacyId": "67b64958ac33cd0a30bffc92",
+  "name": "Heinrich Hertz",
+  "sortName": "Hertz",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1857-02-22",
+  "died": "1894-01-01",
+  "image": "uploads/tudos_1740177530138.jpg",
+  "bio": "Német fizikus. 1887–88-ban kísérletileg igazolta az elektromágneses hullámok létezését, amelyeket Maxwell elmélete jósolt meg; ez a rádió és a vezeték nélküli kommunikáció alapja. A frekvencia mértékegysége, a hertz az ő nevét viseli. 36 évesen hunyt el.",
+  "discoveries": [
+   "Elektromágneses hullámok létezésének bizonyítása"
+  ],
+  "works": [
+   "Electric Waves"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gyorgy-hevesy",
+  "name": "György Hevesy",
+  "sortName": "Hevesy",
+  "fields": [
+   "kemia",
+   "fizika"
+  ],
+  "specialties": [
+   "Radiokémia",
+   "Izotópok"
+  ],
+  "countries": [
+   "Magyarország"
+  ],
+  "born": "1885-08-01",
+  "died": "1966-07-05",
+  "bio": "Magyar származású vegyész. Megalapozta a radioaktív nyomjelzés módszerét, amellyel élő szervezetekben is követhetők a folyamatok, és Dirk Costerrel felfedezte a hafniumot (1923). 1943-ban kapott kémiai Nobel-díjat.",
+  "discoveries": [
+   "A radioaktív nyomjelzés módszere",
+   "A hafnium felfedezése (Dirk Costerrel, 1923)"
+  ],
+  "works": [],
+  "aliases": [
+   "Hevesy György",
+   "George de Hevesy"
+  ]
+ },
+ {
+  "id": "peter-higgs",
+  "name": "Peter Higgs",
+  "sortName": "Higgs",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Részecskefizika"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1929-05-29",
+  "died": "2024-04-08",
+  "bio": "Brit elméleti fizikus. 1964-ben mechanizmust javasolt, amellyel az elemi részecskék tömeget kaphatnak, és megjósolta a róla elnevezett bozont, amelyet 2012-ben mutattak ki a CERN-ben. Englerttel megosztva 2013-ban fizikai Nobel-díjat kapott.",
+  "discoveries": [
+   "Higgs-mechanizmus",
+   "A Higgs-bozon megjósolása"
+  ],
+  "works": [
+   "Broken Symmetries and the Masses of Gauge Bosons (1964)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "david-hilbert",
+  "legacyId": "67b64958ac33cd0a30bffc93",
+  "name": "David Hilbert",
+  "sortName": "Hilbert",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1862-01-23",
+  "died": "1943-02-14",
+  "image": "uploads/tudos_1740177558305.jpg",
+  "bio": "Német matematikus, a 20. század elejének vezéralakja. 1900-ban 23 nyitott problémát tűzött ki a matematikusok elé, amelyek évtizedekre meghatározták a kutatás irányát. Nevét viseli a Hilbert-tér, a kvantummechanika matematikai kerete.",
+  "discoveries": [
+   "Hilbert-terek",
+   "Hilbert-problémák"
+  ],
+  "works": [
+   "Grundlagen der Geometrie"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "hippocrates",
+  "legacyId": "67b64958ac33cd0a30bffc94",
+  "name": "Hippocrates",
+  "sortName": "Hippocrates",
+  "fields": [
+   "orvostudomany"
+  ],
+  "specialties": [],
+  "countries": [
+   "Ókori Görögország"
+  ],
+  "born": "-0460",
+  "died": "-0370",
+  "approx": true,
+  "image": "uploads/tudos_1740177594449.jpg",
+  "bio": "Ókori görög orvos, a nyugati orvoslás „atyja”. Az orvoslást a vallási-mágikus magyarázatoktól a megfigyelésre és a természetes okokra építette. Nevéhez kötik a hippokratészi eskü hagyományát, bár a Corpus Hippocraticum szövegeit valószínűleg több szerző írta.",
+  "discoveries": [
+   "Hippokratészi eskü",
+   "Orvosi diagnosztika alapjai"
+  ],
+  "works": [
+   "Corpus Hippocraticum"
+  ],
+  "aliases": [
+   "Hippokratész"
+  ]
+ },
+ {
+  "id": "dorothy-hodgkin",
+  "name": "Dorothy Hodgkin",
+  "sortName": "Hodgkin",
+  "fields": [
+   "kemia"
+  ],
+  "specialties": [
+   "Röntgenkrisztallográfia",
+   "Biokémia"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1910-05-12",
+  "died": "1994-07-29",
+  "bio": "Brit kémikus, a röntgenkrisztallográfia mestere. Meghatározta a penicillin (1945), a B12-vitamin (1956) és az inzulin (1969) térszerkezetét, amiért 1964-ben kémiai Nobel-díjat kapott.",
+  "discoveries": [
+   "A penicillin szerkezetének meghatározása",
+   "A B12-vitamin szerkezete",
+   "Az inzulin szerkezete"
+  ],
+  "works": [
+   "Crystallographic Study of Insulin (1969)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "robert-hooke",
+  "name": "Robert Hooke",
+  "sortName": "Hooke",
+  "fields": [
+   "fizika",
+   "biologia"
+  ],
+  "specialties": [
+   "Mechanika",
+   "Mikroszkópia"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1635",
+  "died": "1703",
+  "bio": "Angol természetfilozófus és kísérletező, a Royal Society első kísérletmestere. Megfogalmazta a rugalmasság törvényét (Hooke-törvény), a Micrographia (1665) című könyvében mikroszkópos megfigyeléseit mutatta be, és bevezette a „sejt” szót a biológiában. Newtonnal a gravitációs törvény elsőbbségén vitatkozott.",
+  "discoveries": [
+   "Hooke-törvény (rugalmasság)",
+   "A „sejt” elnevezés bevezetése a biológiában",
+   "Mikroszkópos megfigyelések"
+  ],
+  "works": [
+   "Micrographia (1665)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "grace-hopper",
+  "name": "Grace Hopper",
+  "sortName": "Hopper",
+  "fields": [
+   "informatika"
+  ],
+  "specialties": [
+   "Programozási nyelvek"
+  ],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1906-12-09",
+  "died": "1992-01-01",
+  "bio": "Amerikai számítástechnikus és tengerészeti ellentengernagy. Elkészítette az első fordítóprogramot (A-0), úttörő szerepet játszott a COBOL nyelv megszületésében, és elérte, hogy a programozás angolhoz hasonló nyelven is végezhető legyen. Nevéhez fűződik a „debugging” szó elterjedése is.",
+  "discoveries": [
+   "Az első fordítóprogram (A-0)",
+   "A COBOL nyelv kifejlesztésének úttörője"
+  ],
+  "works": [],
+  "aliases": []
+ },
+ {
+  "id": "fred-hoyle",
+  "legacyId": "67b64958ac33cd0a30bffc95",
+  "name": "Fred Hoyle",
+  "sortName": "Hoyle",
+  "fields": [
+   "csillagaszat"
+  ],
+  "specialties": [
+   "Asztrofizika"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1915-06-24",
+  "died": "2001-08-20",
+  "image": "uploads/tudos_1740177625340.jpg",
+  "bio": "Brit csillagász. Megmutatta, hogy a szén és a nehezebb elemek a csillagok belsejében keletkeznek (nukleoszintézis). Az ősrobbanás-elmélet kritikusaként a stacionárius világmodell híve volt, és ő használta először a „Big Bang” kifejezést egy rádióműsorban.",
+  "discoveries": [
+   "Csillagok nukleoszintézise"
+  ],
+  "works": [
+   "The Nature of the Universe"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "edwin-hubble",
+  "legacyId": "67b64958ac33cd0a30bffc96",
+  "name": "Edwin Hubble",
+  "sortName": "Hubble",
+  "fields": [
+   "csillagaszat"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1889-11-20",
+  "died": "1953-09-28",
+  "image": "uploads/tudos_1740177745280.jpg",
+  "bio": "Amerikai csillagász. Megmutatta, hogy az Androméda-köd a Tejútrendszeren kívüli galaxis, majd 1929-ben kimutatta, hogy a galaxisok annál gyorsabban távolodnak, minél messzebb vannak, ami a táguló világegyetem első megfigyelési bizonyítéka. A Hubble-űrtávcső az ő nevét viseli.",
+  "discoveries": [
+   "Hubble-törvény",
+   "Galaxisok tágulása"
+  ],
+  "works": [
+   "The Realm of the Nebulae"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "christian-huygens",
+  "legacyId": "67b64958ac33cd0a30bffc97",
+  "name": "Christian Huygens",
+  "sortName": "Huygens",
+  "fields": [
+   "fizika",
+   "csillagaszat"
+  ],
+  "specialties": [],
+  "countries": [
+   "Hollandia"
+  ],
+  "born": "1629-04-14",
+  "died": "1695-07-08",
+  "image": "uploads/tudos_1740177879595.jpg",
+  "bio": "Holland fizikus, csillagász és matematikus. Kidolgozta a fény hullámelméletét, felfedezte a Szaturnusz gyűrűjét és legnagyobb holdját, a Titánt, és megalkotta az első pontos ingaórát.",
+  "discoveries": [
+   "Fénysugárzás hullámtermészete",
+   "Szaturnusz gyűrűinek felfedezése"
+  ],
+  "works": [
+   "Traité de la lumière"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "hupatia",
+  "name": "Hüpatia",
+  "sortName": "Hüpatia",
+  "fields": [
+   "matematika",
+   "csillagaszat"
+  ],
+  "specialties": [
+   "Filozófia"
+  ],
+  "countries": [
+   "Ókori Egyiptom"
+  ],
+  "born": "360",
+  "died": "415",
+  "approx": true,
+  "bio": "Alexandriai matematikus, csillagász és filozófus, az ókor legismertebb női tudósa. Matematikát és filozófiát tanított, Diophantosz és Ptolemaiosz műveihez kommentárokat fűzött. 415-ben politikai-vallási zavargások során meggyilkolták; írásai nem maradtak fenn.",
+  "discoveries": [
+   "Matematikai és csillagászati kommentárok",
+   "Az alexandriai újplatonista iskola vezetése"
+  ],
+  "works": [],
+  "aliases": [
+   "Hypatia"
+  ]
+ },
+ {
+  "id": "ibn-al-hajszam",
+  "name": "Ibn al-Hajszam",
+  "sortName": "Ibn al-Hajszam",
+  "fields": [
+   "fizika",
+   "matematika"
+  ],
+  "specialties": [
+   "Optika"
+  ],
+  "countries": [
+   "Abbászida Kalifátus",
+   "Fátimida Kalifátus"
+  ],
+  "born": "965",
+  "died": "1040",
+  "approx": true,
+  "bio": "Arab polihisztor, Baszrában született, Kairóban dolgozott. Hétkötetes Optika könyvében kísérletekkel igazolta, hogy a látás a tárgyakról a szembe érkező fény útján jön létre, és a kísérleti módszer egyik úttörője volt. Műve nagy hatással volt a későbbi európai optikai kutatásokra.",
+  "discoveries": [
+   "A látás elmélete: a fény a tárgyról a szembe érkezik",
+   "A kísérleti módszer úttörője",
+   "Camera obscura vizsgálatok"
+  ],
+  "works": [
+   "Optika könyve (Kitáb al-Manázir, 1011–1021)"
+  ],
+  "aliases": [
+   "Alhazen",
+   "Ibn al-Haytham"
+  ]
+ },
+ {
+  "id": "ibn-szina-avicenna",
+  "name": "Ibn Szína (Avicenna)",
+  "sortName": "Ibn Szína",
+  "fields": [
+   "orvostudomany",
+   "filozofia"
+  ],
+  "specialties": [
+   "Orvoslás",
+   "Filozófia"
+  ],
+  "countries": [
+   "Perzsia (Szamanida Birodalom)"
+  ],
+  "born": "980",
+  "died": "1037",
+  "approx": true,
+  "bio": "Perzsa polihisztor. Az orvostudomány kánonja (1025 körül) című műve több száz éven át alapvető orvosi tankönyv volt Európában és a Közel-Keleten is. Filozófusként és természettudósként is nagy hatású volt.",
+  "discoveries": [
+   "Az orvostudomány rendszerezése",
+   "A fertőző betegségek terjedésének megfigyelése"
+  ],
+  "works": [
+   "Az orvostudomány kánonja (1025 körül)",
+   "A gyógyítás könyve"
+  ],
+  "aliases": [
+   "Avicenna",
+   "Ibn Sina"
+  ]
+ },
+ {
+  "id": "jan-ingenhousz",
+  "legacyId": "67b64958ac33cd0a30bffc99",
+  "name": "Jan Ingenhousz",
+  "sortName": "Ingenhousz",
+  "fields": [
+   "biologia",
+   "kemia"
+  ],
+  "specialties": [
+   "Botanika"
+  ],
+  "countries": [
+   "Hollandia"
+  ],
+  "born": "1730-12-08",
+  "died": "1799-09-07",
+  "image": "uploads/tudos_1740177939656.jpg",
+  "bio": "Holland származású orvos és természettudós. Felfedezte, hogy a növények fény hatására oxigént termelnek (a fotoszintézis első lépései), és hogy a növények sötétben is lélegeznek. Jelentős szerepe volt a himlő elleni oltás elterjesztésében is.",
+  "discoveries": [
+   "Fotoszintézis felfedezése"
+  ],
+  "works": [
+   "Experiments Upon Vegetables"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "anyos-jedlik",
+  "name": "Ányos Jedlik",
+  "sortName": "Jedlik",
+  "fields": [
+   "fizika",
+   "mernoki"
+  ],
+  "specialties": [
+   "Elektromosságtan"
+  ],
+  "countries": [
+   "Magyarország"
+  ],
+  "born": "1800-01-11",
+  "died": "1895-12-13",
+  "bio": "Magyar bencés szerzetes, fizikus és feltaláló. Már az 1820-as évek végén megalkotta az elektromotor egyik korai változatát, és az 1850-es évek végén kidolgozta az önindukciós elvű dinamó ötletét, Siemens előtt évekkel. Foglalkozott szódavíz készítésével is. Győrben, Pozsonyban és Pesten tanított.",
+  "discoveries": [
+   "Az elektromotor korai változata",
+   "A dinamó elve (önindukciós elvű dinamó)",
+   "Szódavíz előállítása"
+  ],
+  "works": [],
+  "aliases": [
+   "Jedlik Ányos"
+  ]
+ },
+ {
+  "id": "edward-jenner",
+  "name": "Edward Jenner",
+  "sortName": "Jenner",
+  "fields": [
+   "orvostudomany"
+  ],
+  "specialties": [
+   "Immunológia",
+   "Védőoltás"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1749-05-17",
+  "died": "1823-01-26",
+  "bio": "Angol orvos. 1796-ban kimutatta, hogy a tehénhimlő anyagával beoltott gyerek védetté válik az emberi himlő ellen, ezzel megalapozta a védőoltást. Az egész világra kiterjedő oltási programok nyomán az Egészségügyi Világszervezet 1980-ban nyilvánította kiirtottnak a himlőt.",
+  "discoveries": [
+   "A himlő elleni védőoltás (1796)"
+  ],
+  "works": [
+   "An Inquiry into the Causes and Effects of the Variolae Vaccinae (1798)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "irene-joliot-curie",
+  "name": "Irène Joliot-Curie",
+  "sortName": "Joliot-Curie",
+  "fields": [
+   "fizika",
+   "kemia"
+  ],
+  "specialties": [
+   "Radioaktivitás"
+  ],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1897-09-12",
+  "died": "1956-03-17",
+  "bio": "Francia fizikus és kémikus, Marie és Pierre Curie lánya. Férjével, Frédéric Joliot-val 1934-ben előállították az első mesterséges radioaktív izotópokat, amiért 1935-ben kémiai Nobel-díjat kaptak. Marie Curie-vel együtt ők az első anya–lánya Nobel-díjas páros.",
+  "discoveries": [
+   "Mesterséges radioaktivitás (Frédéric Joliot-val)",
+   "Neutronfizikai kutatások"
+  ],
+  "works": [
+   "Un nouveau type de radioactivité (1934)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "james-prescott-joule",
+  "legacyId": "67b64958ac33cd0a30bffc9a",
+  "name": "James Prescott Joule",
+  "sortName": "Joule",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1818-12-24",
+  "died": "1889-10-11",
+  "image": "uploads/tudos_1740178018341.jpg",
+  "bio": "Angol fizikus. Kísérletekkel igazolta, hogy a mechanikai munka és a hő egyenértékű, ezzel megalapozta az energiamegmaradás elvét. Az energia SI-mértékegysége, a joule az ő nevét viseli; a Joule-effektus az áram hőhatását írja le.",
+  "discoveries": [
+   "Energiamegmaradás törvénye",
+   "Joule-effektus"
+  ],
+  "works": [
+   "On the Mechanical Equivalent of Heat"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kalman-kando",
+  "name": "Kálmán Kandó",
+  "sortName": "Kandó",
+  "fields": [
+   "mernoki"
+  ],
+  "specialties": [
+   "Villamos vontatás"
+  ],
+  "countries": [
+   "Magyarország"
+  ],
+  "born": "1869-07-10",
+  "died": "1931-01-13",
+  "bio": "Magyar gépészmérnök, a villamos vasúti vontatás úttörője. Kifejlesztette a háromfázisú, majd a fázisváltós villamos mozdonyt, amely a hálózati frekvenciájú váltakozó áramot használta a vasúti vontatásban; ez a megoldás a modern villamosított vasút alapja lett.",
+  "discoveries": [
+   "Háromfázisú villamos mozdony",
+   "A fázisváltós mozdony, amely az ipari frekvenciás váltakozó áramot használta vasúti vontatásra"
+  ],
+  "works": [],
+  "aliases": [
+   "Kandó Kálmán"
+  ]
+ },
+ {
+  "id": "katalin-kariko",
+  "name": "Katalin Karikó",
+  "sortName": "Karikó",
+  "fields": [
+   "biologia",
+   "orvostudomany"
+  ],
+  "specialties": [
+   "Biokémia",
+   "RNS-kutatás"
+  ],
+  "countries": [
+   "Magyarország",
+   "Egyesült Államok"
+  ],
+  "born": "1955-01-17",
+  "died": null,
+  "bio": "Magyar származású biokémikus. Drew Weissmannel kémiailag módosított nukleozidokkal úgy tette alkalmassá az mRNS-t terápiás és védőoltásos célra, hogy az ne váltson ki heves immunreakciót; ez volt az mRNS-alapú COVID–19-vakcinák alapja. 2023-ban orvosi-élettani Nobel-díjat kapott.",
+  "discoveries": [
+   "Módosított nukleozidokat tartalmazó mRNS (Drew Weissmannel)",
+   "Az mRNS-alapú védőoltások tudományos alapja"
+  ],
+  "works": [
+   "Suppression of RNA Recognition by Toll-like Receptors (2005, Weissmannel)"
+  ],
+  "aliases": [
+   "Karikó Katalin"
+  ]
+ },
+ {
+  "id": "todor-karman",
+  "name": "Tódor Kármán",
+  "sortName": "Kármán",
+  "fields": [
+   "mernoki",
+   "fizika"
+  ],
+  "specialties": [
+   "Aerodinamika",
+   "Folyadékmechanika"
+  ],
+  "countries": [
+   "Magyarország",
+   "Egyesült Államok"
+  ],
+  "born": "1881-05-11",
+  "died": "1963-05-06",
+  "bio": "Magyar származású amerikai gépészmérnök és fizikus, az aerodinamika és a repüléstudomány egyik úttörője. A testek mögött kialakuló váltakozó örvények, a Kármán-féle örvénysor az ő nevét viseli. Megalapította a Caltech Jet Propulsion Laboratoryját; a légkör és az űr határának tekintett, mintegy 100 km magasan húzott Kármán-vonal is róla kapta a nevét.",
+  "discoveries": [
+   "Kármán-féle örvénysor",
+   "A sugárhajtás és a szuperszonikus repülés elméletének alapjai",
+   "A Jet Propulsion Laboratory (JPL) megalapítása"
+  ],
+  "works": [
+   "Aerodynamics: Selected Topics in the Light of Their Historical Development (1954)"
+  ],
+  "aliases": [
+   "Kármán Tódor",
+   "Theodore von Kármán"
+  ]
+ },
+ {
+  "id": "august-kekule",
+  "name": "August Kekulé",
+  "sortName": "Kekulé",
+  "fields": [
+   "kemia"
+  ],
+  "specialties": [
+   "Szerves kémia"
+  ],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1829-09-07",
+  "died": "1896-07-13",
+  "bio": "Német szerves kémikus, a vegyérték-elmélet és a szerkezeti képletek úttörője. 1865-ben javasolta a benzol hatszögű, gyűrűs szerkezetét; a legenda szerint az ötletet egy álom adta, amelyben egy kígyó a saját farkába harapott.",
+  "discoveries": [
+   "A benzol gyűrűs szerkezete",
+   "A szén négyvegyértékűsége",
+   "Szerkezeti képletek"
+  ],
+  "works": [
+   "Lehrbuch der organischen Chemie (1861–87)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lord-kelvin",
+  "legacyId": "67b64d99ac33cd0a30bffca6",
+  "name": "Lord Kelvin",
+  "sortName": "Kelvin",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1824-06-26",
+  "died": "1907-12-17",
+  "image": "uploads/tudos_1740178090738.jpg",
+  "bio": "Brit–ír fizikus és mérnök. Bevezette az abszolút hőmérsékleti skálát (Kelvin-skála), hozzájárult a termodinamika második főtételének megfogalmazásához, és részt vett az első transzatlanti távíróvezeték létesítésében. A hőmérséklet SI-egysége az ő nevét viseli.",
+  "discoveries": [
+   "Kelvin-skála",
+   "Termodinamika második főtétele"
+  ],
+  "works": [
+   "Mathematical and Physical Papers"
+  ],
+  "aliases": [
+   "William Thomson"
+  ]
+ },
+ {
+  "id": "johannes-kepler",
+  "legacyId": "67b64958ac33cd0a30bffc98",
+  "name": "Johannes Kepler",
+  "sortName": "Kepler",
+  "fields": [
+   "csillagaszat",
+   "matematika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1571-12-27",
+  "died": "1630-11-15",
+  "image": "uploads/tudos_1740154733341.jpg",
+  "bio": "Német csillagász és matematikus. Tycho Brahe méréseire építve megfogalmazta a bolygómozgás három törvényét, amelyek szerint a bolygók ellipszispályán keringenek a Nap körül. Törvényei Newton gravitációs elméletének alapjává váltak.",
+  "discoveries": [
+   "Kepler-törvények",
+   "Elliptikus bolygópályák"
+  ],
+  "works": [
+   "Astronomia Nova"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gustav-kirchhoff",
+  "legacyId": "67b64d99ac33cd0a30bffca7",
+  "name": "Gustav Kirchhoff",
+  "sortName": "Kirchhoff",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1824-03-12",
+  "died": "1887-10-17",
+  "image": "uploads/tudos_1740178159001.jpg",
+  "bio": "Német fizikus. Megfogalmazta az elektromos hálózatok csomóponti és hurok törvényeit, a hősugárzás törvényét, és Bunsennel megalapozta a színképelemzést, amellyel a Nap összetételét is vizsgálta.",
+  "discoveries": [
+   "Kirchhoff-törvények",
+   "Spektrálanalízis"
+  ],
+  "works": [
+   "Research on the Solar Spectrum"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "robert-koch",
+  "name": "Robert Koch",
+  "sortName": "Koch",
+  "fields": [
+   "orvostudomany",
+   "biologia"
+  ],
+  "specialties": [
+   "Mikrobiológia",
+   "Bakteriológia"
+  ],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1843-12-11",
+  "died": "1910-05-27",
+  "bio": "Német orvos és mikrobiológus. 1876-ban kimutatta a lépfene kórokozóját, 1882-ben felfedezte a tuberkulózis baktériumát, majd a kolera kórokozóját is megtalálta. Megfogalmazta a Koch-posztulátumokat, a fertőző betegségek okozóinak azonosítására szolgáló szabályokat. 1905-ben kapott Nobel-díjat.",
+  "discoveries": [
+   "A lépfene kórokozójának azonosítása",
+   "A tuberkulózis baktériumának felfedezése (1882)",
+   "Koch-posztulátumok"
+  ],
+  "works": [
+   "Die Ätiologie der Tuberkulose (1882)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "andrej-kolmogorov",
+  "name": "Andrej Kolmogorov",
+  "sortName": "Kolmogorov",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Valószínűségszámítás",
+   "Topológia",
+   "Komplexitás"
+  ],
+  "countries": [
+   "Oroszország"
+  ],
+  "born": "1903-04-25",
+  "died": "1987-10-20",
+  "bio": "Szovjet matematikus. 1933-ban a mértékelmélet nyelvén axiomatikus alapokra helyezte a valószínűségszámítást, és úttörő eredményeket ért el a topológiában, a turbulencia statisztikai elméletében és az algoritmikus bonyolultság (Kolmogorov-komplexitás) tanában.",
+  "discoveries": [
+   "A valószínűségszámítás axiomatikus megalapozása",
+   "Kolmogorov-komplexitás",
+   "A turbulencia statisztikai elmélete"
+  ],
+  "works": [
+   "Grundbegriffe der Wahrscheinlichkeitsrechnung (1933)"
+  ],
+  "aliases": [
+   "Andrey Kolmogorov"
+  ]
+ },
+ {
+  "id": "nikolausz-kopernikusz",
+  "name": "Nikolausz Kopernikusz",
+  "sortName": "Kopernikusz",
+  "fields": [
+   "csillagaszat"
+  ],
+  "specialties": [
+   "Heliocentrikus világkép"
+  ],
+  "countries": [
+   "Lengyelország"
+  ],
+  "born": "1473-02-19",
+  "died": "1543-05-24",
+  "bio": "Lengyel csillagász és kanonok. A De revolutionibus című művében részletesen kidolgozta a heliocentrikus világképet, amelyben a Föld a többi bolygóval együtt a Nap körül kering. Ez a „kopernikuszi fordulat” elindította a tudományos forradalmat.",
+  "discoveries": [
+   "Heliocentrikus világkép",
+   "A Föld tengely körüli forgásának és Nap körüli keringésének leírása"
+  ],
+  "works": [
+   "De revolutionibus orbium coelestium (1543)"
+  ],
+  "aliases": [
+   "Nicolaus Copernicus",
+   "Copernicus",
+   "Kopernikusz Miklós"
+  ]
+ },
+ {
+  "id": "szofja-kovalevszkaja",
+  "name": "Szofja Kovalevszkaja",
+  "sortName": "Kovalevszkaja",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Parciális differenciálegyenletek",
+   "Mechanika"
+  ],
+  "countries": [
+   "Oroszország",
+   "Svédország"
+  ],
+  "born": "1850-01-15",
+  "died": "1891-02-10",
+  "bio": "Orosz matematikus, aki a parciális differenciálegyenletek és a merev testek mozgása terén ért el alapvető eredményeket. Az első nők egyike Európában, aki egyetemi matematikaprofesszor lett (Stockholm, 1884). Íróként is ismert volt.",
+  "discoveries": [
+   "Cauchy–Kovalevszkaja-tétel",
+   "A merev test mozgásának Kovalevszkaja-féle esete"
+  ],
+  "works": [
+   "Zur Theorie der partiellen Differentialgleichungen (1875)"
+  ],
+  "aliases": [
+   "Sofia Kovalevskaya",
+   "Sofya Kovalevskaya"
+  ]
+ },
+ {
+  "id": "joseph-louis-lagrange",
+  "name": "Joseph-Louis Lagrange",
+  "sortName": "Lagrange",
+  "fields": [
+   "matematika",
+   "fizika"
+  ],
+  "specialties": [
+   "Analitikus mechanika",
+   "Variációszámítás",
+   "Számelmélet"
+  ],
+  "countries": [
+   "Olaszország",
+   "Franciaország"
+  ],
+  "born": "1736-01-25",
+  "died": "1813-04-10",
+  "bio": "Torinóban született matematikus és csillagász, Berlinben és Párizsban dolgozott. Megalkotta az analitikus mechanika formalizmusát (Lagrange-mechanika), a variációszámítás alapjait és a feltételes szélsőérték-keresés módszerét. Közreműködött a metrikus rendszer kidolgozásában.",
+  "discoveries": [
+   "Lagrange-mechanika",
+   "Variációszámítás",
+   "Lagrange-multiplikátor",
+   "Lagrange-pontok a háromtest-problémában"
+  ],
+  "works": [
+   "Mécanique analytique (1788)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lev-landau",
+  "name": "Lev Landau",
+  "sortName": "Landau",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Szilárdtestfizika",
+   "Szuperfolyékonyság",
+   "Elméleti fizika"
+  ],
+  "countries": [
+   "Szovjetunió"
+  ],
+  "born": "1908-01-22",
+  "died": "1968-04-01",
+  "bio": "Szovjet fizikus. A szilárdtestfizika, a fázisátalakulások és a szuperfolyékonyság elméletének megalkotója (1962-es Nobel-díj), valamint a tízkötetes Landau–Lifsic elméleti fizika tankönyvsorozat társszerzője. Híres „elméleti minimum” vizsgájával fizikusok nemzedékeit nevelte.",
+  "discoveries": [
+   "A szuperfolyékony hélium elmélete",
+   "Landau-elmélet a fázisátalakulásokra",
+   "Landau-pályák, Landau-csillapítás"
+  ],
+  "works": [
+   "Course of Theoretical Physics (Lifsicc-cel)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pierre-simon-laplace",
+  "legacyId": "67b64d99ac33cd0a30bffca8",
+  "name": "Pierre-Simon Laplace",
+  "sortName": "Laplace",
+  "fields": [
+   "matematika",
+   "csillagaszat"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1749-03-23",
+  "died": "1827-03-05",
+  "image": "uploads/tudos_1740178190628.jpg",
+  "bio": "Francia matematikus és csillagász. A „Mécanique céleste” című művében a Naprendszer stabilitását vizsgálta, rendszerbe foglalta a valószínűségszámítást; a Laplace-egyenlet a potenciálelmélet alapja. Nebuláris hipotézise szerint a Naprendszer egy forgó gázfelhőből alakult ki.",
+  "discoveries": [
+   "Laplace-egyenlet",
+   "Nebuláris hipotézis"
+  ],
+  "works": [
+   "Mécanique Céleste"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "antoine-lavoisier",
+  "legacyId": "67b5e883ac33cd0a30bffc0d",
+  "name": "Antoine Lavoisier",
+  "sortName": "Lavoisier",
+  "fields": [
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1743-08-26",
+  "died": "1794-05-08",
+  "image": "uploads/tudos_1739975677884.jpg",
+  "bio": "Francia kémikus, a modern kémia megalapítója. Pontos mérésekkel igazolta a tömegmegmaradás törvényét, megmutatta, hogy az égés az oxigénnel való egyesülés, és kidolgozta a kémiai elemek és vegyületek korszerű elnevezési rendszerét. A francia forradalom idején kivégezték.",
+  "discoveries": [
+   "Tömegmegmaradás törvénye",
+   "Oxigén szerepe az égésben"
+  ],
+  "works": [
+   "Traité élémentaire de chimie"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "henrietta-swan-leavitt",
+  "name": "Henrietta Swan Leavitt",
+  "sortName": "Leavitt",
+  "fields": [
+   "csillagaszat"
+  ],
+  "specialties": [
+   "Változócsillagok"
+  ],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1868-07-04",
+  "died": "1921-12-12",
+  "bio": "Amerikai csillagász, a Harvard Obszervatórium egyik „emberi számítógépe”. 1912-ben kimutatta, hogy a cefeidák pulzálási periódusa és fényessége között összefüggés áll fenn, ami lehetővé tette a távoli galaxisok távolságának mérését. Hubble a táguló világegyetem felfedezésénél erre épített.",
+  "discoveries": [
+   "A cefeidák periódus–fényesség összefüggése (1912)"
+  ],
+  "works": [
+   "Periods of 25 Variable Stars in the Small Magellanic Cloud (1912)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "odon-lechner",
+  "legacyId": "67b65246ac33cd0a30bffcdf",
+  "name": "Ödön Lechner",
+  "sortName": "Lechner",
+  "fields": [
+   "mernoki"
+  ],
+  "specialties": [
+   "Építészet"
+  ],
+  "countries": [
+   "Magyarország"
+  ],
+  "born": "1845-08-27",
+  "died": "1914-06-10",
+  "image": "uploads/tudos_1740178213140.jpg",
+  "bio": "Magyar építész, a magyar szecesszió megteremtője. A keleti és magyar népi formavilágot ötvözte a modern építészettel; híres művei az Iparművészeti Múzeum és a Postatakarékpénztár Budapesten, valamint a kecskeméti városháza.",
+  "discoveries": [
+   "Magyar szecesszió megteremtése"
+  ],
+  "works": [
+   "Magyar építészet fejlődése"
+  ],
+  "aliases": [
+   "Lechner Ödön"
+  ]
+ },
+ {
+  "id": "antonie-van-leeuwenhoek",
+  "name": "Antonie van Leeuwenhoek",
+  "sortName": "Leeuwenhoek",
+  "fields": [
+   "biologia"
+  ],
+  "specialties": [
+   "Mikroszkópia",
+   "Mikrobiológia"
+  ],
+  "countries": [
+   "Hollandia"
+  ],
+  "born": "1632-10-24",
+  "died": "1723-08-26",
+  "bio": "Holland posztókereskedő és autodidakta tudós. Egyszerű, de kiváló lencséjű mikroszkópjaival elsőként figyelt meg baktériumokat, egysejtűeket, vörösvérsejteket és hímivarsejteket, amelyeket „állatkáknak” nevezett. Megfigyeléseit a Royal Societynek küldött levelekben tette közzé.",
+  "discoveries": [
+   "Baktériumok és egysejtűek megfigyelése",
+   "Vörösvértestek és hímivarsejtek leírása"
+  ],
+  "works": [
+   "Levelek a Royal Societynek (1673–1723)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "inge-lehmann",
+  "name": "Inge Lehmann",
+  "sortName": "Lehmann",
+  "fields": [
+   "foldtudomanyok"
+  ],
+  "specialties": [
+   "Szeizmológia"
+  ],
+  "countries": [
+   "Dánia"
+  ],
+  "born": "1888-05-13",
+  "died": "1993-02-21",
+  "bio": "Dán szeizmológus. 1936-ban a földrengéshullámok elemzéséből kimutatta, hogy a Föld magjának van egy szilárd belső magja, amelyet a folyékony külső mag vesz körül. 104 éves korában hunyt el.",
+  "discoveries": [
+   "A Föld szilárd belső magjának felfedezése (1936)"
+  ],
+  "works": [
+   "P' (1936)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "georges-lemaitre",
+  "name": "Georges Lemaître",
+  "sortName": "Lemaître",
+  "fields": [
+   "csillagaszat",
+   "fizika"
+  ],
+  "specialties": [
+   "Kozmológia"
+  ],
+  "countries": [
+   "Belgium"
+  ],
+  "born": "1894-07-17",
+  "died": "1966-06-20",
+  "bio": "Belga katolikus pap, csillagász és fizikus. 1927-ben levezette a táguló univerzum modelljét, majd 1931-ben felvetette, hogy a világegyetem egy „ősatomból” keletkezett – ez az ősrobbanás-elmélet előfutára. Hubble megfigyelései később alátámasztották elképzeléseit.",
+  "discoveries": [
+   "A táguló univerzum modellje (1927)",
+   "Az „ősatom” hipotézis, az ősrobbanás-elmélet előfutára"
+  ],
+  "works": [
+   "Un univers homogène de masse constante et de rayon croissant (1927)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "carl-linnaeus",
+  "name": "Carl Linnaeus",
+  "sortName": "Linnaeus",
+  "fields": [
+   "biologia"
+  ],
+  "specialties": [
+   "Rendszertan",
+   "Botanika"
+  ],
+  "countries": [
+   "Svédország"
+  ],
+  "born": "1707",
+  "died": "1778",
+  "bio": "Svéd botanikus és orvos. A Systema Naturae című művében megalapozta a modern biológiai rendszertant és a kettős nevezéktant (nemzetségnév + fajnév), amelyet ma is használunk. Tanítványai világszerte gyűjtöttek növényeket és állatokat.",
+  "discoveries": [
+   "A kettős (binomiális) nevezéktan",
+   "A modern biológiai rendszertan alapjai"
+  ],
+  "works": [
+   "Systema Naturae (1735)",
+   "Species Plantarum (1753)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "nyikolaj-lobacsevszkij",
+  "name": "Nyikolaj Lobacsevszkij",
+  "sortName": "Lobacsevszkij",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Geometria"
+  ],
+  "countries": [
+   "Oroszország"
+  ],
+  "born": "1792-12-01",
+  "died": "1856-02-24",
+  "bio": "Orosz matematikus, a kazanyi egyetem rektora. 1829–30-ban elsőként publikálta a nem-euklideszi, hiperbolikus geometriát, amelyben a párhuzamossági axióma nem érvényes. Kortársai nem értették meg munkáját, ma a geometria egyik legnagyobb forradalmaként tartják számon.",
+  "discoveries": [
+   "Hiperbolikus geometria",
+   "Nem-euklideszi geometria első publikálása"
+  ],
+  "works": [
+   "A geometria alapjairól (1829–30)"
+  ],
+  "aliases": [
+   "Nikolai Lobachevsky",
+   "Lobachevsky"
+  ]
+ },
+ {
+  "id": "hendrik-lorentz",
+  "legacyId": "67b64d99ac33cd0a30bffca9",
+  "name": "Hendrik Lorentz",
+  "sortName": "Lorentz",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Hollandia"
+  ],
+  "born": "1853-07-18",
+  "died": "1928-02-04",
+  "image": "uploads/tudos_1740178269299.jpg",
+  "bio": "Holland fizikus. Elektronelméletével magyarázta a Zeeman-effektust (1902-ben Zeemannel megosztva kapott Nobel-díjat), és levezette a Lorentz-transzformációt, amelyre Einstein a speciális relativitáselméletet építette. Kollégái körében rendkívüli tekintélynek örvendett.",
+  "discoveries": [
+   "Lorentz-transzformáció",
+   "Elektrondinamika alapjai"
+  ],
+  "works": [
+   "The Theory of Electrons"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ada-lovelace",
+  "legacyId": "67b64d99ac33cd0a30bffcaa",
+  "name": "Ada Lovelace",
+  "sortName": "Lovelace",
+  "fields": [
+   "matematika",
+   "informatika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1815-12-10",
+  "died": "1852-11-27",
+  "image": "uploads/tudos_1740135427936.jpg",
+  "bio": "Angol matematikus, Lord Byron lánya. Babbage Analitikai gépéhez fűzött jegyzeteiben leírta az első géppel végrehajtható algoritmust, és felismerte, hogy a gép nemcsak számokkal, hanem szimbólumokkal is dolgozhat, ezért az első programozóként emlegetik.",
+  "discoveries": [
+   "Első számítógépes algoritmus"
+  ],
+  "works": [
+   "Notes on the Analytical Engine"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jan-lukasiewicz",
+  "legacyId": "67b65246ac33cd0a30bffce0",
+  "name": "Jan Łukasiewicz",
+  "sortName": "Łukasiewicz",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Logika"
+  ],
+  "countries": [
+   "Lengyelország"
+  ],
+  "born": "1878-12-21",
+  "died": "1956-02-13",
+  "image": "uploads/tudos_1740177993843.jpg",
+  "bio": "Lengyel logikus és filozófus, a lengyel logikai iskola vezéralakja. Megalkotta a háromértékű logikát és a lengyel jelölést (prefix jelölés), amely a számítástudományban a zárójel nélküli kifejezések kiértékelésének alapja lett.",
+  "discoveries": [
+   "Lengyel logikai jelölés"
+  ],
+  "works": [
+   "Elements of Mathematical Logic"
+  ],
+  "aliases": [
+   "Łukasiewicz Jan",
+   "Lukasiewicz"
+  ]
+ },
+ {
+  "id": "charles-lyell",
+  "name": "Charles Lyell",
+  "sortName": "Lyell",
+  "fields": [
+   "foldtudomanyok"
+  ],
+  "specialties": [
+   "Geológia"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1797-11-14",
+  "died": "1875-02-22",
+  "bio": "Skót geológus. A Principles of Geology című művében azt az elvet védte, hogy a Föld felszínét a múltban ugyanazok a lassú folyamatok formálták, mint amelyeket ma is látunk. A mű nagy hatással volt Darwinra és a földtörténet hosszú időskálájának elfogadására.",
+  "discoveries": [
+   "Az aktualizmus (egyenletes folyamatok elve) népszerűsítése",
+   "A földtörténet hosszú időskálájának elfogadtatása"
+  ],
+  "works": [
+   "Principles of Geology (1830–33)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "guglielmo-marconi",
+  "legacyId": "67b64d99ac33cd0a30bffcb1",
+  "name": "Guglielmo Marconi",
+  "sortName": "Marconi",
+  "fields": [
+   "fizika",
+   "mernoki"
+  ],
+  "specialties": [],
+  "countries": [
+   "Olaszország"
+  ],
+  "born": "1874-04-25",
+  "died": "1937-07-20",
+  "image": "uploads/tudos_1740178295531.jpg",
+  "bio": "Olasz feltaláló és mérnök, a vezeték nélküli távíró fejlesztője. 1901-ben létrehozta az első transzatlanti rádióösszeköttetést. 1909-ben Ferdinand Braunnal megosztva kapott fizikai Nobel-díjat.",
+  "discoveries": [
+   "Vezeték nélküli rádiókommunikáció"
+  ],
+  "works": [
+   "Wireless Telegraphy"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "andrei-markov",
+  "legacyId": "67b64d99ac33cd0a30bffcb0",
+  "name": "Andrei Markov",
+  "sortName": "Markov",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Oroszország"
+  ],
+  "born": "1856-06-14",
+  "died": "1922-07-20",
+  "image": "uploads/tudos_1740138414185.jpg",
+  "bio": "Orosz matematikus. A valószínűségszámításban bevezette a róla elnevezett láncokat, amelyekben a jövő csak a jelen állapottól függ. A Markov-láncok ma a statisztikától a nyelvtechnológiáig és a keresőmotorokig számos területen alapvetők.",
+  "discoveries": [
+   "Markov-láncok"
+  ],
+  "works": [
+   "Theory of Algorithms"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "james-clerk-maxwell",
+  "legacyId": "67b64958ac33cd0a30bffc9b",
+  "name": "James Clerk Maxwell",
+  "sortName": "Maxwell",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1831-06-13",
+  "died": "1879-11-05",
+  "image": "uploads/tudos_1740178320506.jpg",
+  "bio": "Skót fizikus. Négy egyenletben egyesítette az elektromosság, a mágnesesség és a fény elméletét, megmutatva, hogy a fény elektromágneses hullám. A gázmolekulák sebességeloszlása is nevéhez fűződik. Munkája nagy hatással volt Einsteinre; 48 évesen hunyt el.",
+  "discoveries": [
+   "Elektromágneses hullámegyenletek",
+   "Maxwell-Boltzmann eloszlás"
+  ],
+  "works": [
+   "A Treatise on Electricity and Magnetism"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "barbara-mcclintock",
+  "legacyId": "67b64d99ac33cd0a30bffcaf",
+  "name": "Barbara McClintock",
+  "sortName": "McClintock",
+  "fields": [
+   "biologia"
+  ],
+  "specialties": [
+   "Genetika"
+  ],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1902-06-16",
+  "died": "1992-09-02",
+  "image": "uploads/tudos_1740138454750.jpg",
+  "bio": "Amerikai genetikus. Kukoricán végzett kutatásai során felfedezte az „ugráló géneket” (transzpozonokat), amelyek a genomban helyet változtatnak. Eredményeit sokáig elutasították; 1983-ban egyedül kapott orvosi-élettani Nobel-díjat.",
+  "discoveries": [
+   "Ugráló gének (transzpozonok)"
+  ],
+  "works": [
+   "The Discovery and Characterization of Transposable Elements"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "lise-meitner",
+  "legacyId": "67b64d99ac33cd0a30bffcac",
+  "name": "Lise Meitner",
+  "sortName": "Meitner",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Ausztria"
+  ],
+  "born": "1878-11-07",
+  "died": "1968-10-27",
+  "image": "uploads/tudos_1740178344334.jpg",
+  "bio": "Osztrák–svéd fizikus. Unokaöccsével, Otto Frischsel elsőként magyarázta meg elméletileg a maghasadást (1938–39) Otto Hahn kísérleti eredményei alapján. A Nobel-díjat Hahn kapta, Meitner kimaradt; a 109-es elem, a meitnérium az ő nevét viseli.",
+  "discoveries": [
+   "Nukleáris hasadás"
+  ],
+  "works": [
+   "Nuclear Fission"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gregor-mendel",
+  "legacyId": "67b64d99ac33cd0a30bffcab",
+  "name": "Gregor Mendel",
+  "sortName": "Mendel",
+  "fields": [
+   "biologia"
+  ],
+  "specialties": [
+   "Genetika"
+  ],
+  "countries": [
+   "Csehország"
+  ],
+  "born": "1822-07-20",
+  "died": "1884-01-06",
+  "image": "uploads/tudos_1740178368760.jpg",
+  "bio": "Cseh–osztrák szerzetes és természettudós. Borsónövényekkel végzett keresztezési kísérleteiből levezette az öröklődés alapvető törvényeit, de munkáját életében alig vették észre; csak 1900 körül fedezték fel újra. A genetika megalapítójának tekintik.",
+  "discoveries": [
+   "Mendel-törvények"
+  ],
+  "works": [
+   "Experiments on Plant Hybridization"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dmitri-mendeleev",
+  "legacyId": "67b64d99ac33cd0a30bffcad",
+  "name": "Dmitri Mendeleev",
+  "sortName": "Mendeleev",
+  "fields": [
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Oroszország"
+  ],
+  "born": "1834-02-08",
+  "died": "1907-02-02",
+  "image": "uploads/tudos_1740135602153.jpg",
+  "bio": "Orosz kémikus. 1869-ben az elemeket atomtömegük és tulajdonságaik szerint rendszerezte a periódusos rendszerben, és üresen hagyott helyeket a még fel nem fedezett elemeknek, amelyek tulajdonságait előre jelezte (gallium, germánium, szkandium).",
+  "discoveries": [
+   "Periódusos rendszer"
+  ],
+  "works": [
+   "Principles of Chemistry"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "maryam-mirzakhani",
+  "name": "Maryam Mirzakhani",
+  "sortName": "Mirzakhani",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Geometria",
+   "Dinamikai rendszerek"
+  ],
+  "countries": [
+   "Irán",
+   "Egyesült Államok"
+  ],
+  "born": "1977-05-12",
+  "died": "2017-07-14",
+  "bio": "Iráni matematikus, a Stanford Egyetem professzora. A Riemann-felületek moduli tereinek geometriájával és a hiperbolikus felületek dinamikájával foglalkozott. 2014-ben ő lett az első nő, aki Fields-érmet kapott. 40 évesen hunyt el.",
+  "discoveries": [
+   "A Riemann-felületek moduli tereinek geometriája",
+   "Hiperbolikus felületek dinamikája"
+  ],
+  "works": [
+   "Simple Geodesics and Weil–Petersson Volumes of Moduli Spaces of Bordered Riemann Surfaces (2007)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "henry-moseley",
+  "legacyId": "67b64d99ac33cd0a30bffcae",
+  "name": "Henry Moseley",
+  "sortName": "Moseley",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1887-11-23",
+  "died": "1915-08-10",
+  "image": "uploads/tudos_1740178393483.jpg",
+  "bio": "Brit fizikus. Megmérte az elemek röntgenszínképét, és megmutatta, hogy az elemek sorrendjét az atomszám (a mag pozitív töltése) határozza meg, nem az atomtömeg. Az első világháborúban Gallipolinál esett el 27 évesen.",
+  "discoveries": [
+   "Moseley-törvény",
+   "Röntgensugárzás és atomi szerkezet"
+  ],
+  "works": [
+   "The High-Frequency Spectra of the Elements"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "walther-muller",
+  "legacyId": "67b8a61f5d46ce61c6091137",
+  "name": "Walther Müller",
+  "sortName": "Müller",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Atomfizika"
+  ],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1905-09-06",
+  "died": "1979-12-04",
+  "image": "uploads/tudos_1740154399326.jpg",
+  "bio": "Német fizikus. Hans Geiger doktoranduszaként 1928-ban továbbfejlesztette a Geiger-számlálót, így jött létre a Geiger–Müller-cső, a sugárzásmérés ma is széles körben használt detektora.",
+  "discoveries": [
+   "Geiger-Müller számláló"
+  ],
+  "works": [],
+  "aliases": []
+ },
+ {
+  "id": "john-napier",
+  "legacyId": "67b64f0aac33cd0a30bffcb7",
+  "name": "John Napier",
+  "sortName": "Napier",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Skócia"
+  ],
+  "born": "1550-02-01",
+  "died": "1617-04-04",
+  "image": "uploads/tudos_1740178413307.jpg",
+  "bio": "Skót matematikus és földbirtokos. 1614-ben közzétette a logaritmust, amely a nagy számok szorzását összeadássá egyszerűsítette, óriási segítséget adva a csillagászoknak és hajósoknak. Feltalálta a Napier-pálcákat is.",
+  "discoveries": [
+   "Logaritmus",
+   "Napier-pálcák"
+  ],
+  "works": [
+   "Mirifici Logarithmorum Canonis Descriptio"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "john-nash",
+  "name": "John Nash",
+  "sortName": "Nash",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Játékelmélet",
+   "Differenciálgeometria"
+  ],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1928-06-13",
+  "died": "2015-05-23",
+  "bio": "Amerikai matematikus. A játékelméletben bevezette a Nash-egyensúly fogalmát, amely a stratégiai döntések modern elemzésének alapja; ezért 1994-ben közgazdasági Nobel-díjat kapott. A differenciálgeometriában és a parciális differenciálegyenletekben is alapvető eredményeket ért el, 2015-ben Abel-díjat kapott. Életéből készült „A Beautiful Mind” című film.",
+  "discoveries": [
+   "Nash-egyensúly",
+   "Nash-beágyazási tétel",
+   "Eredmények a parciális differenciálegyenletekben"
+  ],
+  "works": [
+   "Non-Cooperative Games (1950)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "claude-louis-navier",
+  "name": "Claude-Louis Navier",
+  "sortName": "Navier",
+  "fields": [
+   "fizika",
+   "mernoki"
+  ],
+  "specialties": [
+   "Folyadékmechanika",
+   "Rugalmasságtan",
+   "Hídépítés"
+  ],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1785-02-10",
+  "died": "1836-08-21",
+  "bio": "Francia mérnök és fizikus. 1822-ben felírta a viszkózus folyadékok mozgásegyenletét, amelyet később Stokes pontosított, így született meg a Navier–Stokes-egyenlet. Az egyenletek megoldásainak létezése és simasága ma is a Clay Intézet hét millenniumi problémájának egyike. Hídépítőként és a rugalmasságtan kutatójaként is jelentős volt.",
+  "discoveries": [
+   "Navier–Stokes-egyenletek (viszkózus folyadékok mozgásegyenlete)",
+   "Rugalmasságtan általános egyenletei",
+   "Függőhidak statikai számítása"
+  ],
+  "works": [
+   "Mémoire sur les lois du mouvement des fluides (1822)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "janos-neumann",
+  "legacyId": "67b4c934038993520ccd3152",
+  "name": "János Neumann",
+  "sortName": "Neumann",
+  "fields": [
+   "matematika",
+   "informatika",
+   "fizika"
+  ],
+  "specialties": [
+   "Kvantummechanika"
+  ],
+  "countries": [
+   "Magyarország",
+   "Egyesült Államok"
+  ],
+  "born": "1903-12-28",
+  "died": "1957-02-08",
+  "image": "uploads/tudos_1739902474133.jpg",
+  "bio": "Magyar származású matematikus, a 20. század egyik legsokoldalúbb tudósa. Hozzájárult a kvantummechanika matematikai megalapozásához, megteremtette a játékelmélet alapjait, kidolgozta a sejtautomaták elméletét, és leírta a tárolt programú számítógép felépítését, amelyet ma is Neumann-elvekként ismerünk. A Manhattan-tervben is részt vett.",
+  "discoveries": [
+   "Neumann-elvek (modern számítógépek architektúrája)",
+   "Játékelmélet alapjai",
+   "Sejtautomaták elmélete",
+   "Numerikus analízis fejlesztése"
+  ],
+  "works": [
+   "Theory of Games and Economic Behavior (1944)",
+   "First Draft of a Report on the EDVAC (1945)"
+  ],
+  "aliases": [
+   "Neumann János",
+   "John von Neumann"
+  ]
+ },
+ {
+  "id": "isaac-newton",
+  "legacyId": "67b4ba6edd8ffb87c9989100",
+  "name": "Isaac Newton",
+  "sortName": "Newton",
+  "fields": [
+   "matematika",
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1643-01-04",
+  "died": "1727-03-31",
+  "image": "uploads/tudos_1739900465676.jpg",
+  "bio": "Angol matematikus és természetfilozófus, a klasszikus fizika megalapozója. A Principia (1687) című művében megfogalmazta a mozgástörvényeket és az egyetemes tömegvonzás törvényét, Leibniztől függetlenül kidolgozta a differenciál- és integrálszámítást, optikai kísérletei pedig megmutatták, hogy a fehér fény színekből áll. Megépítette az első használható tükrös távcsövet is.",
+  "discoveries": [
+   "Gravitációs törvény",
+   "Newton-mozgástörvények",
+   "Klasszikus mechanika alapjai",
+   "Differenciál- és integrálszámítás"
+  ],
+  "works": [
+   "Philosophiæ Naturalis Principia Mathematica",
+   "Opticks"
+  ],
+  "aliases": [
+   "Newton"
+  ]
+ },
+ {
+  "id": "alfred-nobel",
+  "legacyId": "67b64f0aac33cd0a30bffcb8",
+  "name": "Alfred Nobel",
+  "sortName": "Nobel",
+  "fields": [
+   "kemia",
+   "mernoki"
+  ],
+  "specialties": [],
+  "countries": [
+   "Svédország"
+  ],
+  "born": "1833-10-21",
+  "died": "1896-12-10",
+  "image": "uploads/tudos_1740135536140.jpg",
+  "bio": "Svéd vegyész, mérnök és feltaláló. Megalkotta a dinamitot, amely a nitroglicerinnél biztonságosabban kezelhető robbanóanyag volt. Vagyonából alapította a Nobel-díjat, amelyet 1901 óta adnak át.",
+  "discoveries": [
+   "Dinamit (1867)",
+   "Robbantó zselatin"
+  ],
+  "works": [],
+  "aliases": []
+ },
+ {
+  "id": "emmy-noether",
+  "name": "Emmy Noether",
+  "sortName": "Noether",
+  "fields": [
+   "matematika",
+   "fizika"
+  ],
+  "specialties": [
+   "Absztrakt algebra",
+   "Elméleti fizika"
+  ],
+  "countries": [
+   "Németország",
+   "Egyesült Államok"
+  ],
+  "born": "1882-03-23",
+  "died": "1935-04-14",
+  "bio": "Német matematikus, az absztrakt algebra egyik megalapítója. A Noether-tétel szerint a fizikai rendszerek minden folytonos szimmetriájához egy megmaradási törvény tartozik (például az időeltolás-szimmetriához az energiamegmaradás). Nőként sokáig nem kaphatott hivatalos egyetemi állást; 1933-ban az Egyesült Államokba emigrált.",
+  "discoveries": [
+   "Noether-tétel (szimmetriák és megmaradási törvények)",
+   "Az absztrakt algebra, gyűrűk és ideálok elmélete"
+  ],
+  "works": [
+   "Invariante Variationsprobleme (1918)",
+   "Idealtheorie in Ringbereichen (1921)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "georg-ohm",
+  "legacyId": "67b64f0aac33cd0a30bffcba",
+  "name": "Georg Ohm",
+  "sortName": "Ohm",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1789-03-16",
+  "died": "1854-07-06",
+  "image": "uploads/tudos_1740137783200.jpg",
+  "bio": "Német fizikus. 1827-ben megfogalmazta, hogy a vezetőn átfolyó áram arányos a feszültséggel (Ohm törvénye). Eredményeit kezdetben ellenségesen fogadták, később mégis elismerték: az elektromos ellenállás mértékegysége az ohm.",
+  "discoveries": [
+   "Ohm törvénye"
+  ],
+  "works": [
+   "Die galvanische Kette, mathematisch bearbeitet"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "j-robert-oppenheimer",
+  "legacyId": "67b64958ac33cd0a30bffc9c",
+  "name": "J. Robert Oppenheimer",
+  "sortName": "Oppenheimer",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1904-04-22",
+  "died": "1967-02-18",
+  "image": "uploads/tudos_1740178440476.jpg",
+  "bio": "Amerikai elméleti fizikus, a Manhattan-terv los alamosi laboratóriumának tudományos vezetője, az „atombomba atyja”. A háború után az atomenergia nemzetközi ellenőrzése mellett érvelt. Korábban a neutroncsillagok és a gravitációs összeomlás elméletéhez is hozzájárult.",
+  "discoveries": [
+   "Atomfegyver fejlesztése",
+   "Fekete lyukak elmélete"
+  ],
+  "works": [
+   "On Continued Gravitational Contraction"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "hans-christian-orsted",
+  "legacyId": "67b64f0aac33cd0a30bffcb9",
+  "name": "Hans Christian Ørsted",
+  "sortName": "Ørsted",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Dánia"
+  ],
+  "born": "1777-08-14",
+  "died": "1851-03-09",
+  "image": "uploads/tudos_1740178464683.jpg",
+  "bio": "Dán fizikus. 1820-ban észrevette, hogy az elektromos áram eltéríti a közelében lévő iránytűt, ezzel igazolva az elektromosság és a mágnesesség összefüggését. Ez az elektromágnesség tudományának kezdőpontja.",
+  "discoveries": [
+   "Elektromágnesesség felfedezése"
+  ],
+  "works": [
+   "Experiments on the Effect of a Current of Electricity on the Magnetic Needle"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "wilhelm-ostwald",
+  "legacyId": "67b64f0aac33cd0a30bffcbb",
+  "name": "Wilhelm Ostwald",
+  "sortName": "Ostwald",
+  "fields": [
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1853-09-02",
+  "died": "1932-04-04",
+  "image": "uploads/tudos_1740178509043.jpg",
+  "bio": "Balti német kémikus, a fizikai kémia egyik megalapítója. A katalízis és a kémiai egyensúly kutatásáért 1909-ben kémiai Nobel-díjat kapott. Kidolgozta az ammónia salétromsavvá oxidálásának eljárását (Ostwald-eljárás).",
+  "discoveries": [
+   "Katalízis",
+   "Ostwald-féle hígítási törvény"
+  ],
+  "works": [
+   "Lehrbuch der allgemeinen Chemie"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "blaise-pascal",
+  "legacyId": "67b64f0aac33cd0a30bffcbc",
+  "name": "Blaise Pascal",
+  "sortName": "Pascal",
+  "fields": [
+   "matematika",
+   "fizika",
+   "filozofia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1623-06-19",
+  "died": "1662-08-19",
+  "image": "uploads/tudos_1740135565016.jpg",
+  "bio": "Francia matematikus, fizikus és filozófus. A valószínűségszámítás egyik megalapozója, megfogalmazta a folyadékokban terjedő nyomás törvényét (Pascal-törvény), és megépítette az egyik első mechanikus számológépet. A nyomás SI-mértékegysége a pascal.",
+  "discoveries": [
+   "Pascal-háromszög",
+   "Hidrosztatikai nyomás"
+  ],
+  "works": [
+   "Pensées"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "louis-pasteur",
+  "legacyId": "67b8fefa5d46ce61c609117e",
+  "name": "Louis Pasteur",
+  "sortName": "Pasteur",
+  "fields": [
+   "biologia",
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1822-12-27",
+  "died": "1895-09-28",
+  "image": "uploads/tudos_1740178531765.jpg",
+  "bio": "Francia kémikus és mikrobiológus. Megcáfolta az élet „spontán keletkezésének” tanát, kimutatta a mikroorganizmusok szerepét az erjedésben és a betegségekben. Kifejlesztette a pasztőrözést és a veszettség elleni védőoltást.",
+  "discoveries": [
+   "Pasztörizálás",
+   "Vakcina fejlesztése"
+  ],
+  "works": [
+   "Études sur la Bière"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "wolfgang-pauli",
+  "legacyId": "67b8fefa5d46ce61c6091183",
+  "name": "Wolfgang Pauli",
+  "sortName": "Pauli",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Ausztria",
+   "Svájc"
+  ],
+  "born": "1900-04-25",
+  "died": "1958-12-15",
+  "image": "uploads/tudos_1740178554325.jpg",
+  "bio": "Osztrák elméleti fizikus. 1925-ben megfogalmazta a kizárási elvet, amely szerint két fermion nem lehet ugyanabban a kvantumállapotban, és ezzel megmagyarázta az atomok héjszerkezetét. 1945-ben Nobel-díjat kapott; a neutrínó létezését is ő jósolta meg.",
+  "discoveries": [
+   "Pauli-elv"
+  ],
+  "works": [
+   "Theory of Relativity"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "linus-pauling",
+  "legacyId": "67b8fefa5d46ce61c609117c",
+  "name": "Linus Pauling",
+  "sortName": "Pauling",
+  "fields": [
+   "kemia"
+  ],
+  "specialties": [
+   "Biokémia"
+  ],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1901-02-28",
+  "died": "1994-08-19",
+  "image": "uploads/tudos_1740178576842.jpg",
+  "bio": "Amerikai kémikus. A kémiai kötés természetének leírásáért 1954-ben kémiai Nobel-díjat kapott, majd 1962-ben a béke Nobel-díját a nukleáris kísérletek elleni fellépéséért. Felismerte az alfa-hélix szerkezetét a fehérjékben, és a sarlósejtes vérszegénységet „molekuláris betegségként” írta le.",
+  "discoveries": [
+   "Molekuláris kötéselmélet",
+   "Vitaminok szerepe"
+  ],
+  "works": [
+   "The Nature of the Chemical Bond"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "cecilia-payne-gaposchkin",
+  "name": "Cecilia Payne-Gaposchkin",
+  "sortName": "Payne-Gaposchkin",
+  "fields": [
+   "csillagaszat"
+  ],
+  "specialties": [
+   "Asztrofizika",
+   "Csillagok összetétele"
+  ],
+  "countries": [
+   "Egyesült Királyság",
+   "Egyesült Államok"
+  ],
+  "born": "1900-05-10",
+  "died": "1979-12-07",
+  "bio": "Brit–amerikai csillagász. 1925-ös doktori értekezésében megmutatta, hogy a csillagok főként hidrogénből és héliumból állnak. Eredményét először Henry Norris Russell tanácsára félretette, később igazolták; értekezését a csillagászat egyik legfontosabb disszertációjaként tartják számon.",
+  "discoveries": [
+   "A csillagok fő alkotórésze a hidrogén és a hélium",
+   "Csillagok színképtípusa és hőmérséklete közti összefüggés"
+  ],
+  "works": [
+   "Stellar Atmospheres (1925)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "roger-penrose",
+  "name": "Roger Penrose",
+  "sortName": "Penrose",
+  "fields": [
+   "fizika",
+   "matematika"
+  ],
+  "specialties": [
+   "Általános relativitáselmélet",
+   "Kozmológia"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1931-08-08",
+  "died": null,
+  "bio": "Brit matematikus és fizikus. Szingularitási tételeivel megmutatta, hogy a fekete lyukak kialakulása az általános relativitáselmélet természetes következménye (ezért 2020-ban Nobel-díjat kapott). Nevét viseli a kvázikristályok szemléletes példájaként ismert Penrose-csempézés, és közérthető tudományos könyveket is ír.",
+  "discoveries": [
+   "Szingularitási tételek",
+   "Penrose-csempézés",
+   "Penrose-folyamat, twisztorelmélet"
+  ],
+  "works": [
+   "Gravitational Collapse and Space-Time Singularities (1965)",
+   "The Road to Reality (2004)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "grigorij-perelman",
+  "name": "Grigorij Perelman",
+  "sortName": "Perelman",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Topológia",
+   "Geometria"
+  ],
+  "countries": [
+   "Oroszország"
+  ],
+  "born": "1966-06-13",
+  "died": null,
+  "bio": "Orosz matematikus. 2002–2003-ban közzétett cikkeiben bizonyította a Poincaré-sejtést (a háromdimenziós gömb topológiai jellemzése) Hamilton Ricci-folyam módszerére építve. A Fields-érmet (2006) és a Clay Intézet millenniumi díját (2010) is visszautasította, és visszavonult a nyilvánosság elől.",
+  "discoveries": [
+   "A Poincaré-sejtés bizonyítása",
+   "A geometrizációs sejtés bizonyítása (Thurston)"
+  ],
+  "works": [
+   "The Entropy Formula for the Ricci Flow and Its Geometric Applications (2002)"
+  ],
+  "aliases": [
+   "Grigori Perelman"
+  ]
+ },
+ {
+  "id": "max-planck",
+  "legacyId": "67b64f0aac33cd0a30bffcbd",
+  "name": "Max Planck",
+  "sortName": "Planck",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1858-04-23",
+  "died": "1947-10-04",
+  "image": "uploads/tudos_1740135374431.jpg",
+  "bio": "Német fizikus, a kvantumelmélet megalapítója. 1900-ban a hőmérsékleti sugárzás magyarázatához feltételezte, hogy az energia csak adagokban (kvantumokban) cserélődik, ami megnyitotta az utat a kvantumfizika felé. 1918-ban kapott Nobel-díjat.",
+  "discoveries": [
+   "Kvantummechanika alapjai",
+   "Planck-állandó"
+  ],
+  "works": [
+   "Origin and Development of the Quantum Theory"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "henri-poincare",
+  "legacyId": "67b64f0aac33cd0a30bffcbf",
+  "name": "Henri Poincaré",
+  "sortName": "Poincaré",
+  "fields": [
+   "matematika",
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Franciaország"
+  ],
+  "born": "1854-04-29",
+  "died": "1912-07-17",
+  "image": "uploads/tudos_1740178601052.jpg",
+  "bio": "Francia matematikus, fizikus és filozófus, az utolsó „univerzális” matematikus. A háromtest-problémán dolgozva megalapozta a kaotikus rendszerek vizsgálatát, hozzájárult a speciális relativitáselmélethez és a topológiához. Híres sejtését Grigorij Perelman bizonyította.",
+  "discoveries": [
+   "Káoszelmélet",
+   "Poincaré-sejtés"
+  ],
+  "works": [
+   "Science and Hypothesis"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gyorgy-polya",
+  "name": "György Pólya",
+  "sortName": "Pólya",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Kombinatorika",
+   "Valószínűségszámítás",
+   "Matematikadidaktika"
+  ],
+  "countries": [
+   "Magyarország",
+   "Egyesült Államok"
+  ],
+  "born": "1887-12-13",
+  "died": "1985-09-07",
+  "bio": "Magyar származású matematikus, Budapesten született, később Zürichben és Stanfordban tanított. Az analízis, a kombinatorika és a valószínűségszámítás mellett a problémamegoldás módszertanával írt világhírű könyvet („Hogyan oldjuk meg?”, 1945), amely a világ egyik legolvasottabb matematikai könyve lett.",
+  "discoveries": [
+   "A matematikai problémamegoldás heurisztikája",
+   "Pólya-féle enumerációs tétel"
+  ],
+  "works": [
+   "How to Solve It (1945)",
+   "Mathematics and Plausible Reasoning (1954)"
+  ],
+  "aliases": [
+   "Pólya György",
+   "George Pólya"
+  ]
+ },
+ {
+  "id": "joseph-priestley",
+  "legacyId": "67b64958ac33cd0a30bffc9d",
+  "name": "Joseph Priestley",
+  "sortName": "Priestley",
+  "fields": [
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1733-03-13",
+  "died": "1804-02-06",
+  "image": "uploads/tudos_1740178622359.jpg",
+  "bio": "Angol kémikus, lelkész és filozófus. 1774-ben izolálta az oxigént (Scheelétől függetlenül), több más gázt is felfedezett, és megmutatta, hogy a növények helyreállítják a „megromlott” levegőt. Szódavizet is készített.",
+  "discoveries": [
+   "Oxigén felfedezése"
+  ],
+  "works": [
+   "Experiments and Observations on Different Kinds of Air"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "klaudiosz-ptolemaiosz",
+  "name": "Klaudiosz Ptolemaiosz",
+  "sortName": "Ptolemaiosz",
+  "fields": [
+   "csillagaszat",
+   "matematika"
+  ],
+  "specialties": [
+   "Geocentrikus világkép",
+   "Földrajz",
+   "Optika"
+  ],
+  "countries": [
+   "Ókori Egyiptom"
+  ],
+  "born": "100",
+  "died": "170",
+  "approx": true,
+  "bio": "Egyiptomban élő görög csillagász, matematikus és földrajztudós. Az Almagest szerzője, amely a geocentrikus világképet matematikai rendszerbe foglalta, és több mint tizennégy évszázadon át meghatározta a csillagászatot. Foglalkozott optikával és földrajzzal is.",
+  "discoveries": [
+   "A geocentrikus világkép matematikai rendszere",
+   "Földrajzi koordináták használata"
+  ],
+  "works": [
+   "Almagest",
+   "Geographia"
+  ],
+  "aliases": [
+   "Claudius Ptolemy",
+   "Ptolemy"
+  ]
+ },
+ {
+  "id": "c-v-raman",
+  "legacyId": "67b650a3ac33cd0a30bffcc8",
+  "name": "C.V. Raman",
+  "sortName": "Raman",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "India"
+  ],
+  "born": "1888-11-07",
+  "died": "1970-11-21",
+  "image": "uploads/tudos_1740138488442.jpg",
+  "bio": "Indiai fizikus. 1928-ban felfedezte, hogy a molekulákon szóródó fény egy része megváltoztatja a hullámhosszát (Raman-szórás). Ezért 1930-ban kapott fizikai Nobel-díjat, ő volt az első ázsiai tudós, aki természettudományi Nobel-díjat nyert.",
+  "discoveries": [
+   "Raman-szórás"
+  ],
+  "works": [
+   "Molecular Diffraction of Light"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "srinivasa-ramanujan",
+  "legacyId": "67b650a3ac33cd0a30bffcc9",
+  "name": "Srinivasa Ramanujan",
+  "sortName": "Ramanujan",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [],
+  "countries": [
+   "India"
+  ],
+  "born": "1887-12-22",
+  "died": "1920-04-26",
+  "image": "uploads/tudos_1740178648957.jpg",
+  "bio": "Indiai matematikus, autodidakta zseni. Szinte formális képzés nélkül több ezer tételt és képletet jegyzett fel a számelmélet, a végtelen sorok és a törtek területén. Angliában G. H. Hardyval dolgozott együtt, 32 évesen hunyt el.",
+  "discoveries": [
+   "Ramanujan-prímek",
+   "Ramanujan thetafüggvény"
+  ],
+  "works": [
+   "Notebooks of Srinivasa Ramanujan"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "santiago-ramon-y-cajal",
+  "name": "Santiago Ramón y Cajal",
+  "sortName": "Ramón y Cajal",
+  "fields": [
+   "orvostudomany",
+   "biologia"
+  ],
+  "specialties": [
+   "Idegtudomány",
+   "Hisztológia"
+  ],
+  "countries": [
+   "Spanyolország"
+  ],
+  "born": "1852-05-01",
+  "died": "1934-10-17",
+  "bio": "Spanyol hisztológus. Golgi festési eljárásának továbbfejlesztésével kimutatta, hogy az idegrendszer önálló sejtekből, neuronokból épül fel; ő a neurontan megalapítója. 1906-ban Camillo Golgival megosztva kapott orvosi-élettani Nobel-díjat. Pontos rajzai ma is a neurotudomány klasszikusai.",
+  "discoveries": [
+   "Neurontan (az idegrendszer különálló sejtekből épül fel)",
+   "Az idegsejtek részletes leírása"
+  ],
+  "works": [
+   "Textura del sistema nervioso del hombre y de los vertebrados (1899–1904)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "prafulla-chandra-ray",
+  "legacyId": "67b64f0aac33cd0a30bffcbe",
+  "name": "Prafulla Chandra Ray",
+  "sortName": "Ray",
+  "fields": [
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "India"
+  ],
+  "born": "1861-08-02",
+  "died": "1944-06-16",
+  "image": "uploads/tudos_1740178669107.jpg",
+  "bio": "Indiai kémikus és oktató. 1896-ban előállította a higany(I)-nitritet, az indiai kémiai ipar úttörője volt, megalapította a Bengal Chemical and Pharmaceutical Works vállalatot, és megírta az indiai kémia történetét.",
+  "discoveries": [
+   "Nitrátvegyületek tanulmányozása"
+  ],
+  "works": [
+   "A History of Hindu Chemistry"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "alfred-renyi",
+  "name": "Alfréd Rényi",
+  "sortName": "Rényi",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Valószínűségszámítás",
+   "Információelmélet",
+   "Gráfelmélet"
+  ],
+  "countries": [
+   "Magyarország"
+  ],
+  "born": "1921-03-20",
+  "died": "1970-02-01",
+  "bio": "Magyar matematikus. A valószínűségszámításban, az információelméletben és a számelméletben alkotott maradandót, Erdős Pállal megalapozta a véletlen gráfok elméletét. Nevét viseli Budapesten a Rényi Alfréd Matematikai Kutatóintézet.",
+  "discoveries": [
+   "Erdős–Rényi véletlen gráfok",
+   "Rényi-entrópia",
+   "Prímszámok additív problémái"
+  ],
+  "works": [
+   "On the Evolution of Random Graphs (1960, Erdős Pállal)"
+  ],
+  "aliases": [
+   "Rényi Alfréd"
+  ]
+ },
+ {
+  "id": "charles-richter",
+  "legacyId": "67b8a6e85d46ce61c609113b",
+  "name": "Charles Richter",
+  "sortName": "Richter",
+  "fields": [
+   "foldtudomanyok",
+   "fizika"
+  ],
+  "specialties": [
+   "Szeizmológia"
+  ],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1900-04-26",
+  "died": "1985-09-30",
+  "image": "uploads/tudos_1740154600520.jpg",
+  "bio": "Amerikai szeizmológus. Beno Gutenberggel 1935-ben kidolgozta a földrengések erősségének mérésére szolgáló magnitúdóskálát, amelyet Richter-skálaként ismerünk. A skála logaritmikus: egy egységnyi növekedés tízszeres rezgési amplitúdót jelent.",
+  "discoveries": [
+   "Richter-skála"
+  ],
+  "works": [
+   "Seismicity of the Earth"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "bernhard-riemann",
+  "name": "Bernhard Riemann",
+  "sortName": "Riemann",
+  "fields": [
+   "matematika",
+   "fizika"
+  ],
+  "specialties": [
+   "Differenciálgeometria",
+   "Számelmélet",
+   "Komplex függvénytan"
+  ],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1826-09-17",
+  "died": "1866-07-20",
+  "bio": "Német matematikus, aki a 19. század közepén több területen is új irányt szabott. Bevezette a görbült terek általános geometriáját, amely később Einstein általános relativitáselméletének matematikai kerete lett. 1859-es cikkében a prímszámok eloszlását a komplex zéta-függvény zérushelyeivel kapcsolta össze; a Riemann-sejtés ma is az egyik legnagyobb megoldatlan matematikai probléma. Alig 39 évet élt.",
+  "discoveries": [
+   "Riemann-geometria (görbült terek általános elmélete)",
+   "Riemann-hipotézis",
+   "Riemann-integrál",
+   "Riemann-felületek"
+  ],
+  "works": [
+   "Über die Hypothesen, welche der Geometrie zu Grunde liegen (1854)",
+   "Über die Anzahl der Primzahlen unter einer gegebenen Grösse (1859)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "frigyes-riesz",
+  "name": "Frigyes Riesz",
+  "sortName": "Riesz",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Funkcionálanalízis"
+  ],
+  "countries": [
+   "Magyarország"
+  ],
+  "born": "1880-01-22",
+  "died": "1956-02-28",
+  "bio": "Magyar matematikus, a funkcionálanalízis egyik megalapítója. Nevét viseli a Riesz-féle reprezentációs tétel és a Riesz–Fischer-tétel. A kolozsvári egyetemmel együtt költözött Szegedre, ahol a híres szegedi matematikai iskola egyik vezéralakja lett.",
+  "discoveries": [
+   "Riesz-féle reprezentációs tétel",
+   "Riesz–Fischer-tétel",
+   "A funkcionálanalízis alapjai"
+  ],
+  "works": [
+   "Leçons d'analyse fonctionnelle (1952, Szőkefalvi-Nagy Bélával)"
+  ],
+  "aliases": [
+   "Riesz Frigyes"
+  ]
+ },
+ {
+  "id": "dennis-ritchie",
+  "name": "Dennis Ritchie",
+  "sortName": "Ritchie",
+  "fields": [
+   "informatika"
+  ],
+  "specialties": [
+   "Programozási nyelvek",
+   "Operációs rendszerek"
+  ],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1941",
+  "died": "2011",
+  "bio": "Amerikai számítástechnikus a Bell Labsnál. Megalkotta a C programozási nyelvet, és Ken Thompsonnal közösen a Unix operációs rendszert, amelyek ma a legtöbb modern szoftver (Linux, macOS, Android) alapját adják. 1983-ban Turing-díjat kaptak.",
+  "discoveries": [
+   "A C programozási nyelv",
+   "A Unix operációs rendszer (Ken Thompsonnal)"
+  ],
+  "works": [
+   "The C Programming Language (1978, Brian Kernighannel)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "wilhelm-rontgen",
+  "legacyId": "67b650a3ac33cd0a30bffcca",
+  "name": "Wilhelm Röntgen",
+  "sortName": "Röntgen",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1845-03-27",
+  "died": "1923-02-10",
+  "image": "uploads/tudos_1740178700018.jpg",
+  "bio": "Német fizikus. 1895-ben felfedezte az X-sugarakat, amelyeket ma röntgensugárzásnak nevezünk. Felfedezéséért 1901-ben megkapta az első fizikai Nobel-díjat; az orvosi képalkotás forradalmát indította el.",
+  "discoveries": [
+   "Röntgensugarak felfedezése"
+  ],
+  "works": [
+   "Über eine neue Art von Strahlen"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "erno-rubik",
+  "name": "Ernő Rubik",
+  "sortName": "Rubik",
+  "fields": [
+   "mernoki"
+  ],
+  "specialties": [
+   "Építészet",
+   "Játéktervezés"
+  ],
+  "countries": [
+   "Magyarország"
+  ],
+  "born": "1944-07-13",
+  "died": null,
+  "bio": "Magyar építész, feltaláló és egyetemi tanár. 1974-ben megalkotta a róla elnevezett „bűvös kockát”, amely a térbeli gondolkodás eszközévé, és világszerte több százmillió példányban elkelt játékká vált. A csoportelmélet szemléletes példájaként a matematikaoktatásban is használják.",
+  "discoveries": [
+   "A Rubik-kocka (1974)"
+  ],
+  "works": [],
+  "aliases": [
+   "Rubik Ernő"
+  ]
+ },
+ {
+  "id": "vera-rubin",
+  "name": "Vera Rubin",
+  "sortName": "Rubin",
+  "fields": [
+   "csillagaszat"
+  ],
+  "specialties": [
+   "Galaxisok",
+   "Sötét anyag"
+  ],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1928-07-23",
+  "died": "2016-12-25",
+  "bio": "Amerikai csillagász. Galaxisok forgási sebességét mérte, és megállapította, hogy a külső csillagok a vártnál sokkal gyorsabban keringenek, ami a láthatatlan sötét anyag létezésére utal. Munkájával a sötét anyag kutatásának egyik megalapozója lett.",
+  "discoveries": [
+   "Galaxisok forgási görbéi",
+   "A sötét anyag létezésének megfigyelési bizonyítékai"
+  ],
+  "works": [
+   "Rotation of the Andromeda Nebula from a Spectroscopic Survey of Emission Regions (1970)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ernest-rutherford",
+  "legacyId": "67b650a3ac33cd0a30bffccb",
+  "name": "Ernest Rutherford",
+  "sortName": "Rutherford",
+  "fields": [
+   "kemia",
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1871-08-30",
+  "died": "1937-10-19",
+  "image": "uploads/tudos_1740178873891.jpg",
+  "bio": "Új-zélandi származású brit fizikus. Megmutatta, hogy a radioaktivitás az atomok átalakulása, majd 1911-ben az aranyfólián végzett szórási kísérletek alapján felfedezte az atommagot. 1908-ban kémiai Nobel-díjat kapott, a kísérleti magfizika atyjának tekintik.",
+  "discoveries": [
+   "Atommag felfedezése",
+   "Radioaktív bomlás"
+  ],
+  "works": [
+   "Radioactive Transformations"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "carl-sagan",
+  "legacyId": "67b650a3ac33cd0a30bffccd",
+  "name": "Carl Sagan",
+  "sortName": "Sagan",
+  "fields": [
+   "csillagaszat"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1934-11-09",
+  "died": "1996-12-20",
+  "image": "uploads/tudos_1740178898298.jpg",
+  "bio": "Amerikai csillagász, planetológus és tudománynépszerűsítő. Részt vett több NASA-küldetésben (Viking, Voyager aranylemez), kutatta a Vénusz üvegházhatását és az élet lehetőségét más égitesteken. Az 1980-as „Cosmos” tévésorozattal milliókhoz juttatta el a tudományt.",
+  "discoveries": [
+   "Planetológia",
+   "SETI"
+  ],
+  "works": [
+   "Cosmos"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "abdus-salam",
+  "legacyId": "67b650a3ac33cd0a30bffccc",
+  "name": "Abdus Salam",
+  "sortName": "Salam",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Kvantummechanika"
+  ],
+  "countries": [
+   "Pakisztán"
+  ],
+  "born": "1926-01-29",
+  "died": "1996-11-21",
+  "image": "uploads/tudos_1740133235903.jpg",
+  "bio": "Pakisztáni elméleti fizikus. Weinberggel és Glashow-val egységesen írta le az elektromágneses és a gyenge kölcsönhatást (elektrogyenge elmélet), amiért 1979-ben megosztva kaptak Nobel-díjat. Ő az első muszlim természettudományi Nobel-díjas, és megalapította a triesztei ICTP-t.",
+  "discoveries": [
+   "Elektrogyenge kölcsönhatás"
+  ],
+  "works": [
+   "Gauge Unification of Fundamental Forces"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jonas-salk",
+  "legacyId": "67b8fefa5d46ce61c609117f",
+  "name": "Jonas Salk",
+  "sortName": "Salk",
+  "fields": [
+   "orvostudomany"
+  ],
+  "specialties": [
+   "Virológia"
+  ],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1914-10-28",
+  "died": "1995-06-23",
+  "image": "uploads/tudos_1740178918814.jpg",
+  "bio": "Amerikai orvos és virológus. 1955-ben bemutatta az első hatékony gyermekbénulás (polio) elleni inaktivált vakcinát, amely drasztikusan csökkentette az esetszámot. Találmányát nem szabadalmaztatta.",
+  "discoveries": [
+   "Polio vakcina"
+  ],
+  "works": [
+   "Man Unfolding"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "erwin-schrodinger",
+  "legacyId": "67b85b4e3799707028146fb2",
+  "name": "Erwin Schrödinger",
+  "sortName": "Schrödinger",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Kvantummechanika"
+  ],
+  "countries": [
+   "Ausztria"
+  ],
+  "born": "1887-08-12",
+  "died": "1961-01-04",
+  "image": "uploads/tudos_1740135246359.jpg",
+  "bio": "Osztrák fizikus. 1926-ban felírta a hullámegyenletet, amely a kvantumrendszerek időbeli fejlődését írja le. A „Schrödinger macskája” gondolatkísérlettel a kvantummechanika koppenhágai értelmezésének furcsaságaira hívta fel a figyelmet. 1933-ban kapott Nobel-díjat.",
+  "discoveries": [
+   "Schrödinger-egyenlet",
+   "kvantummechanikai szuperpozíció"
+  ],
+  "works": [
+   "Quantisierung als Eigenwertproblem (1926)",
+   "What Is Life? (1944)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "karl-schwarzschild",
+  "name": "Karl Schwarzschild",
+  "sortName": "Schwarzschild",
+  "fields": [
+   "csillagaszat",
+   "fizika"
+  ],
+  "specialties": [
+   "Asztrofizika",
+   "Általános relativitáselmélet"
+  ],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1873-10-09",
+  "died": "1916-05-11",
+  "bio": "Német csillagász és fizikus. 1916-ban, nem sokkal Einstein általános relativitáselméletének megjelenése után megtalálta az egyenletek első pontos megoldását egy gömbszimmetrikus tömeg körül, amely a fekete lyuk elméleti alapja. Az első világháború keleti frontján szerzett betegségben, 42 évesen hunyt el.",
+  "discoveries": [
+   "Schwarzschild-megoldás (fekete lyuk metrika)",
+   "Schwarzschild-sugár"
+  ],
+  "works": [
+   "Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie (1916)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ignac-semmelweis",
+  "legacyId": "67b8fefa5d46ce61c6091187",
+  "name": "Ignác Semmelweis",
+  "sortName": "Semmelweis",
+  "fields": [
+   "orvostudomany"
+  ],
+  "specialties": [],
+  "countries": [
+   "Magyarország"
+  ],
+  "born": "1818-07-01",
+  "died": "1865-08-13",
+  "image": "uploads/tudos_1740178940132.jpg",
+  "bio": "Magyar orvos, „az anyák megmentője”. 1847-ben bevezette a kötelező klóros kézmosást a bécsi szülészeten, ezzel drasztikusan csökkentette a gyermekágyi láz okozta halálozást. Felfedezését kortársai elutasították; igazát később Pasteur és Lister munkái igazolták.",
+  "discoveries": [
+   "Kézmosás szerepe a fertőzések megelőzésében"
+  ],
+  "works": [
+   "Die Ätiologie, der Begriff und die Prophylaxis des Kindbettfiebers"
+  ],
+  "aliases": [
+   "Semmelweis Ignác",
+   "Ignaz Semmelweis"
+  ]
+ },
+ {
+  "id": "claude-shannon",
+  "legacyId": "67b8fefa5d46ce61c609117a",
+  "name": "Claude Shannon",
+  "sortName": "Shannon",
+  "fields": [
+   "matematika",
+   "informatika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Államok"
+  ],
+  "born": "1916-04-30",
+  "died": "2001-02-24",
+  "image": "uploads/tudos_1740178963299.jpg",
+  "bio": "Amerikai matematikus és mérnök, az információelmélet atyja. 1948-as cikkében bevezette a bit és az információ entrópiájának fogalmát, és megmutatta, hogy zajos csatornán is lehetséges megbízható kommunikáció. Mesterdolgozatában a logikai áramköröket Boole-algebrával írta le.",
+  "discoveries": [
+   "Információelmélet"
+  ],
+  "works": [
+   "A Mathematical Theory of Communication"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "george-gabriel-stokes",
+  "name": "George Gabriel Stokes",
+  "sortName": "Stokes",
+  "fields": [
+   "fizika",
+   "matematika"
+  ],
+  "specialties": [
+   "Folyadékmechanika",
+   "Optika",
+   "Vektoranalízis"
+  ],
+  "countries": [
+   "Írország",
+   "Egyesült Királyság"
+  ],
+  "born": "1819-08-13",
+  "died": "1903-02-01",
+  "bio": "Ír születésű, Cambridge-ben dolgozó matematikus és fizikus. Pontosította a viszkózus folyadékok mozgását leíró egyenleteket (Navier–Stokes-egyenlet), levezette a folyadékban mozgó gömb ellenállását (Stokes-törvény), és megmagyarázta a fluoreszcenciát. A vektoranalízis Stokes-tétele is az ő nevét viseli.",
+  "discoveries": [
+   "Navier–Stokes-egyenletek (általános viszkózus áramlás)",
+   "Stokes-törvény (gömb ellenállása viszkózus közegben)",
+   "Stokes-tétel a vektoranalízisben",
+   "Fluoreszcencia magyarázata"
+  ],
+  "works": [
+   "On the Theories of the Internal Friction of Fluids in Motion (1845)",
+   "On the Change of Refrangibility of Light (1852)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "bjarne-stroustrup",
+  "legacyId": "67b8fefa5d46ce61c6091179",
+  "name": "Bjarne Stroustrup",
+  "sortName": "Stroustrup",
+  "fields": [
+   "informatika"
+  ],
+  "specialties": [
+   "Számítástechnika"
+  ],
+  "countries": [
+   "Dánia"
+  ],
+  "born": "1950-12-30",
+  "died": null,
+  "image": "uploads/tudos_1740179009168.jpg",
+  "bio": "Dán számítástudós. 1979-től fejlesztette a C++ programozási nyelvet, amely a C nyelvet objektumorientált és általános programozási eszközökkel bővítette. A nyelv ma is a rendszer- és játékszoftverek egyik alapja.",
+  "discoveries": [
+   "C++ programozási nyelv"
+  ],
+  "works": [
+   "The C++ Programming Language"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "albert-szent-gyorgyi",
+  "legacyId": "67b8fefa5d46ce61c6091186",
+  "name": "Albert Szent-Györgyi",
+  "sortName": "Szent-Györgyi",
+  "fields": [
+   "orvostudomany",
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Magyarország"
+  ],
+  "born": "1893-09-16",
+  "died": "1986-10-22",
+  "image": "uploads/tudos_1740179034037.jpg",
+  "bio": "Magyar biokémikus. Szegeden izolálta a C-vitamint (aszkorbinsavat) a paprikából, és tisztázta szerepét a sejtlégzésben, amiért 1937-ben orvosi-élettani Nobel-díjat kapott. Később az izomműködés biokémiáját kutatta.",
+  "discoveries": [
+   "C-vitamin"
+  ],
+  "works": [
+   "Bioenergetics"
+  ],
+  "aliases": [
+   "Szent-Györgyi Albert"
+  ]
+ },
+ {
+  "id": "leo-szilard",
+  "legacyId": "67b8fefa5d46ce61c6091185",
+  "name": "Leó Szilárd",
+  "sortName": "Szilárd",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Magyarország",
+   "Egyesült Államok"
+  ],
+  "born": "1898-02-11",
+  "died": "1964-05-30",
+  "image": "uploads/tudos_1740178245850.jpg",
+  "bio": "Magyar származású fizikus. 1933-ban felismerte a magláncreakció lehetőségét, Fermivel az első atommáglya tervezésén dolgozott, Einsteinnel együtt aláírta a Roosevelt elnöknek küldött híres levelet. A háború után az atomfegyverek ellen szállt síkra, később a molekuláris biológia felé fordult.",
+  "discoveries": [
+   "Láncreakció",
+   "Atombomba elmélete"
+  ],
+  "works": [
+   "The Voice of the Dolphins"
+  ],
+  "aliases": [
+   "Szilárd Leó",
+   "Leo Szilard"
+  ]
+ },
+ {
+  "id": "terence-tao",
+  "name": "Terence Tao",
+  "sortName": "Tao",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Analízis",
+   "Számelmélet",
+   "Kombinatorika"
+  ],
+  "countries": [
+   "Ausztrália",
+   "Egyesült Államok"
+  ],
+  "born": "1975-07-17",
+  "died": null,
+  "bio": "Ausztrál–amerikai matematikus, gyerekzseni. Ben Greennel bebizonyította, hogy a prímszámok között tetszőlegesen hosszú számtani sorozatok léteznek (Green–Tao-tétel, 2004). Az analízis, a számelmélet és a differenciálegyenletek terén ért el kiemelkedő eredményeket; 2006-ban Fields-érmet kapott.",
+  "discoveries": [
+   "Green–Tao-tétel (tetszőlegesen hosszú számtani sorozatok a prímek között)",
+   "Eredmények a differenciálegyenletek és a harmonikus analízis területén"
+  ],
+  "works": [
+   "The Primes Contain Arbitrarily Long Arithmetic Progressions (2008, Ben Greennel)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ede-teller",
+  "legacyId": "67b8fefa5d46ce61c6091180",
+  "name": "Ede Teller",
+  "sortName": "Teller",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Magyarország",
+   "Egyesült Államok"
+  ],
+  "born": "1908-01-15",
+  "died": "2003-09-09",
+  "image": "uploads/tudos_1740179053857.jpg",
+  "bio": "Magyar származású amerikai fizikus. A Manhattan-terv résztvevője és a hidrogénbomba kifejlesztésének egyik vezetője, ezért „a hidrogénbomba atyjaként” emlegetik. Közéleti szerepe vitatott volt, többek között az Oppenheimer-ügyben tett tanúvallomása miatt.",
+  "discoveries": [
+   "Hidrogénbomba"
+  ],
+  "works": [
+   "Energy from Heaven and Earth"
+  ],
+  "aliases": [
+   "Teller Ede",
+   "Edward Teller"
+  ]
+ },
+ {
+  "id": "nikola-tesla",
+  "legacyId": "67b4cfb23b5631d05717a2c3",
+  "name": "Nikola Tesla",
+  "sortName": "Tesla",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Elektromágneses mezők",
+   "Villamosság"
+  ],
+  "countries": [
+   "Szerbia",
+   "Egyesült Államok"
+  ],
+  "born": "1856-07-10",
+  "died": "1943-01-07",
+  "image": "uploads/tudos_1739902898336.jpg",
+  "bio": "Szerb származású feltaláló és villamosmérnök. A többfázisú váltakozó áramú rendszer és az aszinkron motor kidolgozásával megalapozta a modern villamosenergia-hálózatokat, kísérletezett a vezeték nélküli energiaátvitellel és a rádiótechnikával. Nevét viseli a nagyfeszültségű rezonáns transzformátor, a Tesla-tekercs, valamint a mágneses fluxussűrűség SI-mértékegysége.",
+  "discoveries": [
+   "Tesla tekercs",
+   "Aszinkron motor",
+   "Rádiótechnika",
+   "Váltakozó áram"
+  ],
+  "works": [
+   "A New System of Alternating Current Motors and Transformers (1888)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "j-j-thomson",
+  "name": "J. J. Thomson",
+  "sortName": "Thomson",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Atomfizika",
+   "Katódsugarak"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1856-12-18",
+  "died": "1940-08-30",
+  "bio": "Brit fizikus. 1897-ben katódsugárkísérletekkel felfedezte az elektront, az első ismert szubatomi részecskét. 1906-ban kapott fizikai Nobel-díjat; tanítványai közül többen is Nobel-díjasok lettek, fia, G. P. Thomson is.",
+  "discoveries": [
+   "Az elektron felfedezése (1897)",
+   "Tömegspektrometria úttörője",
+   "Az atom „mazsolás puding” modellje"
+  ],
+  "works": [
+   "Cathode Rays (1897)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "alan-turing",
+  "legacyId": "67b495bd4e690e2ff73d9cf3",
+  "name": "Alan Turing",
+  "sortName": "Turing",
+  "fields": [
+   "matematika",
+   "informatika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1912-06-23",
+  "died": "1954-06-07",
+  "image": "uploads/alan_turing.png",
+  "bio": "Brit matematikus és logikus, az elméleti számítástudomány egyik megalapítója. 1936-ban leírta a róla elnevezett absztrakt gépet, amely a „kiszámíthatóság” fogalmának máig használt modellje. A második világháborúban a bletchley parki kódfejtők között dolgozott, 1950-es cikkében pedig felvetette a gondolkodó gépek kérdését és a később róla elnevezett tesztet.",
+  "discoveries": [
+   "Turing-gép",
+   "Mesterséges intelligencia alapjai"
+  ],
+  "works": [
+   "Computing Machinery and Intelligence"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "stanislaw-ulam",
+  "legacyId": "67b8fefa5d46ce61c6091181",
+  "name": "Stanisław Ulam",
+  "sortName": "Ulam",
+  "fields": [
+   "matematika",
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Lengyelország",
+   "Egyesült Államok"
+  ],
+  "born": "1909-04-13",
+  "died": "1984-05-13",
+  "image": "uploads/tudos_1740178983929.jpg",
+  "bio": "Lengyel–amerikai matematikus. Neumann Jánossal kifejlesztette a Monte Carlo módszert, részt vett a Manhattan-tervben és a hidrogénbomba kidolgozásában (Teller–Ulam-konfiguráció). Önéletrajza, az „Adventures of a Mathematician” a kor tudósvilágának élő krónikája.",
+  "discoveries": [
+   "Monte Carlo módszer"
+  ],
+  "works": [
+   "Adventures of a Mathematician"
+  ],
+  "aliases": [
+   "Ulam Stanisław",
+   "Stanislaw Ulam"
+  ]
+ },
+ {
+  "id": "alessandro-volta",
+  "legacyId": "67b5e883ac33cd0a30bffc0b",
+  "name": "Alessandro Volta",
+  "sortName": "Volta",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Olaszország"
+  ],
+  "born": "1745-02-18",
+  "died": "1827-03-05",
+  "image": "uploads/tudos_1739975391623.jpg",
+  "bio": "Olasz fizikus. 1800-ban feltalálta a Volta-oszlopot, az első tartós egyenáramot szolgáltató elektromos elemet, ezzel az áramot a statikus elektromosságtól függetlenül lehetett vizsgálni. A feszültség mértékegysége, a volt, az ő nevét őrzi.",
+  "discoveries": [
+   "Elektromos áramkör",
+   "Volta-oszlop (első elektromos elem)"
+  ],
+  "works": [
+   "Le lettere del Signor Don Alessandro Volta"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "alfred-russel-wallace",
+  "name": "Alfred Russel Wallace",
+  "sortName": "Wallace",
+  "fields": [
+   "biologia"
+  ],
+  "specialties": [
+   "Evolúció",
+   "Biogeográfia"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1823-01-08",
+  "died": "1913-11-07",
+  "bio": "Brit természettudós, felfedező és biogeográfus. A Maláj-szigetvilágban végzett kutatásai alapján Darwintól függetlenül ő is eljutott a természetes szelekció gondolatához (1858), majd az állatfajok földrajzi elterjedése alapján azonosította a róla elnevezett Wallace-vonalat. Az állatföldrajz egyik megalapítója.",
+  "discoveries": [
+   "A természetes szelekció elve (Darwintól függetlenül)",
+   "Wallace-vonal",
+   "Az állatföldrajz megalapozása"
+  ],
+  "works": [
+   "The Malay Archipelago (1869)",
+   "The Geographical Distribution of Animals (1876)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "james-watt",
+  "legacyId": "67b65246ac33cd0a30bffcd9",
+  "name": "James Watt",
+  "sortName": "Watt",
+  "fields": [
+   "mernoki",
+   "fizika"
+  ],
+  "specialties": [
+   "Gépészet"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1736-01-19",
+  "died": "1819-08-25",
+  "image": "uploads/tudos_1740149417353.jpg",
+  "bio": "Skót feltaláló és mérnök. A külön kondenzátoros gőzgép bevezetésével jelentősen javította a gőzgép hatásfokát, ami az ipari forradalom egyik hajtóereje lett. Nevét viseli a teljesítmény SI-mértékegysége.",
+  "discoveries": [
+   "Gőzgép fejlesztése"
+  ],
+  "works": [
+   "1769-es szabadalom a gőzgép tökéletesítésére"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "wilhelm-eduard-weber",
+  "legacyId": "67b65246ac33cd0a30bffcda",
+  "name": "Wilhelm Eduard Weber",
+  "sortName": "Weber",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1804-10-24",
+  "died": "1891-06-23",
+  "image": "uploads/tudos_1740179079777.jpg",
+  "bio": "Német fizikus. Gauss-szal együtt megépítette az első elektromágneses távírót, és kidolgozta az abszolút elektromos és mágneses mértékegységrendszert. A mágneses fluxus SI-mértékegysége, a weber az ő nevét viseli.",
+  "discoveries": [
+   "Elektromágneses egységek"
+  ],
+  "works": [
+   "Mechanik der menschlichen Gehwerkzeuge"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "alfred-wegener",
+  "name": "Alfred Wegener",
+  "sortName": "Wegener",
+  "fields": [
+   "foldtudomanyok"
+  ],
+  "specialties": [
+   "Meteorológia",
+   "Geofizika"
+  ],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1880-11-01",
+  "died": "1930",
+  "bio": "Német meteorológus és geofizikus. 1912-ben, majd 1915-ös könyvében felvetette, hogy a kontinensek egykor egyetlen szuperkontinenst alkottak, és azóta távolodnak egymástól. Elméletét sokáig elutasították; a lemeztektonika az 1960-as években igazolta. Grönlandi expedíción hunyt el.",
+  "discoveries": [
+   "A kontinensvándorlás elmélete"
+  ],
+  "works": [
+   "Die Entstehung der Kontinente und Ozeane (1915)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jeno-wigner",
+  "legacyId": "67b8fefa5d46ce61c6091182",
+  "name": "Jenő Wigner",
+  "sortName": "Wigner",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Magyarország",
+   "Egyesült Államok"
+  ],
+  "born": "1902-11-17",
+  "died": "1995-01-01",
+  "image": "uploads/tudos_1740179100671.jpg",
+  "bio": "Magyar származású amerikai fizikus. A szimmetriaelveket alkalmazta az atommag és az elemi részecskék kvantummechanikai elméletében, amiért 1963-ban megosztott fizikai Nobel-díjat kapott. A Manhattan-tervben az első atomreaktorok tervezésén dolgozott.",
+  "discoveries": [
+   "Atomreaktorok elméleti alapjai"
+  ],
+  "works": [
+   "The Unreasonable Effectiveness of Mathematics in the Natural Sciences"
+  ],
+  "aliases": [
+   "Wigner Jenő",
+   "Eugene Wigner"
+  ]
+ },
+ {
+  "id": "andrew-wiles",
+  "name": "Andrew Wiles",
+  "sortName": "Wiles",
+  "fields": [
+   "matematika"
+  ],
+  "specialties": [
+   "Számelmélet",
+   "Elliptikus görbék"
+  ],
+  "countries": [
+   "Egyesült Királyság"
+  ],
+  "born": "1953-04-11",
+  "died": null,
+  "bio": "Brit matematikus. Hét év zárkózott munkával 1994-ben bebizonyította Fermat utolsó tételét, amely több mint 350 évig megoldatlan volt; a bizonyítás az elliptikus görbék és a modulusformák kapcsolatára épül. 2016-ban Abel-díjat kapott.",
+  "discoveries": [
+   "Fermat utolsó tételének bizonyítása",
+   "A modularitási tétel egy esete (elliptikus görbék)"
+  ],
+  "works": [
+   "Modular Elliptic Curves and Fermat's Last Theorem (1995)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "chien-shiung-wu",
+  "name": "Chien-Shiung Wu",
+  "sortName": "Wu",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [
+   "Magfizika",
+   "Gyenge kölcsönhatás"
+  ],
+  "countries": [
+   "Kína",
+   "Egyesült Államok"
+  ],
+  "born": "1912-05-31",
+  "died": "1997-02-16",
+  "bio": "Kínai–amerikai kísérleti fizikus. 1956–57-ben a kobalt-60 bomlásán végzett kísérletével bizonyította, hogy a gyenge kölcsönhatásban sérül a paritás, amit Lee és Yang elméletileg felvetett. A Nobel-díjat Lee és Yang kapta, Wu munkáját mégis a 20. század fizikájának egyik legfontosabb kísérleteként tartják számon.",
+  "discoveries": [
+   "A paritás sérülésének kísérleti kimutatása (Wu-kísérlet)",
+   "Bétabomlás-kutatás"
+  ],
+  "works": [
+   "Experimental Test of Parity Conservation in Beta Decay (1957)"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "chen-ning-yang",
+  "legacyId": "67b65246ac33cd0a30bffcdc",
+  "name": "Chen-Ning Yang",
+  "sortName": "Yang",
+  "fields": [
+   "fizika"
+  ],
+  "specialties": [],
+  "countries": [
+   "Kína"
+  ],
+  "born": "1922-09-22",
+  "died": "2025-10-18",
+  "image": "uploads/tudos_1740179126387.jpg",
+  "bio": "Kínai–amerikai fizikus. Tsung-Dao Lee-vel 1956-ban megmutatta, hogy a gyenge kölcsönhatásban sérül a paritás, amiért 1957-ben Nobel-díjat kaptak. Robert Mills-szel megalkotta a Yang–Mills-elméletet, amely a modern részecskefizika alapja.",
+  "discoveries": [
+   "Paritássértés a gyenge kölcsönhatásban"
+  ],
+  "works": [
+   "Conservation of Isotopic Spin and Isotopic Gauge Invariance"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ahmed-zewail",
+  "legacyId": "67b65246ac33cd0a30bffcdd",
+  "name": "Ahmed Zewail",
+  "sortName": "Zewail",
+  "fields": [
+   "kemia"
+  ],
+  "specialties": [],
+  "countries": [
+   "Egyiptom",
+   "Egyesült Államok"
+  ],
+  "born": "1946-02-26",
+  "died": "2016-08-02",
+  "image": "uploads/tudos_1740135473093.jpg",
+  "bio": "Egyiptomi–amerikai kémikus. Ultragyors lézerimpulzusokkal femtoszekundumos időskálán figyelte meg a kémiai reakciók során lezajló atomi mozgásokat, ezzel megalapozta a femtokémiát. 1999-ben kapott kémiai Nobel-díjat.",
+  "discoveries": [
+   "Femto-kémia"
+  ],
+  "works": [
+   "The Chemical Bond: Structure and Dynamics"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "konrad-zuse",
+  "name": "Konrad Zuse",
+  "sortName": "Zuse",
+  "fields": [
+   "informatika",
+   "mernoki"
+  ],
+  "specialties": [
+   "Számítógépek",
+   "Programozási nyelvek"
+  ],
+  "countries": [
+   "Németország"
+  ],
+  "born": "1910-06-22",
+  "died": "1995-12-18",
+  "bio": "Német mérnök. 1941-ben megépítette a Z3-at, a világ első működő, programozható, teljesen automatikus digitális számítógépét, és kidolgozta az első magas szintű programozási nyelv, a Plankalkül tervét. Munkáját a háború alatt nagyrészt a külvilágtól elszigetelten végezte.",
+  "discoveries": [
+   "A Z3, az első működő programozható digitális számítógép (1941)",
+   "A Plankalkül, az első magas szintű programozási nyelv terve"
+  ],
+  "works": [],
+  "aliases": []
+ }
+]

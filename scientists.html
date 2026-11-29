@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tudósok – Híres Tudósok</title>
+  <meta name="description" content="Böngészd és szűrd a tudósokat szakterület, ország, korszak vagy kulcsszó szerint.">
+  <meta name="theme-color" content="#070b1a">
+  <meta property="og:title" content="Tudósok – Híres Tudósok">
+  <meta property="og:description" content="Böngészd és szűrd a tudósokat szakterület, ország, korszak vagy kulcsszó szerint.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="scientists">
+  <a class="skip-link" href="#main">Ugrás a tartalomra</a>
+  <div id="site-header"></div>
+  <main id="main">
+    <div class="container page-head"><h1>Tudósok</h1><p>Keress név, szakterület, ország vagy akár egy felfedezés alapján. A szűrők a címsorban is megjelennek, így a találati lista megosztható.</p></div>
+    <div class="filters"><div class="container">
+      <div class="filters__row">
+        <input class="input" id="q" type="search" placeholder="Keresés…  ( / )" aria-label="Keresés" autocomplete="off">
+        <select class="select" id="country" aria-label="Ország"></select>
+        <select class="select" id="era" aria-label="Korszak"></select>
+        <select class="select" id="sort" aria-label="Rendezés"></select>
+      </div>
+      <div class="chips filters__chips" id="fieldChips" role="group" aria-label="Szakterület"></div>
+      <div class="filters__meta"><span id="count" aria-live="polite"></span>
+        <span><button class="link-btn" id="reset" type="button" hidden>Szűrők törlése</button>
+        <span class="view-toggle" role="group" aria-label="Nézet"><button type="button" data-view="grid" aria-pressed="true">Kártyák</button><button type="button" data-view="list" aria-pressed="false">Lista</button></span></span></div>
+    </div></div>
+    <div class="container"><div class="sci-grid" id="results"><p class="loading">Betöltés…</p></div></div>
+  </main>
+  <div id="site-footer"></div>
+  <noscript><p class="container" style="padding:20px">Az oldal működéséhez JavaScript szükséges.</p></noscript>
+  <script type="module" src="assets/js/scientists.js"></script>
+</body>
+</html>

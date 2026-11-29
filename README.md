@@ -1,107 +1,88 @@
-# Híres Tudósok Enciklopédiája
+# Híres Tudósok
 
-Egy modern, responsív weboldal a világ legkiválóbb tudósairól és fölfedezéseiről.
+Statikus, GitHub Pages-en futó tudósgyűjtemény: 200 tudós életútja, felfedezései és művei, szűrhető böngészővel, profiloldalakkal, idővonallal és ismeretterjesztő PDF-ekkel. Nincs build lépés és nincs függőség (a PDF-megjelenítő a cdnjs-ről tölti a pdf.js-t).
 
-## 📋 Tartalom
-
-- **Tudósok** - Böngéssz a híres tudósok között, szűrj név, szakterület vagy ország alapján
-- **Tudományos ismeretterjesztés** - Nézd meg vagy töltsd le a tudományos PDF dokumentumokat
-- **Részletes profil** - Ismerd meg a tudósok felfedezéseit és publikációit
-
-## 🎨 Dizájn Jellemzők
-
-- **Modern UI**: Sötét téma, glassmorphism hatások, sima animációk
-- **Teljes responsivitás**: Optimalizálva mobilon, tableten és asztali számítógépen
-- **PDF Viewer**: Beágyazott PDF néző folytonos görgetéssel, nagyítással és teljes képernyős móddal
-- **Interaktív keresés**: Valós idejű szűrés és rendezés
-
-## 📱 Responsive Design
-
-- **Mobil (0-480px)**: Kompakt elrendezés, függőleges stack
-- **Tablet (481-1024px)**: 2 oszlopos grid, optimalizált nyomások
-- **Asztali (1025px+)**: Teljes 3+ oszlopos grid, párhuzamos PDF nézegető
-
-
-
-## 📝 Fájl Struktúra
+## Felépítés
 
 ```
-├── index.html          # Tudósok listája
-├── details.html        # Tudós részletes oldala
-├── pdf.html           # PDF dokumentumok nézegető
-├── tudosok.js         # Tudósok adatok
-├── pdfs.js            # PDF dokumentumok adatok
-├── css/
-│   └── style.css      # Modern, egységes CSS
-├── uploads/           # Tudósok képei
-├── pdf/               # PDF dokumentumok
-├── favicon.svg        # Modern logó/ikon
-└── background.jpg     # (Opcionális) Háttérkép
-
+index.html          Főoldal (a nap tudósa, évfordulók, szakterületek)
+scientists.html     Tudósok böngészője (keresés, szűrők, rendezés, kártya/lista nézet)
+scientist.html      Egy tudós profilja (?id=azonosító)
+timeline.html       Idővonal
+pdf.html            Ismeretterjesztő PDF-ek
+theories.html       Elméletek listája, keresővel és szűrőkkel
+theory.html          Egy elmélet részletes oldala (?id=...)
+details.html        Átirányítás a régi hivatkozásokról
+data/
+  scientists.json   A tudósok adatai (itt kell szerkeszteni)
+  fields.json       Szakterületek (név, szín, ikon)
+  pdfs.json         A PDF-ek listája
+  theories.json     Elméletek és egyenletek
+assets/css/style.css, assets/js/*.js, assets/img/
+uploads/            Tudósok képei
+pdf/                PDF dokumentumok
+tools/validate.mjs  Adatellenőrző (a telepítés előtt automatikusan lefut)
 ```
 
-## 🎯 Háttérkép Hozzáadása (Opcionális)
+## Új tudós hozzáadása
 
-Ha szeretnél egyedi háttérképet használni:
+Vegyél fel egy objektumot a `data/scientists.json`-ba:
 
-1. Helyezz el egy `background.jpg` fájlt az alkönyvtárban
-2. Javasolt méret: 1920x1080px vagy nagyobb
-3. Nyisd meg a `css/style.css` fájlt és kommenteld ki a sorokat:
-   ```css
-   /* background-image: url('../background.jpg'); */
-   ```
-
-## 🔧 Testreszabás
-
-### Szín Séma Módosítása
-
-A `css/style.css` fájlban módosítsd a CSS változókat:
-
-```css
-:root {
-    --primary-color: #4f90ff;      /* Elsődleges szín */
-    --secondary-color: #8b5cf6;    /* Másodlagos szín */
-    --success-color: #10b981;      /* Sikeres állapot */
-    --danger-color: #ef4444;       /* Hiba állapot */
-    /* ... további szín változók ... */
+```json
+{
+  "id": "emmy-noether",
+  "name": "Emmy Noether",
+  "sortName": "Noether",
+  "fields": ["matematika", "fizika"],
+  "specialties": ["Absztrakt algebra"],
+  "countries": ["Németország", "Egyesült Államok"],
+  "born": "1882-03-23",
+  "died": "1935-04-14",
+  "image": "uploads/emmy_noether.jpg",
+  "bio": "Néhány mondat a munkásságáról…",
+  "discoveries": ["Noether-tétel"],
+  "works": ["Invariante Variationsprobleme (1918)"],
+  "aliases": []
 }
 ```
 
-### Betűtípus Módosítása
+- `fields`: az első a fő szakterület (azonosítók: `data/fields.json`).
+- `born` / `died`: `ÉÉÉÉ-HH-NN` vagy csak `ÉÉÉÉ`; i. e. évhez negatív szám (`-0287`). Bizonytalan adatnál `"approx": true`. Élő tudósnál `"died": null`.
+- `image`: elhagyható, ilyenkor monogram jelenik meg. Az új képeket az `uploads/` mappába tedd.
+- Ellenőrzés: `node tools/validate.mjs`
 
-Módosítsd a `body` stílust a CSS-ben:
-```css
-font-family: 'A te betűtípusod', sans-serif;
+## Helyi futtatás
+
+A böngészők fájlból megnyitva letiltják az adatbetöltést, ezért kell egy helyi szerver:
+
+```
+python3 -m http.server 8000
 ```
 
-## 🌐 Böngésző Kompatibilitás
+Majd: http://localhost:8000
 
-- Chrome/Edge: 100%
-- Firefox: 100%
-- Safari: 100%
-- Mobil böngészők: 100%
+## Elméletek és egyenletek
 
-## 📊 Teljesítmény
+Az adatok a `data/theories.json` fájlban vannak (jelenleg 54 elmélet). Az egyenleteket LaTeX-szintaxissal kell megadni, a megjelenítést a saját tárhelyről betöltött KaTeX végzi (`assets/vendor/katex`, nincs külső CDN). Új elmélet felvétele: egy új objektum a listába:
 
-- Nulla függőség: Csak natív HTML/CSS/JS
-- Gyors betöltés: Sötét téma csökkenti az energiafogyasztást
-- CDN támogatás: PDF.js az jsDelivr-ből töltődik
+```json
+{
+  "id": "navier-stokes",
+  "title": "Navier–Stokes-egyenletek",
+  "field": "fizika",
+  "year": "1822–1845",
+  "sortYear": 1822,
+  "equation": ["\\rho\\,\\dot u = -\\nabla p + \\mu\\nabla^2 u", "\\nabla\\cdot u = 0"],
+  "summary": "Egy mondatos összefoglaló.",
+  "explanation": "Bővebb magyarázat.",
+  "applications": ["Időjárás-előrejelzés"],
+  "scientists": ["claude-louis-navier", "george-gabriel-stokes"],
+  "related": ["bernoulli-egyenlet"]
+}
+```
 
-## 🔐 Adatvédelem
+Az `equation` lehet egy szöveg, egy lista, vagy el is hagyható. A `scientists` a tudósok azonosítói, a `related` más elméletek azonosítói; a `node tools/validate.mjs` ellenőrzi, hogy léteznek-e. A tudósok profilján a „Kapcsolódó elméletek” automatikusan megjelenik.
 
-Az oldal teljesen statikus - nincsenek szerveroldalas feldolgozások.
-Minden adat helyileg tárolódik a böngészőben (localStorage nem használt).
+## Telepítés
 
-## 🤝 Közreműködés
-
-Az adatok módosításához:
-- `tudosok.js` - Tudósok adataira
-- `pdfs.js` - PDF dokumentumok adataira
-
-## 📄 Licenc
-
-Szabad felhasználásra és módosításra.
-
----
-
-**Készült** egy modern, nyitott forráskódú megoldás a tudományterjesztéshez.
+A `main` ágra való push után a GitHub Actions lefuttatja az adatellenőrzést, majd közzéteszi az oldalt (`.github/workflows/static.yml`).

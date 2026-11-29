@@ -1,0 +1,1213 @@
+[
+ {
+  "id": "newton-mozgastorvenyek",
+  "title": "Newton mozgástörvényei",
+  "field": "fizika",
+  "year": "1687",
+  "sortYear": 1687,
+  "equation": "\\vec F = m\\,\\vec a",
+  "summary": "Három törvény arról, hogyan változtatja meg az erő a testek mozgását.",
+  "explanation": "Az első törvény szerint erő nélkül a test megtartja mozgásállapotát (tehetetlenség). A második szerint a test gyorsulása az erővel arányos, a tömeggel fordítottan: F = m·a. A harmadik szerint minden hatásnak egyenlő nagyságú és ellentétes irányú ellenhatása van. Ez a három állítás adja a klasszikus mechanika alapját.",
+  "applications": [
+   "Járművek és gépek tervezése",
+   "Rakéták és űrhajók pályaszámítása",
+   "Építmények statikája"
+  ],
+  "scientists": [
+   "isaac-newton",
+   "galileo-galilei"
+  ],
+  "related": [
+   "newton-gravitacio",
+   "lagrange-mechanika"
+  ]
+ },
+ {
+  "id": "newton-gravitacio",
+  "title": "Newton gravitációs törvénye",
+  "field": "fizika",
+  "year": "1687",
+  "sortYear": 1687,
+  "equation": "F = G\\,\\frac{m_1 m_2}{r^2}",
+  "summary": "Két test között a vonzóerő a tömegek szorzatával arányos, a távolság négyzetével fordítottan.",
+  "explanation": "Newton ugyanazzal a törvénnyel magyarázta az alma leesését és a Hold keringését, vagyis a földi és az égi mechanika egyetlen elméletté vált. A G gravitációs állandó értéke kb. 6,674·10⁻¹¹ N·m²/kg²; Cavendish torziós ingás kísérlete (1798) nyomán lehetett meghatározni. A törvény kis sebességek és gyenge terek esetén ma is kiválóan működik, erősebb terekben az általános relativitáselmélet pontosítja.",
+  "applications": [
+   "Bolygók, műholdak és űrszondák pályája",
+   "Árapály-jelenségek",
+   "Tömeg meghatározása égitestek mozgásából"
+  ],
+  "scientists": [
+   "isaac-newton",
+   "johannes-kepler",
+   "henry-cavendish"
+  ],
+  "related": [
+   "kepler-torvenyek",
+   "altalanos-relativitas"
+  ]
+ },
+ {
+  "id": "kepler-torvenyek",
+  "title": "Kepler törvényei",
+  "field": "csillagaszat",
+  "year": "1609–1619",
+  "sortYear": 1609,
+  "equation": "\\frac{T^2}{a^3} = \\frac{4\\pi^2}{G M}",
+  "summary": "A bolygók ellipszispályán keringenek a Nap körül, és keringési idejük szigorú szabály szerint függ a pálya méretétől.",
+  "explanation": "Az első törvény szerint a pálya ellipszis, amelynek egyik gyújtópontjában a Nap áll. A második szerint a Napot a bolygóval összekötő szakasz egyenlő idő alatt egyenlő területet súrol. A harmadik szerint a keringési idő négyzete a pálya fél nagytengelyének köbével arányos (a fenti alak Newton gravitációs törvényéből adódik). Kepler Tycho Brahe pontos mérései alapján találta meg őket.",
+  "applications": [
+   "Bolygók és műholdak pályájának számítása",
+   "Exobolygók tömegének becslése",
+   "Kettőscsillagok vizsgálata"
+  ],
+  "scientists": [
+   "johannes-kepler",
+   "tycho-brahe",
+   "isaac-newton"
+  ],
+  "related": [
+   "newton-gravitacio"
+  ]
+ },
+ {
+  "id": "maxwell-egyenletek",
+  "title": "Maxwell-egyenletek",
+  "field": "fizika",
+  "year": "1861–1865",
+  "sortYear": 1861,
+  "equation": [
+   "\\nabla\\cdot\\vec E = \\frac{\\rho}{\\varepsilon_0}",
+   "\\nabla\\cdot\\vec B = 0",
+   "\\nabla\\times\\vec E = -\\frac{\\partial\\vec B}{\\partial t}",
+   "\\nabla\\times\\vec B = \\mu_0\\vec J + \\mu_0\\varepsilon_0\\frac{\\partial\\vec E}{\\partial t}"
+  ],
+  "summary": "Négy egyenlet, amely egységes elméletbe foglalja az elektromosságot, a mágnesességet és a fényt.",
+  "explanation": "Az egyenletek összefoglalják Gauss, Faraday és Ampère törvényeit, Maxwell pedig kiegészítette őket az eltolási árammal. Az így kapott rendszerből az következett, hogy a változó elektromos és mágneses tér hullámként terjed, a hullám sebessége pedig a fény sebessége. Ezzel a fény elektromágneses hullámnak bizonyult; Hertz 1887–88-ban kísérletileg is igazolta a hullámok létezését.",
+  "applications": [
+   "Rádió, tévé, mobilhálózat",
+   "Villanymotorok és generátorok",
+   "Optika és száloptika"
+  ],
+  "scientists": [
+   "james-clerk-maxwell",
+   "michael-faraday",
+   "carl-friedrich-gauss",
+   "andre-marie-ampere",
+   "heinrich-hertz"
+  ],
+  "related": [
+   "faraday-indukcio",
+   "specialis-relativitas"
+  ]
+ },
+ {
+  "id": "navier-stokes",
+  "title": "Navier–Stokes-egyenletek",
+  "field": "fizika",
+  "year": "1822–1845",
+  "sortYear": 1822,
+  "equation": [
+   "\\rho\\left(\\frac{\\partial\\vec u}{\\partial t}+\\vec u\\cdot\\nabla\\vec u\\right) = -\\nabla p + \\mu\\nabla^2\\vec u + \\vec f",
+   "\\nabla\\cdot\\vec u = 0"
+  ],
+  "summary": "A viszkózus folyadékok és gázok áramlását leíró egyenletek, és egyben egy millenniumi probléma.",
+  "explanation": "Az első egyenlet a lendület megmaradását fejezi ki: a gyorsulást a nyomásgradiens, a belső súrlódás (viszkozitás μ) és a külső erők okozzák. A második az összenyomhatatlanságot rögzíti. Navier 1822-ben vezette le az alapformát, Stokes 1845-ben általánosította. Máig nem tudjuk, hogy a háromdimenziós egyenleteknek mindig van-e sima megoldásuk; a Clay Intézet ezért 1 millió dolláros díjat tűzött ki (2000).",
+  "applications": [
+   "Időjárás- és éghajlat-előrejelzés",
+   "Repülőgépek és autók aerodinamikai tervezése",
+   "Véráramlás modellezése"
+  ],
+  "scientists": [
+   "claude-louis-navier",
+   "george-gabriel-stokes",
+   "leonhard-euler",
+   "daniel-bernoulli"
+  ],
+  "related": [
+   "bernoulli-egyenlet"
+  ]
+ },
+ {
+  "id": "bernoulli-egyenlet",
+  "title": "Bernoulli-egyenlet",
+  "field": "fizika",
+  "year": "1738",
+  "sortYear": 1738,
+  "equation": "p + \\tfrac{1}{2}\\rho v^2 + \\rho g h = \\text{állandó}",
+  "summary": "Egy súrlódásmentes áramlásban a nyomás, a sebesség és a magasság összege (energiasűrűség) állandó.",
+  "explanation": "Ha az áramló közeg sebessége nő, a nyomása csökken. Ez az energiamegmaradás kifejezése áramló folyadékokra, amelyet Daniel Bernoulli Hydrodynamica című művében alapozott meg, a mai alakját Euler adta meg. A szárnyak emelőerejének teljes magyarázatához ennél több kell, de az elv jól leírja például a szűkülő csőben áramló vizet.",
+  "applications": [
+   "Venturi-cső, permetező, porlasztó",
+   "Sebességmérés (Pitot-cső)",
+   "Vízvezetékek tervezése"
+  ],
+  "scientists": [
+   "daniel-bernoulli",
+   "leonhard-euler"
+  ],
+  "related": [
+   "navier-stokes"
+  ]
+ },
+ {
+  "id": "termodinamika-fotetelek",
+  "title": "A termodinamika főtételei",
+  "field": "fizika",
+  "year": "19. század",
+  "sortYear": 1824,
+  "equation": [
+   "dU = \\delta Q - \\delta W",
+   "dS \\ge \\frac{\\delta Q}{T}"
+  ],
+  "summary": "Az energia megmarad, az entrópia pedig elszigetelt rendszerben soha nem csökken.",
+  "explanation": "Az első főtétel az energiamegmaradás: a belső energia változása a felvett hő és a végzett munka különbsége. A második főtétel szerint a hő magától nem megy hidegebb helyről melegebbre, vagyis az entrópia elszigetelt rendszerben nem csökkenhet. Carnot 1824-es munkája, Joule kísérletei és Kelvin megfogalmazásai nyomán alakult ki a mai tudományos kép.",
+  "applications": [
+   "Hőerőgépek, motorok, erőművek",
+   "Hűtők és hőszivattyúk",
+   "A folyamatok irányának (időnyíl) magyarázata"
+  ],
+  "scientists": [
+   "nicolas-leonard-sadi-carnot",
+   "james-prescott-joule",
+   "lord-kelvin",
+   "ludwig-boltzmann",
+   "josiah-willard-gibbs"
+  ],
+  "related": [
+   "boltzmann-entropia",
+   "idealis-gaz"
+  ]
+ },
+ {
+  "id": "boltzmann-entropia",
+  "title": "Boltzmann-féle entrópia",
+  "field": "fizika",
+  "year": "1877",
+  "sortYear": 1877,
+  "equation": "S = k_B \\ln W",
+  "summary": "Az entrópia annak mértéke, hányféle mikroállapot valósíthatja meg ugyanazt a makroszkopikus állapotot.",
+  "explanation": "A W a mikroállapotok száma, a k_B Boltzmann-állandó értéke pontosan 1,380649·10⁻²³ J/K. Boltzmann ezzel a hőtan törvényeit az atomok és molekulák statisztikájára vezette vissza. A képlet a sírkövén is szerepel. Az információelméletben Shannon entrópiája formailag hasonló.",
+  "applications": [
+   "Statisztikus fizika, anyagtudomány",
+   "Kémiai egyensúlyok",
+   "Információelmélet"
+  ],
+  "scientists": [
+   "ludwig-boltzmann",
+   "max-planck",
+   "josiah-willard-gibbs"
+  ],
+  "related": [
+   "termodinamika-fotetelek",
+   "shannon-entropia"
+  ]
+ },
+ {
+  "id": "specialis-relativitas",
+  "title": "Speciális relativitáselmélet",
+  "field": "fizika",
+  "year": "1905",
+  "sortYear": 1905,
+  "equation": [
+   "E = mc^2",
+   "E^2 = (pc)^2 + (mc^2)^2",
+   "t' = \\gamma\\,t,\\qquad \\gamma = \\frac{1}{\\sqrt{1-v^2/c^2}}"
+  ],
+  "summary": "A fény sebessége minden megfigyelőnek ugyanannyi, ebből következik az idő és a tér viszonylagossága.",
+  "explanation": "Einstein két feltevésből indult ki: a fizika törvényei minden egyenletesen mozgó rendszerben azonosak, és a fény sebessége mindenhol ugyanaz. Ebből következik az idődilatáció, a hosszkontrakció és a tömeg–energia egyenértékűség (E = mc²). Lorentz és Poincaré munkái előkészítették az elméletet, a Lorentz-transzformáció Lorentz nevét viseli.",
+  "applications": [
+   "Részecskegyorsítók",
+   "GPS-műholdak időkorrekciója",
+   "Atomenergia és magfizika"
+  ],
+  "scientists": [
+   "albert-einstein",
+   "hendrik-lorentz",
+   "henri-poincare"
+  ],
+  "related": [
+   "altalanos-relativitas",
+   "maxwell-egyenletek"
+  ]
+ },
+ {
+  "id": "altalanos-relativitas",
+  "title": "Általános relativitáselmélet",
+  "field": "fizika",
+  "year": "1915",
+  "sortYear": 1915,
+  "equation": "G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}\\,T_{\\mu\\nu}",
+  "summary": "A gravitáció nem erő, hanem a téridő görbülete, amelyet a tömeg és az energia hoz létre.",
+  "explanation": "Az egyenlet bal oldala a téridő geometriáját, a jobb oldala az anyag és az energia eloszlását írja le; a tömeg megmondja a térnek, hogyan görbüljön, a tér pedig a tömegnek, hogyan mozogjon. Az elmélet matematikai nyelve Riemann geometriája. Megjósolta a fény elhajlását, a fekete lyukakat és a gravitációs hullámokat, amelyeket 2015-ben mutattak ki először.",
+  "applications": [
+   "GPS pontossága",
+   "Fekete lyukak és gravitációs hullámok vizsgálata",
+   "Kozmológia, az univerzum tágulása"
+  ],
+  "scientists": [
+   "albert-einstein",
+   "bernhard-riemann",
+   "karl-schwarzschild",
+   "david-hilbert"
+  ],
+  "related": [
+   "specialis-relativitas",
+   "schwarzschild-sugar",
+   "hubble-lemaitre"
+  ]
+ },
+ {
+  "id": "schwarzschild-sugar",
+  "title": "Schwarzschild-sugár",
+  "field": "csillagaszat",
+  "year": "1916",
+  "sortYear": 1916,
+  "equation": "r_s = \\frac{2GM}{c^2}",
+  "summary": "Az a sugár, amelyre összenyomva egy tömeg fekete lyukká válik.",
+  "explanation": "Karl Schwarzschild 1916-ban, pár hónappal Einstein elmélete után megtalálta az egyenletek első pontos megoldását egy gömbszimmetrikus tömeg körül. A határfelületen belülről semmi, még a fény sem szabadulhat ki. A Nap esetében ez a sugár kb. 3 km, a Földnél kb. 9 mm.",
+  "applications": [
+   "Fekete lyukak jellemzése",
+   "Neutroncsillagok és csillagmaradványok vizsgálata"
+  ],
+  "scientists": [
+   "karl-schwarzschild",
+   "albert-einstein",
+   "j-robert-oppenheimer",
+   "stephen-hawking"
+  ],
+  "related": [
+   "altalanos-relativitas",
+   "hawking-sugarzas"
+  ]
+ },
+ {
+  "id": "hawking-sugarzas",
+  "title": "Hawking-sugárzás",
+  "field": "fizika",
+  "year": "1974",
+  "sortYear": 1974,
+  "equation": "T = \\frac{\\hbar c^3}{8\\pi G M k_B}",
+  "summary": "A fekete lyukak kvantumhatások miatt halvány hősugárzást bocsátanak ki.",
+  "explanation": "Hawking megmutatta, hogy a fekete lyuk esemény-horizontja közelében a kvantumtérelmélet szerint részecskék keletkeznek, így a lyuk lassan párologni kezd. Minél kisebb a tömege, annál magasabb a hőmérséklete. Egy naptömegű fekete lyukra ez néhány tízmilliomod kelvin, ezért megfigyelni eddig nem sikerült.",
+  "applications": [
+   "Kvantumgravitáció-kutatás",
+   "Az információs paradoxon vizsgálata"
+  ],
+  "scientists": [
+   "stephen-hawking"
+  ],
+  "related": [
+   "schwarzschild-sugar",
+   "boltzmann-entropia"
+  ]
+ },
+ {
+  "id": "schrodinger-egyenlet",
+  "title": "Schrödinger-egyenlet",
+  "field": "fizika",
+  "year": "1926",
+  "sortYear": 1926,
+  "equation": "i\\hbar\\,\\frac{\\partial}{\\partial t}\\Psi = \\hat H\\,\\Psi",
+  "summary": "A kvantumrendszerek időbeli fejlődését leíró alapegyenlet.",
+  "explanation": "A Ψ hullámfüggvény a rendszer állapotát írja le, a Ĥ Hamilton-operátor az energiát. Max Born értelmezése szerint |Ψ|² annak a valószínűségsűrűsége, hogy a részecskét egy adott helyen találjuk. Az egyenlet pontosan megoldható a hidrogénatomra, és magyarázza az atomok energiaszintjeit és kémiai kötéseit.",
+  "applications": [
+   "Atomok, molekulák és szilárd testek számítása",
+   "Félvezetők, lézerek, tranzisztorok",
+   "Kvantumkémia"
+  ],
+  "scientists": [
+   "erwin-schrodinger",
+   "max-born",
+   "louis-de-broglie"
+  ],
+  "related": [
+   "hatarozatlansag",
+   "de-broglie-hullam",
+   "dirac-egyenlet"
+  ]
+ },
+ {
+  "id": "hatarozatlansag",
+  "title": "Heisenberg-féle határozatlansági reláció",
+  "field": "fizika",
+  "year": "1927",
+  "sortYear": 1927,
+  "equation": "\\Delta x\\,\\Delta p \\ge \\frac{\\hbar}{2}",
+  "summary": "A hely és a lendület nem határozható meg egyszerre tetszőleges pontossággal.",
+  "explanation": "Ez nem a mérőeszközök hiányossága, hanem a természet alapvető tulajdonsága: minél pontosabban ismerjük egy részecske helyét, annál bizonytalanabb a lendülete, és fordítva. Heisenberg 1927-ben fogalmazta meg, és a kvantummechanika koppenhágai értelmezésének egyik sarokköve lett.",
+  "applications": [
+   "Atomok stabilitásának magyarázata",
+   "Alagúteffektus (pl. alagútdióda, pásztázó alagútmikroszkóp)"
+  ],
+  "scientists": [
+   "werner-heisenberg",
+   "niels-bohr"
+  ],
+  "related": [
+   "schrodinger-egyenlet"
+  ]
+ },
+ {
+  "id": "dirac-egyenlet",
+  "title": "Dirac-egyenlet",
+  "field": "fizika",
+  "year": "1928",
+  "sortYear": 1928,
+  "equation": "(i\\gamma^\\mu\\partial_\\mu - m)\\,\\psi = 0",
+  "summary": "Az elektron relativisztikus kvantummechanikai egyenlete, amely megjósolta az antianyagot.",
+  "explanation": "Dirac a kvantummechanikát és a speciális relativitáselméletet egyesítette (az egyenlet természetes egységekben, ħ = c = 1 mellett szerepel). Az egyenlet természetes módon leírta az elektron spinjét, és a negatív energiájú megoldásokból az elektron antirészecskéjének, a pozitronnak a létezésére következtetett. A pozitront 1932-ben fedezték fel.",
+  "applications": [
+   "Részecskefizika, kvantumtérelmélet",
+   "PET-vizsgálat (pozitronemissziós tomográfia)"
+  ],
+  "scientists": [
+   "paul-dirac"
+  ],
+  "related": [
+   "schrodinger-egyenlet",
+   "pauli-elv"
+  ]
+ },
+ {
+  "id": "planck-kvantum",
+  "title": "Planck–Einstein-reláció",
+  "field": "fizika",
+  "year": "1900–1905",
+  "sortYear": 1900,
+  "equation": "E = h\\nu",
+  "summary": "Az elektromágneses sugárzás energiája meghatározott adagokban, kvantumokban cserélődik.",
+  "explanation": "Planck 1900-ban a hőmérsékleti sugárzás spektrumának magyarázatához vezette be az energiakvantumot (h = 6,62607015·10⁻³⁴ J·s). Einstein 1905-ben ezt alkalmazta a fényre, és így magyarázta a fényelektromos jelenséget. Ez volt a kvantumfizika kezdete.",
+  "applications": [
+   "Napelemek és fényérzékelők",
+   "LED-ek és lézerek",
+   "Spektroszkópia"
+  ],
+  "scientists": [
+   "max-planck",
+   "albert-einstein"
+  ],
+  "related": [
+   "bohr-modell",
+   "de-broglie-hullam"
+  ]
+ },
+ {
+  "id": "bohr-modell",
+  "title": "Bohr-modell",
+  "field": "fizika",
+  "year": "1913",
+  "sortYear": 1913,
+  "equation": "E_n = -\\frac{13{,}6\\ \\text{eV}}{n^2}",
+  "summary": "Az elektronok az atommag körül csak meghatározott energiaszinteken lehetnek.",
+  "explanation": "Bohr Rutherford atommodelljét egészítette ki Planck kvantumhipotézisével: az elektron csak bizonyos pályákon keringhet, és a pályák közötti ugrásnál fényt bocsát ki vagy nyel el. Ez magyarázta a hidrogén színképvonalait. A modell ma már pontatlan, de a kvantummechanika kialakulásának fontos lépcsője volt.",
+  "applications": [
+   "Atomi színképek értelmezése",
+   "Spektroszkópia, csillagászati színképelemzés"
+  ],
+  "scientists": [
+   "niels-bohr",
+   "ernest-rutherford",
+   "max-planck"
+  ],
+  "related": [
+   "planck-kvantum",
+   "schrodinger-egyenlet"
+  ]
+ },
+ {
+  "id": "de-broglie-hullam",
+  "title": "De Broglie-hullámhossz",
+  "field": "fizika",
+  "year": "1924",
+  "sortYear": 1924,
+  "equation": "\\lambda = \\frac{h}{p}",
+  "summary": "Minden mozgó részecskéhez hullám is tartozik.",
+  "explanation": "De Broglie doktori értekezésében a fény hullám–részecske kettősségét kiterjesztette az anyagra. Az elektron hullámtermészetét 1927-ben Davisson és Germer kísérlete igazolta kristályon való elhajlással, és ez a gondolat vezetett Schrödinger hullámegyenletéhez.",
+  "applications": [
+   "Elektronmikroszkóp",
+   "Neutron- és elektrondiffrakció az anyagvizsgálatban"
+  ],
+  "scientists": [
+   "louis-de-broglie",
+   "clinton-davisson",
+   "erwin-schrodinger"
+  ],
+  "related": [
+   "schrodinger-egyenlet",
+   "bragg-torveny"
+  ]
+ },
+ {
+  "id": "pauli-elv",
+  "title": "Pauli-elv",
+  "field": "fizika",
+  "year": "1925",
+  "sortYear": 1925,
+  "equation": "\\psi(\\vec r_1,\\vec r_2) = -\\,\\psi(\\vec r_2,\\vec r_1)",
+  "summary": "Két azonos fermion nem lehet ugyanabban a kvantumállapotban.",
+  "explanation": "Az elektronokat, protonokat és neutronokat leíró hullámfüggvény két részecske felcserélésekor előjelet vált, ezért két azonos részecske nem foglalhatja el ugyanazt az állapotot. Ez magyarázza az atomok héjszerkezetét, így a periódusos rendszer felépítését és a kémiai tulajdonságokat is. Fermi és Dirac a statisztikai következményeit dolgozta ki.",
+  "applications": [
+   "Az elemek periódusos rendszerének magyarázata",
+   "Fehér törpék és neutroncsillagok stabilitása"
+  ],
+  "scientists": [
+   "wolfgang-pauli",
+   "enrico-fermi",
+   "paul-dirac"
+  ],
+  "related": [
+   "chandrasekhar-hatar",
+   "dirac-egyenlet"
+  ]
+ },
+ {
+  "id": "bose-einstein-statisztika",
+  "title": "Bose–Einstein-statisztika",
+  "field": "fizika",
+  "year": "1924",
+  "sortYear": 1924,
+  "equation": "\\langle n\\rangle = \\frac{1}{e^{(\\varepsilon-\\mu)/k_BT}-1}",
+  "summary": "A bozonok, például a fotonok statisztikája; ezek akár ugyanabban az állapotban is lehetnek.",
+  "explanation": "Bose 1924-ben a fotonok viselkedését az azonos részecskék megkülönböztethetetlenségére építve vezette le Planck sugárzási törvényét. Einstein általánosította az eljárást anyagi részecskékre. Nagyon alacsony hőmérsékleten a bozonok közös alapállapotba kerülhetnek (Bose–Einstein-kondenzátum), amelyet 1995-ben állítottak elő először.",
+  "applications": [
+   "Lézerek",
+   "Szuperfolyékonyság és szupravezetés",
+   "Hideg atomok fizikája"
+  ],
+  "scientists": [
+   "satyendra-nath-bose",
+   "albert-einstein"
+  ],
+  "related": [
+   "pauli-elv",
+   "planck-kvantum"
+  ]
+ },
+ {
+  "id": "bragg-torveny",
+  "title": "Bragg-törvény",
+  "field": "fizika",
+  "year": "1913",
+  "sortYear": 1913,
+  "equation": "n\\lambda = 2d\\sin\\theta",
+  "summary": "Megmondja, mikor erősítik egymást a kristályon szóródó röntgensugarak, így kiolvasható az atomok elrendezése.",
+  "explanation": "Ha a röntgensugarak a kristály atomsíkjairól (d távolság) szóródnak, a visszavert nyalábok csak bizonyos θ szögeknél erősítik egymást. Ebből meghatározható a kristályszerkezet. W. H. Bragg és fia, W. L. Bragg 1915-ben közös Nobel-díjat kapott. Dorothy Hodgkin és Rosalind Franklin is ezzel a módszerrel dolgozott.",
+  "applications": [
+   "Kristályszerkezetek és fehérjék meghatározása",
+   "A DNS szerkezetének feltárása",
+   "Anyagvizsgálat"
+  ],
+  "scientists": [
+   "william-henry-bragg",
+   "william-lawrence-bragg",
+   "wilhelm-rontgen",
+   "dorothy-hodgkin",
+   "rosalind-franklin"
+  ],
+  "related": [
+   "de-broglie-hullam",
+   "dns-kettos-helix"
+  ]
+ },
+ {
+  "id": "radioaktiv-bomlas",
+  "title": "Radioaktív bomlás",
+  "field": "fizika",
+  "year": "1896–1903",
+  "sortYear": 1896,
+  "equation": "N(t) = N_0\\,e^{-\\lambda t}",
+  "summary": "A radioaktív magok száma exponenciálisan csökken; a felezési idő jellemzi a bomlás sebességét.",
+  "explanation": "Becquerel 1896-ban fedezte fel a radioaktivitást, a Curie házaspár új elemeket (polónium, rádium) izolált, Rutherford pedig kimutatta, hogy a jelenség az atomok átalakulása. A felezési idő T½ = ln 2 / λ: ennyi idő alatt bomlik el a magok fele.",
+  "applications": [
+   "Radiokarbonos kormeghatározás",
+   "Izotópos nyomjelzés és orvosi diagnosztika",
+   "Atomerőművek"
+  ],
+  "scientists": [
+   "henri-becquerel",
+   "marie-curie",
+   "pierre-curie",
+   "ernest-rutherford",
+   "gyorgy-hevesy"
+  ],
+  "related": [
+   "bohr-modell"
+  ]
+ },
+ {
+  "id": "coulomb-torveny",
+  "title": "Coulomb-törvény",
+  "field": "fizika",
+  "year": "1785",
+  "sortYear": 1785,
+  "equation": "F = k_e\\,\\frac{q_1 q_2}{r^2}",
+  "summary": "Az elektromos töltések közti erő a töltések szorzatával arányos, a távolság négyzetével fordítottan.",
+  "explanation": "Coulomb torziós mérleggel mérte az erőt, és az eredmény a gravitációs törvényhez hasonlóan fordított négyzetes. Az azonos előjelű töltések taszítják, az ellentétesek vonzzák egymást. A törvény az elektrosztatika alapja, a Maxwell-egyenletek speciális esete.",
+  "applications": [
+   "Elektrosztatika, kondenzátorok",
+   "Atomok és molekulák kötéseinek értelmezése"
+  ],
+  "scientists": [
+   "charles-augustin-de-coulomb"
+  ],
+  "related": [
+   "maxwell-egyenletek",
+   "newton-gravitacio"
+  ]
+ },
+ {
+  "id": "ohm-torveny",
+  "title": "Ohm törvénye",
+  "field": "fizika",
+  "year": "1827",
+  "sortYear": 1827,
+  "equation": "U = I\\cdot R",
+  "summary": "A vezetőn átfolyó áram arányos a rá eső feszültséggel.",
+  "explanation": "Georg Ohm kísérletekkel mutatta meg, hogy állandó hőmérsékleten az áramerősség és a feszültség hányadosa, az ellenállás (R) állandó. Az összefüggés az áramkörök számításának alapja, bár nem minden anyagra érvényes (például a félvezető diódákra nem).",
+  "applications": [
+   "Áramkörök tervezése",
+   "Elektromos fűtés és világítás",
+   "Elektronika"
+  ],
+  "scientists": [
+   "georg-ohm"
+  ],
+  "related": [
+   "coulomb-torveny",
+   "faraday-indukcio"
+  ]
+ },
+ {
+  "id": "faraday-indukcio",
+  "title": "Faraday-féle indukciós törvény",
+  "field": "fizika",
+  "year": "1831",
+  "sortYear": 1831,
+  "equation": "\\varepsilon = -\\frac{d\\Phi_B}{dt}",
+  "summary": "A változó mágneses fluxus elektromos feszültséget kelt.",
+  "explanation": "Faraday 1831-ben fedezte fel, hogy ha egy tekercsen átmenő mágneses fluxus változik, a tekercsben feszültség indukálódik; az előjel Lenz törvényét fejezi ki (az indukált áram akadályozza a változást). Ez a jelenség a dinamók, generátorok és transzformátorok működésének alapja.",
+  "applications": [
+   "Erőművi generátorok",
+   "Transzformátorok",
+   "Vezeték nélküli töltés, indukciós főzőlap"
+  ],
+  "scientists": [
+   "michael-faraday",
+   "james-clerk-maxwell",
+   "nikola-tesla"
+  ],
+  "related": [
+   "maxwell-egyenletek"
+  ]
+ },
+ {
+  "id": "idealis-gaz",
+  "title": "Ideális gáz állapotegyenlete",
+  "field": "fizika",
+  "year": "17–19. század",
+  "sortYear": 1662,
+  "equation": "pV = nRT",
+  "summary": "A gáz nyomása, térfogata, anyagmennyisége és hőmérséklete között egyszerű összefüggés áll fenn.",
+  "explanation": "Az egyenlet három kísérleti törvény összegzése: Boyle törvénye (állandó hőmérsékleten p·V állandó), Charles törvénye (állandó nyomáson a térfogat arányos a hőmérséklettel) és Avogadro törvénye (azonos térfogatú gázokban azonos számú részecske van). Kis nyomáson és közepes hőmérsékleten a valódi gázokra is jó közelítés.",
+  "applications": [
+   "Motorok és kompresszorok számítása",
+   "Meteorológia",
+   "Kémiai gázreakciók"
+  ],
+  "scientists": [
+   "robert-boyle",
+   "jacques-charles",
+   "amedeo-avogadro"
+  ],
+  "related": [
+   "termodinamika-fotetelek"
+  ]
+ },
+ {
+  "id": "archimedesz-torveny",
+  "title": "Archimédész törvénye",
+  "field": "fizika",
+  "year": "i. e. 3. század",
+  "sortYear": -250,
+  "equation": "F_f = \\rho_f\\,V\\,g",
+  "summary": "A folyadékba merülő testre a kiszorított folyadék súlyával megegyező felhajtóerő hat.",
+  "explanation": "A legenda szerint Archimédész fürdés közben jött rá a törvényre, miközben egy korona aranytartalmát vizsgálta. A test úszik, ha a felhajtóerő legalább akkora, mint a súlya. Ez a hidrosztatika első nagy törvénye.",
+  "applications": [
+   "Hajók és tengeralattjárók tervezése",
+   "Sűrűségmérés",
+   "Léggömbök és léghajók"
+  ],
+  "scientists": [
+   "archimedesz"
+  ],
+  "related": []
+ },
+ {
+  "id": "hooke-torveny",
+  "title": "Hooke-törvény",
+  "field": "fizika",
+  "year": "1660",
+  "sortYear": 1660,
+  "equation": "F = -k\\,x",
+  "summary": "Egy rugó erőt fejt ki, amely arányos a megnyúlásával.",
+  "explanation": "Robert Hooke a rugalmas testek viselkedését vizsgálta, és megállapította, hogy kis alakváltozásoknál az erő arányos a megnyúlással. Az összefüggés a rezgések és hullámok elméletének is alapja (harmonikus oszcillátor).",
+  "applications": [
+   "Rugók, mérlegek, felfüggesztések",
+   "Rezgések és hullámok",
+   "Építmények rugalmas viselkedése"
+  ],
+  "scientists": [
+   "robert-hooke"
+  ],
+  "related": [
+   "newton-mozgastorvenyek"
+  ]
+ },
+ {
+  "id": "lagrange-mechanika",
+  "title": "Euler–Lagrange-egyenletek",
+  "field": "fizika",
+  "year": "1788",
+  "sortYear": 1788,
+  "equation": "\\frac{d}{dt}\\frac{\\partial L}{\\partial \\dot q_i} - \\frac{\\partial L}{\\partial q_i} = 0",
+  "summary": "A mechanika újrafogalmazása: a mozgás a legkisebb hatás elvéből következik.",
+  "explanation": "Az L = T − V Lagrange-függvény (mozgási energia mínusz helyzeti energia) segítségével tetszőleges koordinátákban felírhatók a mozgásegyenletek. Lagrange a Mécanique analytique című művében ezt rendszerbe foglalta, Euler variációszámítási munkáira építve. A módszer a modern fizika, a térelmélet és a robotika alapeszköze.",
+  "applications": [
+   "Robotok és mechanizmusok mozgásegyenletei",
+   "Pályaszámítás az űrkutatásban",
+   "Térelméletek"
+  ],
+  "scientists": [
+   "joseph-louis-lagrange",
+   "leonhard-euler"
+  ],
+  "related": [
+   "newton-mozgastorvenyek",
+   "noether-tetel"
+  ]
+ },
+ {
+  "id": "noether-tetel",
+  "title": "Noether-tétel",
+  "field": "fizika",
+  "year": "1918",
+  "sortYear": 1918,
+  "equation": "\\partial_\\mu J^\\mu = 0",
+  "summary": "A fizikai rendszerek minden folytonos szimmetriájához tartozik egy megmaradó mennyiség.",
+  "explanation": "Ha egy rendszer nem változik az időeltolásra, akkor az energia megmarad; ha a térbeli eltolásra, akkor a lendület; ha a forgatásra, akkor a perdület. Emmy Noether 1918-ban bizonyította a tételt, amely a modern elméleti fizika, többek között a részecskefizika egyik legfontosabb eszköze.",
+  "applications": [
+   "Megmaradási törvények levezetése",
+   "Részecskefizikai elméletek építése"
+  ],
+  "scientists": [
+   "emmy-noether"
+  ],
+  "related": [
+   "lagrange-mechanika"
+  ]
+ },
+ {
+  "id": "doppler-effektus",
+  "title": "Doppler-effektus",
+  "field": "fizika",
+  "year": "1842",
+  "sortYear": 1842,
+  "equation": "f' = f\\,\\frac{c+v_r}{c+v_s}",
+  "summary": "A hullámforrás és a megfigyelő relatív mozgása megváltoztatja az észlelt frekvenciát.",
+  "explanation": "A képletben v_r pozitív, ha a megfigyelő a forrás felé mozog, v_s pozitív, ha a forrás távolodik. A közeledő mentőautó hangja magasabb, a távolodóé mélyebb. Fényre ugyanez a vöröseltolódás: a távolodó csillagok fénye vörösebb. Doppler 1842-ben a kettőscsillagok színére alkalmazta az ötletet.",
+  "applications": [
+   "Radar és sebességmérés",
+   "Orvosi ultrahang (véráramlás)",
+   "Csillagászati sebességmérés"
+  ],
+  "scientists": [
+   "christian-doppler",
+   "edwin-hubble"
+  ],
+  "related": [
+   "hubble-lemaitre"
+  ]
+ },
+ {
+  "id": "hubble-lemaitre",
+  "title": "Hubble–Lemaître-törvény",
+  "field": "csillagaszat",
+  "year": "1927–1929",
+  "sortYear": 1927,
+  "equation": "v = H_0\\,d",
+  "summary": "A galaxisok annál gyorsabban távolodnak tőlünk, minél messzebb vannak: az univerzum tágul.",
+  "explanation": "Lemaître 1927-ben elméletileg levezette a táguló univerzum modelljét, Hubble 1929-ben megfigyelésekkel igazolta az arányosságot. A H₀ Hubble-állandó értéke kb. 70 km/s/Mpc körüli, pontos értéke ma is vita tárgya. Visszafelé gondolva ez az ősrobbanás-elmélet egyik alapja.",
+  "applications": [
+   "Az univerzum korának becslése",
+   "Távoli galaxisok távolságmérése"
+  ],
+  "scientists": [
+   "edwin-hubble",
+   "georges-lemaitre",
+   "henrietta-swan-leavitt"
+  ],
+  "related": [
+   "leavitt-cefeida",
+   "altalanos-relativitas"
+  ]
+ },
+ {
+  "id": "leavitt-cefeida",
+  "title": "Cefeidák periódus–fényesség összefüggése",
+  "field": "csillagaszat",
+  "year": "1912",
+  "sortYear": 1912,
+  "equation": "M = a\\,\\log_{10}P + b",
+  "summary": "A cefeida változócsillagok pulzálási periódusából kiszámítható valódi fényességük, így a távolságuk is.",
+  "explanation": "Henrietta Leavitt a Kis Magellán-felhő csillagait vizsgálva vette észre, hogy a hosszabb periódusú cefeidák fényesebbek. Mivel a felhő csillagai közel azonos távolságra vannak, a látszólagos fényesség különbsége a valódi fényesség különbségét tükrözi. A cefeidákkal így „standard gyertyákat” kaptak a csillagászok. Hubble ezekkel mérte meg az Androméda-galaxis távolságát.",
+  "applications": [
+   "Galaxisok távolságának mérése",
+   "A kozmikus távolságlétra alapja"
+  ],
+  "scientists": [
+   "henrietta-swan-leavitt",
+   "edwin-hubble"
+  ],
+  "related": [
+   "hubble-lemaitre"
+  ]
+ },
+ {
+  "id": "chandrasekhar-hatar",
+  "title": "Chandrasekhar-határ",
+  "field": "csillagaszat",
+  "year": "1930",
+  "sortYear": 1930,
+  "equation": "M_{\\mathrm{Ch}} \\approx 1{,}4\\,M_\\odot",
+  "summary": "Egy fehér törpe tömege nem haladhatja meg kb. 1,4 naptömeget.",
+  "explanation": "A fehér törpéket az elektronok degenerációs nyomása tartja egyensúlyban, amely a Pauli-elven alapul. Chandrasekhar relativisztikus számításai szerint e határ fölött a nyomás már nem képes megtartani a csillagot, és az neutroncsillaggá vagy fekete lyukká omlik, vagy szupernóvaként felrobban. Elméletéért 1983-ban kapott Nobel-díjat.",
+  "applications": [
+   "Szupernóvák (Ia típus) mint standard gyertyák",
+   "Csillagfejlődés-modellek"
+  ],
+  "scientists": [
+   "subrahmanyan-chandrasekhar"
+  ],
+  "related": [
+   "pauli-elv",
+   "schwarzschild-sugar"
+  ]
+ },
+ {
+  "id": "euler-azonossag",
+  "title": "Euler-azonosság",
+  "field": "matematika",
+  "year": "1748",
+  "sortYear": 1748,
+  "equation": "e^{i\\pi} + 1 = 0",
+  "summary": "Öt alapvető matematikai állandó egyetlen, rövid egyenletben.",
+  "explanation": "Az Euler-formula (e^{iφ} = cos φ + i·sin φ) speciális esete φ = π-re. Az azonosságban szerepel az e, az i, a π, az 1 és a 0, valamint az összeadás, a szorzás és a hatványozás. Sokan a matematika legszebb összefüggésének tartják.",
+  "applications": [
+   "Jelfeldolgozás, váltakozó áramú áramkörök",
+   "Kvantummechanika, komplex analízis"
+  ],
+  "scientists": [
+   "leonhard-euler"
+  ],
+  "related": [
+   "fourier-analizis",
+   "riemann-sejtes"
+  ]
+ },
+ {
+  "id": "riemann-sejtes",
+  "title": "Riemann-sejtés",
+  "field": "matematika",
+  "year": "1859",
+  "sortYear": 1859,
+  "equation": "\\zeta(s) = \\sum_{n=1}^{\\infty}\\frac{1}{n^s}",
+  "summary": "A matematika egyik legnagyobb megoldatlan problémája: hol vannak a zéta-függvény zérushelyei?",
+  "explanation": "Riemann 1859-es cikkében a prímszámok eloszlását a ζ(s) függvény (a fenti sor analitikus kiterjesztése) zérushelyeivel kapcsolta össze. A sejtés szerint minden nem triviális zérushely valós része ½. Bizonyítása pontosan leírná a prímek szabálytalanságának mértékét. A Clay Intézet millenniumi problémái közé tartozik. Euler a zéta-függvényt már korábban is használta.",
+  "applications": [
+   "A prímszámok eloszlásának megértése",
+   "Számelmélet, kriptográfia (közvetve)"
+  ],
+  "scientists": [
+   "bernhard-riemann",
+   "leonhard-euler",
+   "carl-friedrich-gauss"
+  ],
+  "related": [
+   "primszamtetel",
+   "euler-azonossag"
+  ]
+ },
+ {
+  "id": "primszamtetel",
+  "title": "Prímszámtétel",
+  "field": "matematika",
+  "year": "1792 (sejtés), 1896 (bizonyítás)",
+  "sortYear": 1792,
+  "equation": "\\pi(x) \\sim \\frac{x}{\\ln x}",
+  "summary": "A prímek száma x-ig megközelítőleg x/ln x.",
+  "explanation": "Gauss fiatalon, a prímek táblázatát nézve sejtette meg a törvényszerűséget. A tételt 1896-ban Hadamard és de la Vallée Poussin bizonyította Riemann ötletei nyomán. 1949-ben Erdős Pál és Atle Selberg elemi (komplex analízis nélküli) bizonyítást adott.",
+  "applications": [
+   "Kriptográfia (nagy prímek keresése)",
+   "Számelmélet"
+  ],
+  "scientists": [
+   "carl-friedrich-gauss",
+   "bernhard-riemann",
+   "pal-erdos"
+  ],
+  "related": [
+   "riemann-sejtes"
+  ]
+ },
+ {
+  "id": "fermat-utolso-tetele",
+  "title": "Fermat utolsó tétele",
+  "field": "matematika",
+  "year": "1637 (sejtés), 1994 (bizonyítás)",
+  "sortYear": 1637,
+  "equation": "x^n + y^n = z^n,\\quad n > 2",
+  "summary": "Nincs pozitív egész megoldása az egyenletnek, ha n nagyobb 2-nél.",
+  "explanation": "Fermat 1637 körül egy könyv margójára írta, hogy csodálatos bizonyítása van, de a margó szűk hozzá. A sejtés több mint 350 évig kihívás maradt, amíg Andrew Wiles 1994-ben (a hibát javítva 1995-ben) bebizonyította, az elliptikus görbék és a modulusformák kapcsolatán keresztül.",
+  "applications": [
+   "Az algebrai számelmélet fejlődése",
+   "Elliptikus görbék (kriptográfia)"
+  ],
+  "scientists": [
+   "pierre-de-fermat",
+   "andrew-wiles"
+  ],
+  "related": [
+   "riemann-sejtes"
+  ]
+ },
+ {
+  "id": "fourier-analizis",
+  "title": "Fourier-analízis és hővezetés",
+  "field": "matematika",
+  "year": "1822",
+  "sortYear": 1822,
+  "equation": [
+   "\\hat f(\\xi) = \\int_{-\\infty}^{\\infty} f(x)\\,e^{-2\\pi i x\\xi}\\,dx",
+   "\\frac{\\partial u}{\\partial t} = \\alpha\\,\\nabla^2 u"
+  ],
+  "summary": "Minden jel felbontható egyszerű hullámok összegére; ebből született a hővezetés elmélete.",
+  "explanation": "Fourier a hő terjedését tanulmányozva megmutatta, hogy bonyolult függvények is előállíthatók szinuszos hullámok összegeként. A felső egyenlet a Fourier-transzformáció, az alsó a hővezetés egyenlete. A módszer a jel- és képfeldolgozás, a hangtechnika és a kvantummechanika alapeszköze.",
+  "applications": [
+   "MP3, JPEG, tömörítés",
+   "Orvosi képalkotás (MRI)",
+   "Rádió- és hangtechnika"
+  ],
+  "scientists": [
+   "joseph-fourier"
+  ],
+  "related": [
+   "euler-azonossag"
+  ]
+ },
+ {
+  "id": "cauchy-riemann-egyenletek",
+  "title": "Cauchy–Riemann-egyenletek",
+  "field": "matematika",
+  "year": "19. század",
+  "sortYear": 1814,
+  "equation": [
+   "\\frac{\\partial u}{\\partial x} = \\frac{\\partial v}{\\partial y}",
+   "\\frac{\\partial u}{\\partial y} = -\\frac{\\partial v}{\\partial x}"
+  ],
+  "summary": "Megmondják, mikor differenciálható egy komplex függvény.",
+  "explanation": "Ha az f(z) = u(x,y) + i·v(x,y) komplex függvény differenciálható, akkor a valós és képzetes részére teljesülnek ezek az egyenletek. Az ilyen „holomorf” függvények rendkívül szabályosak, ez a komplex függvénytan kiindulópontja, amelyet Cauchy és Riemann alapozott meg.",
+  "applications": [
+   "Áramlástan, elektrosztatika (konform leképezések)",
+   "Jelfeldolgozás"
+  ],
+  "scientists": [
+   "augustin-louis-cauchy",
+   "bernhard-riemann"
+  ],
+  "related": [
+   "riemann-sejtes"
+  ]
+ },
+ {
+  "id": "nem-euklideszi-geometria",
+  "title": "Nem-euklideszi geometria",
+  "field": "matematika",
+  "year": "1820-as évek",
+  "sortYear": 1823,
+  "equation": "\\alpha + \\beta + \\gamma = \\pi + K\\,T",
+  "summary": "Létezik olyan geometria, amelyben a párhuzamossági axióma nem igaz.",
+  "explanation": "Bolyai János és Lobacsevszkij egymástól függetlenül dolgozta ki a hiperbolikus geometriát, amelyben egy egyeneshez egy külső ponton át több párhuzamos is húzható. A képlet a háromszög szögeinek összegét adja meg: K a görbület, T a háromszög területe. Hiperbolikus térben K < 0, így a szögösszeg π-nél kisebb. Gauss is foglalkozott a kérdéssel, Riemann pedig általánosította a görbült terekre, ez lett az általános relativitáselmélet matematikai kerete.",
+  "applications": [
+   "Az általános relativitáselmélet geometriája",
+   "Hálózatok és adatok hiperbolikus beágyazása"
+  ],
+  "scientists": [
+   "janos-bolyai",
+   "nyikolaj-lobacsevszkij",
+   "carl-friedrich-gauss",
+   "bernhard-riemann"
+  ],
+  "related": [
+   "altalanos-relativitas"
+  ]
+ },
+ {
+  "id": "godel-nemteljesseg",
+  "title": "Gödel nemteljességi tételei",
+  "field": "matematika",
+  "year": "1931",
+  "sortYear": 1931,
+  "summary": "Minden elég erős, ellentmondásmentes axiómarendszerben léteznek bizonyíthatatlan igaz állítások.",
+  "explanation": "Hilbert célja az volt, hogy a matematikát teljes és ellentmondásmentes axiómarendszerre alapozzák. Gödel 1931-ben megmutatta, hogy ez lehetetlen: ha egy rendszer képes a számtanra, akkor van olyan állítás, amelyet nem lehet benne sem bizonyítani, sem cáfolni. A második tétel szerint a rendszer a saját ellentmondás-mentességét sem tudja bebizonyítani. A tételek a logika és az informatika elméletét is átalakították.",
+  "applications": [
+   "A matematika alapjainak kutatása",
+   "Kiszámíthatóság- és bonyolultságelmélet"
+  ],
+  "scientists": [
+   "kurt-godel",
+   "david-hilbert",
+   "alan-turing"
+  ],
+  "related": [
+   "turing-kiszamithatosag"
+  ]
+ },
+ {
+  "id": "turing-kiszamithatosag",
+  "title": "Turing-gép és a kiszámíthatóság",
+  "field": "informatika",
+  "year": "1936",
+  "sortYear": 1936,
+  "summary": "Egy egyszerű elméleti gép, amely megmutatja, mit lehet algoritmussal kiszámolni, és mit nem.",
+  "explanation": "Turing 1936-ban leírta azt az absztrakt gépet, amely szalagról olvas és ír, szabályok szerint. Megmutatta, hogy egy ilyen gép bármely algoritmust végre tud hajtani, és hogy léteznek eldönthetetlen problémák (például a megállási probléma). Neumann János és mások ezekre építették a tárolt programú számítógép elvét.",
+  "applications": [
+   "Az informatika elméleti alapja",
+   "Programozási nyelvek és fordítók elmélete"
+  ],
+  "scientists": [
+   "alan-turing",
+   "kurt-godel",
+   "janos-neumann"
+  ],
+  "related": [
+   "godel-nemteljesseg",
+   "shannon-entropia"
+  ]
+ },
+ {
+  "id": "shannon-entropia",
+  "title": "Shannon-entrópia (információelmélet)",
+  "field": "informatika",
+  "year": "1948",
+  "sortYear": 1948,
+  "equation": "H = -\\sum_i p_i \\log_2 p_i",
+  "summary": "Az információ mennyiségének matematikai mértéke bitekben.",
+  "explanation": "Shannon 1948-ban megmutatta, hogy egy üzenet információtartalma a valószínűségeitől függ: a ritka események többet mondanak. A képlet formailag hasonlít Boltzmann entrópiájára. Shannon bebizonyította, hogy zajos csatornán is lehetséges tetszőlegesen megbízható átvitel, ha az adatot megfelelően kódoljuk.",
+  "applications": [
+   "Adattömörítés (ZIP, MP3)",
+   "Hibajavító kódok, mobilhálózat, internet",
+   "Kriptográfia"
+  ],
+  "scientists": [
+   "claude-shannon",
+   "ludwig-boltzmann"
+  ],
+  "related": [
+   "boltzmann-entropia",
+   "markov-lanc"
+  ]
+ },
+ {
+  "id": "markov-lanc",
+  "title": "Markov-láncok",
+  "field": "matematika",
+  "year": "1906",
+  "sortYear": 1906,
+  "equation": "P(X_{n+1}=x \\mid X_n,\\dots,X_1) = P(X_{n+1}=x \\mid X_n)",
+  "summary": "Olyan folyamat, amelyben a jövő csak a jelen állapottól függ, a múlttól nem.",
+  "explanation": "Markov Andrej orosz matematikus vezette be a láncokat, kezdetben Puskin szövegében a magán- és mássalhangzók követési valószínűségeit vizsgálta. Az elmélet a véletlen folyamatok egyik legfontosabb modellje lett.",
+  "applications": [
+   "Google PageRank",
+   "Nyelvmodellek, beszédfelismerés",
+   "Genetika, közgazdaságtan, szimulációk (Monte Carlo)"
+  ],
+  "scientists": [
+   "andrei-markov",
+   "claude-shannon",
+   "stanislaw-ulam"
+  ],
+  "related": [
+   "kolmogorov-axiomak"
+  ]
+ },
+ {
+  "id": "kolmogorov-axiomak",
+  "title": "A valószínűségszámítás axiómái",
+  "field": "matematika",
+  "year": "1933",
+  "sortYear": 1933,
+  "equation": [
+   "P(\\Omega) = 1",
+   "P\\Big(\\bigcup_i A_i\\Big) = \\sum_i P(A_i)\\ \\text{(páronként kizáró } A_i\\text{ esetén)}"
+  ],
+  "summary": "Kolmogorov a valószínűséget a mértékelmélet nyelvén szigorú alapokra helyezte.",
+  "explanation": "A valószínűségszámítás gyökerei Pascal és Fermat levelezéséig nyúlnak vissza (szerencsejátékok problémái, 1654). Kolmogorov 1933-ban megfogalmazta az axiómákat, amelyekből az egész elmélet levezethető: a valószínűség nemnegatív, a biztos esemény valószínűsége 1, és páronként kizáró események esetén a valószínűségek összeadódnak.",
+  "applications": [
+   "Statisztika, kockázatszámítás",
+   "Gépi tanulás",
+   "Fizika és biológia sztochasztikus modelljei"
+  ],
+  "scientists": [
+   "andrej-kolmogorov",
+   "blaise-pascal",
+   "pierre-de-fermat"
+  ],
+  "related": [
+   "markov-lanc"
+  ]
+ },
+ {
+  "id": "nash-egyensuly",
+  "title": "Nash-egyensúly",
+  "field": "matematika",
+  "year": "1950",
+  "sortYear": 1950,
+  "equation": "u_i(s_i^*, s_{-i}^*) \\ge u_i(s_i, s_{-i}^*)\\quad \\forall i,\\ \\forall s_i",
+  "summary": "Olyan stratégiapár, amelyből egyik játékosnak sem érdemes egyedül eltérnie.",
+  "explanation": "A játékelméletet Neumann János és Morgenstern alapozta meg (1944). Nash 1950-ben megmutatta, hogy a véges játékoknak mindig van egyensúlyi (kevert) stratégiájuk. A fogalom a közgazdaságtan, a biológia és a társadalomtudományok egyik alapja; Nash 1994-ben közgazdasági Nobel-díjat kapott érte.",
+  "applications": [
+   "Aukciók és piacok tervezése",
+   "Mesterséges intelligencia, többszereplős rendszerek"
+  ],
+  "scientists": [
+   "john-nash",
+   "janos-neumann"
+  ],
+  "related": [
+   "kolmogorov-axiomak"
+  ]
+ },
+ {
+  "id": "tomegmegmaradas",
+  "title": "A tömegmegmaradás törvénye",
+  "field": "kemia",
+  "year": "1789",
+  "sortYear": 1789,
+  "equation": "\\sum m_{\\text{reagensek}} = \\sum m_{\\text{termékek}}",
+  "summary": "Kémiai reakcióban az anyag összes tömege nem változik.",
+  "explanation": "Lavoisier pontos méréseivel, zárt edényben végzett égetési kísérleteivel mutatta ki, hogy az égés során nem tűnik el, hanem oxigénnel egyesül az anyag, és a tömeg megmarad. Ez a modern kémia alapelve. Később kiderült, hogy magreakciókban a tömeg és az energia egymásba alakulhat (E = mc²).",
+  "applications": [
+   "Sztöchiometria, kémiai számítások",
+   "Ipari folyamatok tervezése"
+  ],
+  "scientists": [
+   "antoine-lavoisier"
+  ],
+  "related": [
+   "specialis-relativitas",
+   "periodusos-torveny"
+  ]
+ },
+ {
+  "id": "periodusos-torveny",
+  "title": "A periódusos törvény",
+  "field": "kemia",
+  "year": "1869",
+  "sortYear": 1869,
+  "summary": "Az elemek tulajdonságai az atomtömegük (ma az atomszámuk) szerint rendezve periodikusan ismétlődnek.",
+  "explanation": "Mendelejev 1869-ben táblázatba rendezte az elemeket, és üres helyeket hagyott a még ismeretlen elemeknek, amelyek tulajdonságait előre megjósolta (gallium, germánium, szkandium). Moseley 1913-as röntgenmérései megmutatták, hogy a valódi rendezőelv az atomszám. A Pauli-elv és az atomok héjszerkezete magyarázza a periodicitást.",
+  "applications": [
+   "A kémiai viselkedés megjósolása",
+   "Új elemek keresése és előállítása"
+  ],
+  "scientists": [
+   "dmitri-mendeleev",
+   "henry-moseley"
+  ],
+  "related": [
+   "pauli-elv",
+   "tomegmegmaradas"
+  ]
+ },
+ {
+  "id": "mendel-oroklodes",
+  "title": "Mendel öröklődési törvényei",
+  "field": "biologia",
+  "year": "1866",
+  "sortYear": 1866,
+  "equation": "3 : 1",
+  "summary": "A tulajdonságok különálló örökítő egységekkel öröklődnek, és számszerű arányokat követnek.",
+  "explanation": "Mendel borsónövényekkel végzett keresztezéseiben a második nemzedékben a domináns és a recesszív tulajdonság 3 : 1 arányban jelent meg. Ebből levezette, hogy az öröklődést különálló tényezők (a mai gének) hordozzák, amelyek szétválnak (szegregáció) és egymástól függetlenül kombinálódnak. Munkáját 1866-ban publikálta, jelentőségét csak 1900 körül ismerték fel.",
+  "applications": [
+   "Genetikai tanácsadás, növény- és állatnemesítés",
+   "A modern genetika alapjai"
+  ],
+  "scientists": [
+   "gregor-mendel",
+   "barbara-mcclintock"
+  ],
+  "related": [
+   "dns-kettos-helix"
+  ]
+ },
+ {
+  "id": "dns-kettos-helix",
+  "title": "A DNS kettős spirál szerkezete",
+  "field": "biologia",
+  "year": "1953",
+  "sortYear": 1953,
+  "summary": "A DNS két, egymás köré csavarodó láncból áll, és ez magyarázza, hogyan másolódik az öröklődési információ.",
+  "explanation": "Watson és Crick 1953-ban javasolta a kettős spirál modellt, amelynek kulcsbizonyítéka Rosalind Franklin és Raymond Gosling röntgendiffrakciós felvétele („Photo 51”) volt. A két lánc bázispárosodása (A–T, G–C) egyszerűen megmutatja, hogyan másolódhat a genetikai információ. Crick megfogalmazta a molekuláris biológia „központi dogmáját”: DNS → RNS → fehérje.",
+  "applications": [
+   "Génterápia, genetikai vizsgálatok",
+   "DNS-ujjlenyomat",
+   "mRNS-alapú védőoltások"
+  ],
+  "scientists": [
+   "francis-crick",
+   "rosalind-franklin"
+  ],
+  "related": [
+   "bragg-torveny",
+   "mendel-oroklodes"
+  ]
+ },
+ {
+  "id": "csiraelmelet",
+  "title": "Csíraelmélet: a fertőzések mikrobás eredete",
+  "field": "orvostudomany",
+  "year": "1860–1890",
+  "sortYear": 1860,
+  "summary": "A fertőző betegségeket mikroorganizmusok okozzák.",
+  "explanation": "Semmelweis 1847-ben kimutatta, hogy a kézmosás csökkenti a gyermekágyi lázat, bár elmélete még nem volt teljes. Pasteur megcáfolta a spontán keletkezést, és kimutatta a mikrobák szerepét az erjedésben és a betegségekben. Koch szabályokat adott a kórokozók azonosítására (Koch-posztulátumok), és felfedezte a tuberkulózis baktériumát (1882).",
+  "applications": [
+   "Higiénia és sterilizálás",
+   "Védőoltások és antibiotikumok",
+   "Járványok megfékezése"
+  ],
+  "scientists": [
+   "louis-pasteur",
+   "robert-koch",
+   "ignac-semmelweis"
+  ]  
+ },
+ {
+  "id": "lemeztektonika",
+  "title": "Kontinensvándorlás és lemeztektonika",
+  "field": "foldtudomanyok",
+  "year": "1912–1960-as évek",
+  "sortYear": 1912,
+  "summary": "A kontinensek lassan mozognak a Föld felszínén, ma ezt a lemeztektonika írja le.",
+  "explanation": "Wegener 1912-ben, majd 1915-ös könyvében azt állította, hogy a kontinensek egykor egyetlen szuperkontinenst alkottak, és szétsodródtak. Érvei között szerepelt, hogy az Atlanti-óceán két partja egymáshoz illeszkedik, és ugyanazok a kövületek fordulnak elő mindkét oldalon. A mechanizmust akkor még nem ismerte, ezért elméletét sokáig elutasították; az 1960-as évek tengerfenék-kutatásai nyomán alakult ki a lemeztektonika. Lyell fokozatos, hosszú idejű földtörténeti képe készítette elő a talajt.",
+  "applications": [
+   "Földrengések és vulkánok előrejelzése",
+   "Ásványkincsek kutatása"
+  ],
+  "scientists": [
+   "alfred-wegener",
+   "charles-lyell",
+   "inge-lehmann"
+  ],
+  "related": []
+ }
+]

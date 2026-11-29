@@ -1,0 +1,72 @@
+[
+ {
+  "id": "fizika",
+  "name": "Fizika",
+  "color": "#5b9cff",
+  "icon": "⚛",
+  "blurb": "Az anyag, az energia, a tér és az idő törvényei."
+ },
+ {
+  "id": "matematika",
+  "name": "Matematika",
+  "color": "#a78bfa",
+  "icon": "∑",
+  "blurb": "Számok, alakzatok, szerkezetek és a bizonyítás művészete."
+ },
+ {
+  "id": "kemia",
+  "name": "Kémia",
+  "color": "#2dd4bf",
+  "icon": "⚗",
+  "blurb": "Az anyagok felépítése, átalakulása és a periódusos rendszer."
+ },
+ {
+  "id": "biologia",
+  "name": "Biológia",
+  "color": "#84cc16",
+  "icon": "🧬",
+  "blurb": "Az élet, és az öröklődés tudománya."
+ },
+ {
+  "id": "orvostudomany",
+  "name": "Orvostudomány",
+  "color": "#fb7185",
+  "icon": "⚕",
+  "blurb": "A betegségek megértése, gyógyítása és megelőzése."
+ },
+ {
+  "id": "csillagaszat",
+  "name": "Csillagászat és kozmológia",
+  "color": "#fbbf24",
+  "icon": "✦",
+  "blurb": "Csillagok, galaxisok és az univerzum története."
+ },
+ {
+  "id": "informatika",
+  "name": "Informatika",
+  "color": "#22d3ee",
+  "icon": "⌘",
+  "blurb": "Számítás, algoritmusok, információ és programozás."
+ },
+ {
+  "id": "mernoki",
+  "name": "Mérnöki tudományok",
+  "color": "#fb923c",
+  "icon": "⚙",
+  "blurb": "Találmányok és szerkezetek, amelyek megváltoztatták a világot."
+ },
+ {
+  "id": "foldtudomanyok",
+  "name": "Földtudományok",
+  "color": "#d6a35c",
+  "icon": "🌍",
+  "blurb": "A Föld szerkezete, története és mozgásai."
+ },
+ {
+  "id": "filozofia",
+  "name": "Filozófia",
+  "color": "#f472b6",
+  "icon": "❖",
+  "blurb": "A tudományos gondolkodás gyökerei és alapkérdései."
+ }
+]
