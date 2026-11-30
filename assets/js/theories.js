@@ -15,7 +15,7 @@ try {
   theories.forEach((t) => (t._hay = hay(t)));
 
   root.innerHTML = `
-    <div class="filters filters--inline"><div class="filters__row"><input class="input" id="q" type="search" placeholder="Keresés elmélet, tudós vagy téma szerint…" aria-label="Keresés" autocomplete="off"></div>
+    <div class="filters filters--inline"><div class="filters__row"><input class="input" id="q" type="search" placeholder="Keresés elmélet vagy tudós szerint…" aria-label="Keresés" autocomplete="off"></div>
     <div class="chips filters__chips" id="fieldChips" role="group" aria-label="Szakterület"></div>
     <div class="filters__meta"><span id="count" aria-live="polite"></span></div></div>
     <div class="theory-grid" id="grid"></div>`;

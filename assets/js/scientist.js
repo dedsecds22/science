@@ -18,6 +18,9 @@ try {
     let theories = [];
     try { const r = await fetch("data/theories.json"); if (r.ok) theories = (await r.json()).filter((t) => (t.scientists || []).includes(s.id)); } catch {}
 
+    let inventions = [];
+    try { const r = await fetch("data/inventions.json"); if (r.ok) inventions = (await r.json()).filter((t) => (t.scientists || []).includes(s.id)); } catch {}
+
     const all = store.scientists;
     const sy = startYear(s), ey = endYear(s) ?? new Date().getFullYear();
     const contemporaries = all.filter((o) => o !== s && o.fields[0] === s.fields[0] && startYear(o) != null && sy != null && startYear(o) <= ey && (endYear(o) ?? 9999) >= sy)
@@ -48,6 +51,7 @@ try {
         ${s.discoveries?.length ? `<section class="block"><h2>Főbb eredmények</h2><ul class="tick-list">${s.discoveries.map((d) => `<li>${esc(d)}</li>`).join("")}</ul></section>` : ""}
         ${s.works?.length ? `<section class="block"><h2>Jelentős művek</h2><ul class="works-list">${s.works.map((w) => `<li>${esc(w)}</li>`).join("")}</ul></section>` : ""}
         ${theories.length ? `<section class="block"><h2>Kapcsolódó elméletek</h2><div class="chips">${theories.map((t) => `<a class="chip" href="theory.html?id=${encodeURIComponent(t.id)}">${esc(t.title)}</a>`).join("")}</div></section>` : ""}
+        ${inventions.length ? `<section class="block"><h2>Felfedezések és találmányok</h2><div class="chips">${inventions.map((t) => `<a class="chip" href="invention.html?id=${encodeURIComponent(t.id)}">${esc(t.title)}</a>`).join("")}</div></section>` : ""}
         <nav class="pager" aria-label="Szomszédos tudósok">
           <a class="card" href="${profileUrl(prev)}"><small>← Előző (ABC)</small>${esc(prev.name)}</a>
           <a class="card next" href="${profileUrl(next)}"><small>Következő (ABC) →</small>${esc(next.name)}</a>

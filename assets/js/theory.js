@@ -6,7 +6,7 @@ const root = document.getElementById("theory");
 
 try {
   await loadAll();
-  const theories = await (await fetch("data/theories.json")).json();
+  const [theories, inventions] = await Promise.all([fetch("data/theories.json").then((r) => r.json()), fetch("data/inventions.json").then((r) => r.json())]);
   const t = theories.find((x) => x.id === getParams().get("id"));
   if (!t) {
     setMeta({ title: "Elmélet nem található – Híres Tudósok" });
@@ -16,6 +16,7 @@ try {
     const f = store.fieldById[t.field];
     const eqs = [].concat(t.equation || []);
     const sci = (t.scientists || []).map((id) => store.bySlug[id]).filter(Boolean);
+    const inv = inventions.filter((x) => (x.theories || []).includes(t.id));
     const rel = (t.related || []).map((id) => theories.find((x) => x.id === id)).filter(Boolean);
     const mini = (o) => `<li><a href="${profileUrl(o)}" style="--c:${colorOf(o)}">${avatar(o, 36)}<span>${esc(o.name)}<small>${esc(lifespan(o))}</small></span></a></li>`;
     root.innerHTML = `
@@ -31,6 +32,7 @@ try {
           <div class="prose"><p>${esc(t.explanation)}</p></div>
           ${t.applications?.length ? `<section class="block"><h2>Hol találkozunk vele?</h2><ul class="tick-list">${t.applications.map((a) => `<li>${esc(a)}</li>`).join("")}</ul></section>` : ""}
           ${rel.length ? `<section class="block"><h2>Kapcsolódó elméletek</h2><div class="chips">${rel.map((r) => `<a class="chip" href="theory.html?id=${encodeURIComponent(r.id)}">${esc(r.title)}</a>`).join("")}</div></section>` : ""}
+          ${inv.length ? `<section class="block"><h2>Felfedezések és találmányok, amelyek erre épülnek</h2><div class="chips">${inv.map((r) => `<a class="chip chip--muted" href="invention.html?id=${encodeURIComponent(r.id)}">${esc(r.title)}</a>`).join("")}</div></section>` : ""}
         </article>
         <aside>${sci.length ? `<div class="card aside-card"><h3>Tudósok</h3><ul class="mini-list">${sci.map(mini).join("")}</ul></div>` : ""}</aside>
       </div>`;

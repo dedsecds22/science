@@ -12,6 +12,9 @@ timeline.html       Idővonal
 pdf.html            Ismeretterjesztő PDF-ek
 theories.html       Elméletek listája, keresővel és szűrőkkel
 theory.html          Egy elmélet részletes oldala (?id=...)
+inventions.html      Felfedezések és találmányok listája
+invention.html       Egy felfedezés részletes oldala (?id=...)
+graph.html           Kapcsolati térkép
 details.html        Átirányítás a régi hivatkozásokról
 data/
   scientists.json   A tudósok adatai (itt kell szerkeszteni)
@@ -82,6 +85,14 @@ Az adatok a `data/theories.json` fájlban vannak (jelenleg 54 elmélet). Az egye
 ```
 
 Az `equation` lehet egy szöveg, egy lista, vagy el is hagyható. A `scientists` a tudósok azonosítói, a `related` más elméletek azonosítói; a `node tools/validate.mjs` ellenőrzi, hogy léteznek-e. A tudósok profilján a „Kapcsolódó elméletek” automatikusan megjelenik.
+
+## Felfedezések és találmányok
+
+Adatforrás: `data/inventions.json` (jelenleg 73 bejegyzés). Mezők: `id`, `title`, `kind` (`felfedezés` vagy `találmány`), `field`, `year`, `sortYear`, `summary`, `story`, `today` (lista: mit köszönhetünk neki ma), `scientists` (tudósok azonosítói), `theories` (elméletek azonosítói). A validátor ellenőrzi a hivatkozásokat. A bejegyzések megjelennek a tudósok és az elméletek oldalán is.
+
+## Kapcsolatok térképe
+
+A `graph.html` a tudósokat, elméleteket és felfedezéseket egy interaktív, erővezérelt hálóban mutatja (külső könyvtár nélkül, `canvas`-szal). A kapcsolatokat a `scientists`, `theories` és `related` mezők adják, ezért új bejegyzés felvételekor a gráf automatikusan frissül. Mélylink egy elemre: `graph.html?focus=s:albert-einstein` (`s:` tudós, `t:` elmélet, `i:` felfedezés).
 
 ## Telepítés
 

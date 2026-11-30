@@ -380,3 +380,30 @@ a.theory:hover { text-decoration: none; transform: translateY(-3px); border-colo
 .eq-hero .katex { font-size: 1.45em; }
 .filters--inline { position: static; margin-bottom: 18px; padding: 0; background: none; border: 0; }
 @media (max-width: 640px) { .theory-grid { grid-template-columns: 1fr; } .eq-hero .katex { font-size: 1.15em; } }
+
+/* 13. Kapcsolati gráf */
+.graph-bar { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+.graph-bar .input { max-width: 340px; flex: 1 1 220px; }
+.graph-wrap { position: relative; height: min(72vh, 760px); min-height: 460px; border: 1px solid var(--border); border-radius: var(--radius-lg); background: radial-gradient(ellipse at 50% 40%, rgba(122, 167, 255, 0.07), rgba(0, 0, 0, 0.25)); overflow: hidden; touch-action: none; margin-bottom: 40px; }
+.graph-wrap canvas { display: block; cursor: grab; touch-action: none; }
+.graph-hint { position: absolute; left: 14px; bottom: 12px; font-size: 0.82rem; color: var(--muted); pointer-events: none; transition: opacity 0.4s; max-width: 60%; }
+.graph-zoom { position: absolute; right: 12px; bottom: 12px; display: flex; flex-direction: column; gap: 6px; }
+.graph-zoom button { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--border-2); background: rgba(10, 16, 36, 0.85); color: var(--text); font-size: 1.1rem; cursor: pointer; }
+.graph-zoom button:hover { border-color: var(--accent); }
+.graph-panel { position: absolute; top: 12px; right: 12px; width: min(330px, calc(100% - 24px)); max-height: calc(100% - 24px); overflow: auto; padding: 18px; background: rgba(10, 16, 36, 0.94); border: 1px solid var(--border-2); border-radius: 14px; backdrop-filter: blur(10px); }
+.graph-panel h3 { margin: 10px 0 2px; font-size: 1.15rem; }
+.graph-panel h4 { margin: 16px 0 8px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.graph-panel p { color: var(--text-2); font-size: 0.9rem; margin: 6px 0 12px; }
+.graph-panel__sub { color: var(--muted) !important; margin: 0 0 8px !important; }
+.graph-panel__x { position: absolute; top: 8px; right: 10px; background: none; border: 0; color: var(--text-2); font-size: 1.4rem; cursor: pointer; }
+.graph-panel .chips .chip { font-size: 0.78rem; cursor: pointer; }
+.g-shape { display: inline-block; width: 10px; height: 10px; margin-right: 7px; border: 2px solid currentColor; vertical-align: -1px; }
+.g-shape--s { border-radius: 50%; background: currentColor; }
+.g-shape--t { border-radius: 2px; }
+.g-shape--i { width: 0; height: 0; border: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 10px solid currentColor; }
+button.chip.g-type { --c: var(--accent); }
+@media (max-width: 640px) { .graph-wrap { height: 64vh; } .graph-panel { top: auto; bottom: 0; right: 0; left: 0; width: auto; max-height: 55%; border-radius: 14px 14px 0 0; } .graph-zoom { bottom: auto; top: 12px; } .graph-hint { display: none; } }
+@media (min-width: 961px) { .nav a { padding: 8px 12px; } }
+@media (max-width: 1180px) { .header-search { display: none; } }
+.theory-hero .chips { margin: 14px 0 22px; }
+.invention .chip:first-child { text-transform: capitalize; }

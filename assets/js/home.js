@@ -59,6 +59,9 @@ try {
   const rnd = scientists[Math.floor(Math.random() * scientists.length)];
   document.getElementById("promos").innerHTML = `
     <a class="card promo" href="timeline.html"><h3>Idővonal</h3><p>Nézd meg egymás mellett, ki mikor élt, és kik voltak kortársak.</p><span class="go">Megnyitás →</span></a>
+    <a class="card promo" href="theories.html"><h3>Elméletek és egyenletek</h3><p>A Maxwell-egyenletektől a Riemann-sejtésig: érthető magyarázatok, szép képletekkel.</p><span class="go">Böngészés →</span></a>
+    <a class="card promo" href="inventions.html"><h3>Felfedezések és találmányok</h3><p>Az antibiotikumtól az atomreaktorig és a világhálóig: mit köszönhetünk a tudósoknak?</p><span class="go">Megnézem →</span></a>
+    <a class="card promo" href="graph.html"><h3>Kapcsolatok térképe</h3><p>Interaktív hálózat tudósokról, elméletekről és felfedezésekről.</p><span class="go">Megnyitás →</span></a>
     <a class="card promo" href="pdf.html"><h3>Ismeretterjesztő anyagok</h3><p>Olvasmányok a villámokról, a kvantummechanikáról, az entrópiáról és az atomenergiáról.</p><span class="go">Olvasás →</span></a>
     <a class="card promo" href="${profileUrl(rnd)}"><h3>Véletlen tudós</h3><p>Ne tudd, kit nyitsz meg. Most például: ${esc(rnd.name)}.</p><span class="go">Ismerkedj meg vele →</span></a>`;
 } catch (e) {

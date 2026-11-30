@@ -54,8 +54,24 @@ if (fs.existsSync(path.join(root, "data/theories.json"))) {
   th.forEach((t) => (t.related || []).forEach((r) => !tid.has(r) && err(`elmélet ${t.id}: ismeretlen kapcsolódó elmélet: ${r}`)));
 }
 
+let invN = 0;
+if (fs.existsSync(path.join(root, "data/inventions.json"))) {
+  const inv = read("data/inventions.json"), iid = new Set(), tset = new Set((fs.existsSync(path.join(root, "data/theories.json")) ? read("data/theories.json") : []).map((t) => t.id));
+  invN = inv.length;
+  inv.forEach((i) => {
+    if (!i.id || !i.title) err("felfedezés: hiányzik az id vagy a title");
+    if (iid.has(i.id)) err(`felfedezés: ismétlődő id: ${i.id}`);
+    iid.add(i.id);
+    if (!["felfedezés", "találmány"].includes(i.kind)) err(`felfedezés ${i.id}: a kind csak "felfedezés" vagy "találmány" lehet`);
+    if (!fieldIds.has(i.field)) err(`felfedezés ${i.id}: ismeretlen szakterület`);
+    if (!i.summary || !i.story) err(`felfedezés ${i.id}: hiányzik a summary vagy a story`);
+    (i.scientists || []).forEach((x) => !ids.has(x) && err(`felfedezés ${i.id}: ismeretlen tudós: ${x}`));
+    (i.theories || []).forEach((x) => !tset.has(x) && err(`felfedezés ${i.id}: ismeretlen elmélet: ${x}`));
+  });
+}
+
 const noImg = warnings.filter((w) => w.includes("nincs kép")).length;
 warnings.filter((w) => !w.includes("nincs kép")).forEach((w) => console.warn("Figyelmeztetés:", w));
 if (noImg) console.warn(`Megjegyzés: ${noImg} tudóshoz még nincs kép (monogrammal jelennek meg).`);
 if (errors.length) { errors.forEach((e) => console.error("HIBA:", e)); process.exit(1); }
-console.log(`Rendben: ${sci.length} tudós, ${pdfs.length} PDF, ${fields.length} szakterület, ${th0n} elmélet.`);
+console.log(`Rendben: ${sci.length} tudós, ${pdfs.length} PDF, ${fields.length} szakterület, ${th0n} elmélet, ${invN} felfedezés.`);

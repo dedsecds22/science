@@ -11,8 +11,10 @@ export const NAV = [
   { id: "home", href: "index.html", label: "Főoldal" },
   { id: "scientists", href: "scientists.html", label: "Tudósok" },
   { id: "timeline", href: "timeline.html", label: "Idővonal" },
-  { id: "library", href: "pdf.html", label: "Ismeretterjesztés" },
-  { id: "theories", href: "theories.html", label: "Elméletek" }
+  { id: "theories", href: "theories.html", label: "Elméletek" },
+  { id: "inventions", href: "inventions.html", label: "Felfedezések" },
+  { id: "graph", href: "graph.html", label: "Kapcsolatok" },
+  { id: "library", href: "pdf.html", label: "Ismeretterjesztés" }
 ];
 
 /* ---------- Szöveg ---------- */

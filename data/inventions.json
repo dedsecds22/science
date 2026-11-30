@@ -1,0 +1,1459 @@
+[
+ {
+  "id": "penicillin",
+  "title": "A penicillin",
+  "kind": "felfedezés",
+  "field": "orvostudomany",
+  "year": "1928",
+  "sortYear": 1928,
+  "summary": "Az első széles körben használt antibiotikum, amely baktériumok ellen hat.",
+  "story": "Alexander Fleming 1928-ban észrevette, hogy egy elfelejtett tenyészetben a penészgomba körül elpusztultak a baktériumok. A hatóanyagot a penészről penicillinnek nevezte el. A tömeges gyógyszergyártást Howard Florey és Ernst Chain csoportja tette lehetővé az 1940-es években; hárman közös Nobel-díjat kaptak 1945-ben.",
+  "today": [
+   "Bakteriális fertőzések kezelése",
+   "Műtétek és szülések biztonságosabbá tétele",
+   "Az antibiotikum-rezisztencia kutatásának kiindulópontja"
+  ],
+  "scientists": [
+   "alexander-fleming"
+  ],
+  "theories": [
+   "csiraelmelet"
+  ]
+ },
+ {
+  "id": "vakcinacio",
+  "title": "A védőoltás (vakcinázás)",
+  "kind": "felfedezés",
+  "field": "orvostudomany",
+  "year": "1796",
+  "sortYear": 1796,
+  "summary": "Egy enyhe betegséggel való oltás megvéd egy súlyosabbtól.",
+  "story": "Edward Jenner megfigyelte, hogy a tehénhimlőn átesett fejőlányok nem kapnak embereket pusztító fekete himlőt. 1796-ban egy kisfiút tehénhimlő-anyaggal oltott be, majd bebizonyította a védettséget. Pasteur később a veszettség és a lépfene elleni oltással általánosította az elvet. A fekete himlőt az Egészségügyi Világszervezet 1980-ban hivatalosan felszámoltnak nyilvánította.",
+  "today": [
+   "Gyermekkori oltási programok",
+   "Járványok megelőzése",
+   "Egy betegség teljes felszámolása (fekete himlő)"
+  ],
+  "scientists": [
+   "edward-jenner",
+   "louis-pasteur"
+  ],
+  "theories": [
+   "csiraelmelet"
+  ]
+ },
+ {
+  "id": "pasteurizalas",
+  "title": "A pasztőrözés",
+  "kind": "találmány",
+  "field": "orvostudomany",
+  "year": "1860-as évek",
+  "sortYear": 1864,
+  "summary": "Mérsékelt hevítéssel elpusztíthatók az élelmiszereket megromlasztó vagy betegséget okozó mikrobák.",
+  "story": "Louis Pasteur a bor és a sör megromlását vizsgálva kimutatta, hogy az élő mikroorganizmusok okozzák, és hogy rövid hevítéssel elpusztíthatók, az ital ízének károsítása nélkül. Az eljárást később a tejre is alkalmazták.",
+  "today": [
+   "Tej, gyümölcslé, sör biztonságos tartósítása"
+  ],
+  "scientists": [
+   "louis-pasteur"
+  ],
+  "theories": [
+   "csiraelmelet"
+  ]
+ },
+ {
+  "id": "kezmosas",
+  "title": "A kézhigiénia szerepe a fertőzések ellen",
+  "kind": "felfedezés",
+  "field": "orvostudomany",
+  "year": "1847",
+  "sortYear": 1847,
+  "summary": "Semmelweis Ignác kimutatta, hogy a klórmeszes kézmosás drasztikusan csökkenti a gyermekágyi láz miatti halálozást.",
+  "story": "A bécsi szülészeten Semmelweis észrevette, hogy az orvosok kezén át terjedő „hullarészecskék” okozzák a gyermekágyi lázat. A klóros kézfertőtlenítés bevezetése után a halálozás az osztályán néhány százalékra esett. Kortársai nagyrészt elutasították, a mikrobák szerepét csak később, Pasteur és Koch munkája tisztázta.",
+  "today": [
+   "Kórházi higiénia, sebészi kézfertőtlenítés",
+   "A fertőzések megelőzésének alapja"
+  ],
+  "scientists": [
+   "ignac-semmelweis"
+  ],
+  "theories": [
+   "csiraelmelet"
+  ]
+ },
+ {
+  "id": "tuberkulozis-bacilus",
+  "title": "A tuberkulózis kórokozójának azonosítása",
+  "kind": "felfedezés",
+  "field": "orvostudomany",
+  "year": "1882",
+  "sortYear": 1882,
+  "summary": "Robert Koch kimutatta, hogy a tbc-t egy baktérium okozza.",
+  "story": "Koch 1882-ben azonosította a Mycobacterium tuberculosist, és szabályokat dolgozott ki arra, hogyan lehet egy kórokozó és egy betegség kapcsolatát bizonyítani (Koch-posztulátumok). Munkájáért 1905-ben Nobel-díjat kapott.",
+  "today": [
+   "Fertőző betegségek diagnosztikája",
+   "Mikrobiológiai laboratóriumi módszerek"
+  ],
+  "scientists": [
+   "robert-koch"
+  ],
+  "theories": [
+   "csiraelmelet"
+  ]
+ },
+ {
+  "id": "szalvarzan",
+  "title": "A Salvarsan, az első kemoterápiás gyógyszer",
+  "kind": "találmány",
+  "field": "orvostudomany",
+  "year": "1909",
+  "sortYear": 1909,
+  "summary": "Paul Ehrlich célzottan fertőzést okozó mikrobák ellen ható vegyületet fejlesztett.",
+  "story": "Ehrlich „mágikus golyó” elképzelése szerint létezniük kell olyan anyagoknak, amelyek a kórokozót támadják, a beteget nem. A 606. kísérleti vegyülete, a Salvarsan a szifilisz kezelésében hozott áttörést, és megalapozta a modern gyógyszerkutatást.",
+  "today": [
+   "A célzott gyógyszerfejlesztés elve"
+  ],
+  "scientists": [
+   "paul-ehrlich"
+  ],
+  "theories": []
+ },
+ {
+  "id": "gyermekbenulas-oltas",
+  "title": "A gyermekbénulás elleni vakcina",
+  "kind": "találmány",
+  "field": "orvostudomany",
+  "year": "1955",
+  "sortYear": 1955,
+  "summary": "Jonas Salk inaktivált vírust tartalmazó oltása a járvány megfékezésének kulcsa volt.",
+  "story": "Az 1950-es évek elején a gyermekbénulás (polio) a világ számos részén rettegett betegség volt. Salk oltását 1954-ben hatalmas, milliós nagyságrendű próbán tesztelték, 1955-ben pedig bejelentették a sikerét. Később Albert Sabin szájon át adható oltása segített tovább.",
+  "today": [
+   "A polio szinte teljes visszaszorítása a világon"
+  ],
+  "scientists": [
+   "jonas-salk"
+  ],
+  "theories": [
+   "csiraelmelet"
+  ]
+ },
+ {
+  "id": "mrna-vakcina",
+  "title": "Az mRNS-alapú vakcinák",
+  "kind": "találmány",
+  "field": "orvostudomany",
+  "year": "2005–2020",
+  "sortYear": 2005,
+  "summary": "A módosított mRNS megtanítja a sejteket, hogyan hozzanak létre egy ártalmatlan kórokozó-fehérjét, így indul be az immunválasz.",
+  "story": "Karikó Katalin és Drew Weissman 2005-ben megmutatta, hogy bizonyos módosított építőelemek (nukleozidok) csökkentik az mRNS kiváltotta gyulladásos reakciót, így az mRNS gyógyszerként használható. Erre épültek a COVID–19 elleni vakcinák. Karikó és Weissman 2023-ban orvosi Nobel-díjat kapott.",
+  "today": [
+   "COVID–19-vakcinák",
+   "Kutatások daganatok és más fertőzések ellen"
+  ],
+  "scientists": [
+   "katalin-kariko"
+  ],
+  "theories": [
+   "dns-kettos-helix"
+  ]
+ },
+ {
+  "id": "c-vitamin",
+  "title": "A C-vitamin izolálása",
+  "kind": "felfedezés",
+  "field": "kemia",
+  "year": "1928–1932",
+  "sortYear": 1928,
+  "summary": "Szent-Györgyi Albert izolálta a skorbut elleni anyagot, amelyet később C-vitaminnak (aszkorbinsavnak) neveztek.",
+  "story": "Szent-Györgyi Szegeden a magyar paprikából nagy mennyiségben tudta kinyerni az anyagot, így részletesen vizsgálhatóvá vált. A sejtlégzés kutatásáért 1937-ben kapott Nobel-díjat.",
+  "today": [
+   "Vitamin-kiegészítők",
+   "Skorbut megelőzése"
+  ],
+  "scientists": [
+   "albert-szent-gyorgyi"
+  ],
+  "theories": []
+ },
+ {
+  "id": "rontgen-sugarzas",
+  "title": "A röntgensugárzás",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1895",
+  "sortYear": 1895,
+  "summary": "Röntgen áthatoló, láthatatlan sugárzást fedezett fel, amellyel az emberi test belseje is láthatóvá vált.",
+  "story": "Wilhelm Röntgen 1895-ben katódsugárcsővel kísérletezve észrevette, hogy a közelben lévő festett ernyő világít. Az ismeretlen sugárzást X-sugárnak nevezte. Az első felvételen a felesége kezének csontjai látszottak. 1901-ben ő kapta az első fizikai Nobel-díjat.",
+  "today": [
+   "Orvosi képalkotás, CT",
+   "Repülőtéri átvilágítás",
+   "Kristályszerkezet-vizsgálat"
+  ],
+  "scientists": [
+   "wilhelm-rontgen"
+  ],
+  "theories": [
+   "bragg-torveny"
+  ]
+ },
+ {
+  "id": "radioaktivitas-felfedezese",
+  "title": "A rádium és a polónium felfedezése",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1898",
+  "sortYear": 1898,
+  "summary": "Marie és Pierre Curie két új, radioaktív elemet izolált.",
+  "story": "Becquerel felfedezése után Marie Curie az uránérc sugárzását vizsgálta, és arra jutott, hogy az érc a tiszta uránnál erősebben sugároz, vagyis más, ismeretlen elemet tartalmaz. Pierre-rel közösen kivonták a polóniumot és a rádiumot. Marie Curie két Nobel-díjat kapott (fizikai 1903, kémiai 1911).",
+  "today": [
+   "Sugárterápia daganatok kezelésére",
+   "Radioaktív nyomjelzés",
+   "Kormeghatározás"
+  ],
+  "scientists": [
+   "marie-curie",
+   "pierre-curie",
+   "henri-becquerel"
+  ],
+  "theories": [
+   "radioaktiv-bomlas"
+  ]
+ },
+ {
+  "id": "elektron",
+  "title": "Az elektron felfedezése",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1897",
+  "sortYear": 1897,
+  "summary": "J. J. Thomson kimutatta, hogy az atomnál kisebb, negatív töltésű részecskék léteznek.",
+  "story": "Thomson katódsugárcsöves kísérleteiben a sugarak elektromos és mágneses térben eltérültek, és a töltés–tömeg arányukból következett, hogy az atomoknál sokkal könnyebb részecskékről van szó. Ezzel megdőlt az atom oszthatatlanságának képe.",
+  "today": [
+   "Elektronika, félvezetők",
+   "Elektronmikroszkóp"
+  ],
+  "scientists": [
+   "j-j-thomson"
+  ],
+  "theories": [
+   "bohr-modell"
+  ]
+ },
+ {
+  "id": "atommag",
+  "title": "Az atommag felfedezése",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1911",
+  "sortYear": 1911,
+  "summary": "Rutherford kísérletei szerint az atom tömege és pozitív töltése egy parányi magban sűrűsödik.",
+  "story": "Rutherford irányításával Geiger és Marsden alfa-részecskéket lőtt vékony aranyfóliára, és meglepően sok részecske pattant vissza nagy szögben. Ebből Rutherford arra következtetett, hogy az atom nagy része üres, a közepén kis, sűrű mag áll.",
+  "today": [
+   "Magfizika és atomenergia",
+   "Az atomszerkezet modern képe"
+  ],
+  "scientists": [
+   "ernest-rutherford",
+   "hans-geiger"
+  ],
+  "theories": [
+   "bohr-modell"
+  ]
+ },
+ {
+  "id": "neutron",
+  "title": "A neutron felfedezése",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1932",
+  "sortYear": 1932,
+  "summary": "James Chadwick kimutatta az atommag elektromosan semleges építőkövét.",
+  "story": "A neutron elektromos töltés nélküli, ezért könnyen behatol az atommagokba, így a magreakciók fontos eszköze lett. Chadwick 1935-ben kapott érte fizikai Nobel-díjat.",
+  "today": [
+   "Atomreaktorok",
+   "Neutronos anyagvizsgálat"
+  ],
+  "scientists": [
+   "james-chadwick"
+  ],
+  "theories": [
+   "radioaktiv-bomlas"
+  ]
+ },
+ {
+  "id": "mesterseges-radioaktivitas",
+  "title": "A mesterséges radioaktivitás",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1934",
+  "sortYear": 1934,
+  "summary": "Irène Joliot-Curie és Frédéric Joliot először állított elő mesterségesen radioaktív izotópot.",
+  "story": "Alfa-részecskékkel bombázott alumíniumból radioaktív foszforizotóp keletkezett. Az eredmény megnyitotta az utat a radioizotópok laboratóriumi és orvosi előállítása előtt. 1935-ben kémiai Nobel-díjat kaptak érte.",
+  "today": [
+   "Nukleáris medicina, PET",
+   "Izotópos nyomjelzés"
+  ],
+  "scientists": [
+   "irene-joliot-curie"
+  ],
+  "theories": [
+   "radioaktiv-bomlas"
+  ]
+ },
+ {
+  "id": "radioaktiv-nyomjelzes",
+  "title": "A radioaktív nyomjelzés módszere",
+  "kind": "találmány",
+  "field": "kemia",
+  "year": "1913",
+  "sortYear": 1913,
+  "summary": "Hevesy György radioaktív izotópokkal követte az anyagok útját élő szervezetben és kémiai folyamatokban.",
+  "story": "Hevesy megmutatta, hogy a radioaktív izotóp ugyanúgy viselkedik, mint stabil változata, de a sugárzása árulkodik a helyéről. Ezt a módszert kémiai, majd élettani kutatásokban is alkalmazta. 1943-ban kémiai Nobel-díjat kapott.",
+  "today": [
+   "Orvosi diagnosztika",
+   "Környezeti és biológiai nyomkövetés"
+  ],
+  "scientists": [
+   "gyorgy-hevesy"
+  ],
+  "theories": [
+   "radioaktiv-bomlas"
+  ]
+ },
+ {
+  "id": "maghasadas",
+  "title": "A maghasadás értelmezése",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1938–1939",
+  "sortYear": 1938,
+  "summary": "Lise Meitner és Otto Frisch elméletileg magyarázta meg, hogy a neutronnal bombázott urán atommagja kettéhasad.",
+  "story": "Otto Hahn és Fritz Strassmann 1938-ban báriumot talált neutronokkal bombázott uránban. Meitner és unokaöccse, Frisch magyarázta meg, hogy az atommag két részre hasadt, és hatalmas energia szabadult fel. A hasadás a nukleáris energia alapja.",
+  "today": [
+   "Atomerőművek",
+   "Nukleáris gyógyászat"
+  ],
+  "scientists": [
+   "lise-meitner"
+  ],
+  "theories": [
+   "specialis-relativitas",
+   "radioaktiv-bomlas"
+  ]
+ },
+ {
+  "id": "atomreaktor",
+  "title": "Az első atomreaktor",
+  "kind": "találmány",
+  "field": "fizika",
+  "year": "1942",
+  "sortYear": 1942,
+  "summary": "Az első szabályozott magláncreakció Chicagóban valósult meg.",
+  "story": "Szilárd Leó 1933-ban találta ki a magláncreakció ötletét, és szabadalmaztatta is a reaktor elvét. Enrico Fermi vezetésével 1942. december 2-án a Chicago Pile-1 reaktorban sikerült fenntartani az első irányított magláncreakciót.",
+  "today": [
+   "Atomerőművek, a világ villamosenergia-termelésének egy része",
+   "Radioizotópok előállítása"
+  ],
+  "scientists": [
+   "enrico-fermi",
+   "leo-szilard",
+   "jeno-wigner"
+  ],
+  "theories": [
+   "specialis-relativitas",
+   "radioaktiv-bomlas"
+  ]
+ },
+ {
+  "id": "geiger-muller-szamlalo",
+  "title": "A Geiger–Müller-számláló",
+  "kind": "találmány",
+  "field": "fizika",
+  "year": "1928",
+  "sortYear": 1928,
+  "summary": "Egyszerű műszer, amely a sugárzás részecskéit hallható kattogássá alakítja.",
+  "story": "Hans Geiger és tanítványa, Walther Müller a korábbi számlálócső továbbfejlesztésével tette megbízhatóvá az ionizáló sugárzás mérését.",
+  "today": [
+   "Sugárvédelem és dózismérés",
+   "Ásványkutatás, környezeti sugárzásmérés"
+  ],
+  "scientists": [
+   "hans-geiger",
+   "walther-muller"
+  ],
+  "theories": [
+   "radioaktiv-bomlas"
+  ]
+ },
+ {
+  "id": "elektromagnesseg",
+  "title": "Az elektromágnesség felfedezése",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1820",
+  "sortYear": 1820,
+  "summary": "Ørsted kimutatta, hogy az elektromos áram mágneses teret hoz létre.",
+  "story": "Hans Christian Ørsted egy előadáson észrevette, hogy az áramvezető drót a közelében lévő iránytűt kitéríti. Ezzel kiderült, hogy az elektromosság és a mágnesesség összefügg, ami Ampère, majd Faraday és Maxwell munkájához vezetett.",
+  "today": [
+   "Elektromágnesek, relék, hangszórók",
+   "Az egész elektrotechnika alapja"
+  ],
+  "scientists": [
+   "hans-christian-orsted",
+   "andre-marie-ampere"
+  ],
+  "theories": [
+   "maxwell-egyenletek"
+  ]
+ },
+ {
+  "id": "voltaoszlop",
+  "title": "A Volta-oszlop, az első elem",
+  "kind": "találmány",
+  "field": "fizika",
+  "year": "1800",
+  "sortYear": 1800,
+  "summary": "Az első elektromos áramforrás, amely folyamatos áramot adott.",
+  "story": "Alessandro Volta réz- és cinklemezeket rakott egymásra sós vízbe áztatott lapokkal elválasztva. Az oszlop állandó áramot szolgáltatott, így először lehetett elektromos jelenségeket tartósan vizsgálni. Az elektromos feszültség mértékegysége, a volt, róla kapta a nevét.",
+  "today": [
+   "Elemek és akkumulátorok elődje"
+  ],
+  "scientists": [
+   "alessandro-volta"
+  ],
+  "theories": [
+   "ohm-torveny"
+  ]
+ },
+ {
+  "id": "villanymotor",
+  "title": "A villanymotor és a dinamó",
+  "kind": "találmány",
+  "field": "mernoki",
+  "year": "1821–1861",
+  "sortYear": 1828,
+  "summary": "Az elektromos energia mozgássá, a mozgás pedig elektromos energiává alakítható.",
+  "story": "Faraday 1821-ben mutatta be az első, az áram és mágnes kölcsönhatásán alapuló forgó mozgást, majd 1831-ben az elektromágneses indukciót. Jedlik Ányos 1828 körül forgó elektromágneses szerkezetet készített, amelyet a villanymotor egyik legkorábbi példájának tekintenek. Kísérletei a dinamó elvéhez is közel vittek.",
+  "today": [
+   "Elektromos járművek, háztartási gépek",
+   "Erőművi generátorok"
+  ],
+  "scientists": [
+   "michael-faraday",
+   "anyos-jedlik"
+  ],
+  "theories": [
+   "faraday-indukcio",
+   "maxwell-egyenletek"
+  ]
+ },
+ {
+  "id": "szodavizes-szifon",
+  "title": "A szódavíz",
+  "kind": "találmány",
+  "field": "kemia",
+  "year": "1820-as évek",
+  "sortYear": 1826,
+  "summary": "Jedlik Ányos szénsavas víz készítésére alkalmas eljárást dolgozott ki.",
+  "story": "A bencés tanár-tudós Győrben végzett kísérletei nyomán terjedt el a szódavíz előállítása. Az eljárás elterjedése a magyar szikvíz kultúráját alapozta meg.",
+  "today": [
+   "Szikvíz, szódagyártás"
+  ],
+  "scientists": [
+   "anyos-jedlik"
+  ],
+  "theories": []
+ },
+ {
+  "id": "izzolampa",
+  "title": "A használható izzólámpa",
+  "kind": "találmány",
+  "field": "mernoki",
+  "year": "1879",
+  "sortYear": 1879,
+  "summary": "Edison csapata hosszú élettartamú, kereskedelmi célra alkalmas izzólámpát fejlesztett ki.",
+  "story": "Izzólámpákat sok feltaláló készített Edison előtt is. Thomas Edison és munkatársai 1879-ben a szénszálas lámpa tartósságát és gyárthatóságát tökéletesítették, majd a világításhoz szükséges teljes villamos hálózatot is kiépítették (New York, 1882).",
+  "today": [
+   "Az elektromos világítás elterjedése",
+   "LED-es világítás elődje"
+  ],
+  "scientists": [
+   "thomas-edison"
+  ],
+  "theories": [
+   "ohm-torveny"
+  ]
+ },
+ {
+  "id": "valtakozo-aram",
+  "title": "A váltakozó áramú villamos rendszer",
+  "kind": "találmány",
+  "field": "mernoki",
+  "year": "1880-as évek",
+  "sortYear": 1887,
+  "summary": "A váltakozó áram transzformátorokkal nagy távolságra is gazdaságosan szállítható.",
+  "story": "Nikola Tesla 1887–88-ban kifejlesztette a többfázisú váltakozó áramú indukciós motort és a hozzá tartozó rendszert. A váltakozó áram hálózatai a Déri–Bláthy–Zipernowsky-féle transzformátor (1885) és Westinghouse üzleti vállalkozásai nyomán terjedtek el, így lett a modern áramszolgáltatás alapja.",
+  "today": [
+   "Az áramhálózat, a távvezetékek",
+   "Villanymotorok az iparban"
+  ],
+  "scientists": [
+   "nikola-tesla",
+   "thomas-edison"
+  ],
+  "theories": [
+   "faraday-indukcio",
+   "maxwell-egyenletek"
+  ]
+ },
+ {
+  "id": "elektromagneses-hullamok",
+  "title": "Az elektromágneses hullámok kimutatása",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1887",
+  "sortYear": 1887,
+  "summary": "Hertz kísérletileg igazolta Maxwell elméletét: az elektromágneses hullámok léteznek.",
+  "story": "Heinrich Hertz szikrakisüléssel rádióhullámokat keltett és észlelt, megmutatta, hogy a fény sebességével terjednek, és visszaverődnek, elhajlanak, mint a fény. A hertz a frekvencia mértékegysége.",
+  "today": [
+   "A rádiózás, a mobilhálózat és a Wi-Fi alapja"
+  ],
+  "scientists": [
+   "heinrich-hertz",
+   "james-clerk-maxwell"
+  ],
+  "theories": [
+   "maxwell-egyenletek"
+  ]
+ },
+ {
+  "id": "radio",
+  "title": "A vezeték nélküli távíró és a rádió",
+  "kind": "találmány",
+  "field": "mernoki",
+  "year": "1895–1901",
+  "sortYear": 1895,
+  "summary": "Marconi gyakorlati rádióadó–vevő rendszerrel ért el nagy távolságú vezeték nélküli kapcsolatot.",
+  "story": "Guglielmo Marconi Hertz felfedezésére építve nagyobb hatótávolságú berendezéseket fejlesztett, 1901-ben pedig az Atlanti-óceánon át továbbított jelet. Tesla, Popov és mások munkája is hozzájárult a technológiához. Marconi 1909-ben Nobel-díjat kapott.",
+  "today": [
+   "Rádió, televízió",
+   "Hajózás és repülés kommunikációja"
+  ],
+  "scientists": [
+   "guglielmo-marconi",
+   "heinrich-hertz",
+   "nikola-tesla"
+  ],
+  "theories": [
+   "maxwell-egyenletek"
+  ]
+ },
+ {
+  "id": "gozgep",
+  "title": "A modern gőzgép",
+  "kind": "találmány",
+  "field": "mernoki",
+  "year": "1769",
+  "sortYear": 1769,
+  "summary": "James Watt különálló kondenzátora jóval hatékonyabbá tette a gőzgépet.",
+  "story": "A korábbi Newcomen-gépek sok hőt vesztettek. Watt 1769-es újítása, a külön kondenzátor jelentősen csökkentette a tüzelőanyag-felhasználást, és a gép forgómozgást is adhatott. A teljesítmény mértékegysége, a watt, róla kapta a nevét.",
+  "today": [
+   "Az ipari forradalom hajtóereje",
+   "A hőerőgépek elméletének kiindulópontja"
+  ],
+  "scientists": [
+   "james-watt"
+  ],
+  "theories": [
+   "termodinamika-fotetelek"
+  ]
+ },
+ {
+  "id": "villamharito",
+  "title": "A villámhárító",
+  "kind": "találmány",
+  "field": "mernoki",
+  "year": "1752",
+  "sortYear": 1752,
+  "summary": "Benjamin Franklin ötlete: egy csúcsos fémrúd a villám áramát biztonságosan a földbe vezeti.",
+  "story": "Franklin a villámot elektromos jelenségnek tekintette, és kísérletekkel támasztotta alá. A villámhárító bevezetése jelentősen csökkentette a villámcsapás okozta tűzkárokat.",
+  "today": [
+   "Épületek, tornyok, hidak védelme"
+  ],
+  "scientists": [
+   "benjamin-franklin"
+  ],
+  "theories": [
+   "coulomb-torveny"
+  ]
+ },
+ {
+  "id": "radar-hold-echo",
+  "title": "A Hold-radarvisszhang",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1946",
+  "sortYear": 1946,
+  "summary": "Bay Zoltán csapata radarjellel mérte a Holdról visszavert visszhangot.",
+  "story": "Bay Zoltán és munkatársai Budapesten 1946-ban sikeresen észleltek radarimpulzust, amely a Holdról verődött vissza. Az amerikai kutatók ugyanebben az évben értek el hasonló eredményt. Ez volt a radarcsillagászat és az űrkommunikáció egyik úttörő kísérlete.",
+  "today": [
+   "Radarcsillagászat",
+   "Műholdas kommunikáció"
+  ],
+  "scientists": [
+   "zoltan-bay"
+  ],
+  "theories": [
+   "doppler-effektus"
+  ]
+ },
+ {
+  "id": "holografia",
+  "title": "A holográfia",
+  "kind": "találmány",
+  "field": "fizika",
+  "year": "1947",
+  "sortYear": 1947,
+  "summary": "Gábor Dénes olyan eljárást talált ki, amely a hullám amplitúdóját és fázisát is rögzíti, így térhatású kép készíthető.",
+  "story": "Gábor Dénes az elektronmikroszkópia felbontásának javítására találta ki a módszert. A gyakorlati áttörés a lézer megjelenése (1960) után jött. 1971-ben kapott Nobel-díjat.",
+  "today": [
+   "Bankjegyek és bankkártyák hologramjai",
+   "Adattárolás, optikai mérések"
+  ],
+  "scientists": [
+   "denes-gabor"
+  ],
+  "theories": [
+   "de-broglie-hullam"
+  ]
+ },
+ {
+  "id": "halloreszek",
+  "title": "A hallás mechanizmusa a belső fülben",
+  "kind": "felfedezés",
+  "field": "orvostudomany",
+  "year": "1928–1960",
+  "sortYear": 1947,
+  "summary": "Békésy György kimutatta, hogyan alakítja át a csiga a hanghullámokat idegi jelekké.",
+  "story": "Békésy bonckísérletekkel és saját műszereivel megfigyelte a csiga alaphártyájának hullámszerű mozgását különböző hangmagasságoknál. 1961-ben kapott Nobel-díjat.",
+  "today": [
+   "Hallásdiagnosztika",
+   "Cochlearis implantátumok fejlesztésének alapja"
+  ],
+  "scientists": [
+   "gyorgy-bekesy"
+  ],
+  "theories": [
+   "fourier-analizis"
+  ]
+ },
+ {
+  "id": "villamos-vontatas",
+  "title": "A váltakozó áramú villamos vontatás",
+  "kind": "találmány",
+  "field": "mernoki",
+  "year": "1930-as évek",
+  "sortYear": 1932,
+  "summary": "Kandó Kálmán a hálózati frekvenciájú váltakozó áramot használta a vasutak villamosítására.",
+  "story": "Kandó Kálmán olyan fázisváltós mozdonyt és ipari frekvenciájú rendszert tervezett, amely olcsóbbá tette a villamos vasutakat. Az elv ma a vasúti villamosítás meghatározó módszere.",
+  "today": [
+   "Villamosított vasútvonalak",
+   "Nagysebességű vonatok"
+  ],
+  "scientists": [
+   "kalman-kando"
+  ],
+  "theories": [
+   "faraday-indukcio"
+  ]
+ },
+ {
+  "id": "aerodinamika-karman",
+  "title": "Az áramlástan és a repülés tudománya",
+  "kind": "felfedezés",
+  "field": "mernoki",
+  "year": "1911–1944",
+  "sortYear": 1911,
+  "summary": "Kármán Tódor leírta az áramlásban keletkező örvénysort, és az űrkutatás úttörője lett.",
+  "story": "A Kármán-féle örvénysor a tárgyak mögött periodikusan leváló örvények sorozata, amely hidak és kémények tervezésekor is fontos. Kármán a kaliforniai Jet Propulsion Laboratory (JPL) alapítói közé tartozott.",
+  "today": [
+   "Repülőgépek és hidak tervezése",
+   "Rakétakutatás"
+  ],
+  "scientists": [
+   "todor-karman"
+  ],
+  "theories": [
+   "navier-stokes",
+   "bernoulli-egyenlet"
+  ]
+ },
+ {
+  "id": "eotvos-inga",
+  "title": "Az Eötvös-inga",
+  "kind": "találmány",
+  "field": "fizika",
+  "year": "1890-es évek",
+  "sortYear": 1890,
+  "summary": "Eötvös Loránd torziós ingája rendkívül pontosan méri a nehézségi erő apró változásait.",
+  "story": "Az Eötvös-inga a gravitációs tér változásait is érzékeli, ezért a geofizikai kutatásban hasznos. Eötvös ezzel igazolta nagy pontossággal, hogy a tehetetlen és a súlyos tömeg arányos, amit Einstein is felhasznált az általános relativitáselméletben.",
+  "today": [
+   "Olaj- és ásványkincs-kutatás",
+   "Az ekvivalencia-elv kísérleti vizsgálata"
+  ],
+  "scientists": [
+   "lorand-eotvos"
+  ],
+  "theories": [
+   "newton-gravitacio",
+   "altalanos-relativitas"
+  ]
+ },
+ {
+  "id": "teleszkop",
+  "title": "A csillagászati távcső",
+  "kind": "találmány",
+  "field": "csillagaszat",
+  "year": "1609",
+  "sortYear": 1609,
+  "summary": "Galilei a távcsövet az égboltra fordította, és ezzel megváltoztatta a világképet.",
+  "story": "A távcsövet Hollandiában találták fel 1608 körül, Galilei 1609-ben saját készítésűvel megfigyelte a Hold hegyeit, a Jupiter holdjait és a Vénusz fázisait. Ezek a megfigyelések a Kopernikuszi világkép mellett szóltak.",
+  "today": [
+   "Csillagászat, űrtávcsövek",
+   "Optikai műszerek"
+  ],
+  "scientists": [
+   "galileo-galilei",
+   "johannes-kepler"
+  ],
+  "theories": [
+   "kepler-torvenyek"
+  ]
+ },
+ {
+  "id": "mikroszkop-mikrobak",
+  "title": "A mikroszkópos mikrovilág",
+  "kind": "felfedezés",
+  "field": "biologia",
+  "year": "1670-es évek",
+  "sortYear": 1674,
+  "summary": "Leeuwenhoek elsőként látott baktériumokat és más egysejtűeket.",
+  "story": "A holland posztókereskedő saját készítésű, egyetlen lencsés mikroszkópjaival vizsgálta az esővizet, a fogkaparékot és a vért. A Royal Society-nek írt leveleiben leírta az „apró állatkákat”, amelyeket ma baktériumként és egysejtűként ismerünk.",
+  "today": [
+   "Mikrobiológia",
+   "Orvosi laboratóriumi diagnosztika"
+  ],
+  "scientists": [
+   "antonie-van-leeuwenhoek"
+  ],
+  "theories": [
+   "csiraelmelet"
+  ]
+ },
+ {
+  "id": "uranusz",
+  "title": "Az Uránusz felfedezése",
+  "kind": "felfedezés",
+  "field": "csillagaszat",
+  "year": "1781",
+  "sortYear": 1781,
+  "summary": "William Herschel elsőként talált új bolygót az ókor óta ismert öt mellé.",
+  "story": "Herschel 1781-ben saját építésű távcsövével egy különös, korongszerű égitestet fedezett fel, amelyről kiderült, hogy bolygó. Ezzel megkétszerezte a Naprendszer addig ismert méretét.",
+  "today": [
+   "A Naprendszer modern képe"
+  ],
+  "scientists": [
+   "william-herschel"
+  ],
+  "theories": [
+   "kepler-torvenyek",
+   "newton-gravitacio"
+  ]
+ },
+ {
+  "id": "halley-szuletes",
+  "title": "A Halley-üstökös visszatérésének megjóslása",
+  "kind": "felfedezés",
+  "field": "csillagaszat",
+  "year": "1705",
+  "sortYear": 1705,
+  "summary": "Edmond Halley Newton törvényeivel előre jelezte egy üstökös visszatérését.",
+  "story": "Halley rájött, hogy az 1531, 1607 és 1682 évi üstökös ugyanaz az égitest, és megjósolta, hogy 1758-ban tér vissza. Már nem érte meg, de az üstökös megjelent, látványosan igazolva Newton elméletét.",
+  "today": [
+   "Pályaszámítás az űrkutatásban",
+   "Üstökösök kutatása"
+  ],
+  "scientists": [
+   "edmond-halley",
+   "isaac-newton"
+  ],
+  "theories": [
+   "newton-gravitacio",
+   "kepler-torvenyek"
+  ]
+ },
+ {
+  "id": "pulzarok",
+  "title": "A pulzárok felfedezése",
+  "kind": "felfedezés",
+  "field": "csillagaszat",
+  "year": "1967",
+  "sortYear": 1967,
+  "summary": "Jocelyn Bell Burnell szabályos rádiójeleket észlelt, amelyek gyorsan forgó neutroncsillagoktól származnak.",
+  "story": "Bell Burnell doktoranduszként vizsgálta a rádióteleszkóp adatait, és észrevett egy szabályos, másodpercenként ismétlődő jelet. Kiderült, hogy gyorsan forgó neutroncsillagokról van szó. A fizikai Nobel-díjat 1974-ben a témavezetője, Antony Hewish kapta (Martin Ryle-lal megosztva), ami máig vitatott.",
+  "today": [
+   "Pulzáridőmérés, gravitációshullám-kutatás",
+   "A neutroncsillagok fizikája"
+  ],
+  "scientists": [
+   "jocelyn-bell-burnell"
+  ],
+  "theories": [
+   "chandrasekhar-hatar"
+  ]
+ },
+ {
+  "id": "sotet-anyag",
+  "title": "A sötét anyag megfigyelési bizonyítékai",
+  "kind": "felfedezés",
+  "field": "csillagaszat",
+  "year": "1970-es évek",
+  "sortYear": 1970,
+  "summary": "Vera Rubin galaxisok forgásának mérésével kimutatta, hogy a látható anyagnál sokkal több tömeg van jelen.",
+  "story": "Rubin és Kent Ford a spirálgalaxisok külső részeinek forgási sebességét mérte, és azt találta, hogy ez nem csökken a látható anyag eloszlása alapján várt módon. Ez a láthatatlan, „sötét” anyag egyik legerősebb bizonyítéka.",
+  "today": [
+   "A kozmológia modern modelljei"
+  ],
+  "scientists": [
+   "vera-rubin"
+  ],
+  "theories": [
+   "hubble-lemaitre",
+   "newton-gravitacio"
+  ]
+ },
+ {
+  "id": "higgs-reszecske",
+  "title": "A Higgs-bozon",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1964 (elmélet), 2012 (kimutatás)",
+  "sortYear": 1964,
+  "summary": "A Higgs-mechanizmus megmagyarázza, hogyan kapnak tömeget az elemi részecskék.",
+  "story": "Peter Higgs és mások 1964-ben leírták a mechanizmust, a megfelelő részecskét a CERN nagy hadronütköztetőjében (LHC) 2012-ben mutatták ki. Higgs és François Englert 2013-ban kapott fizikai Nobel-díjat.",
+  "today": [
+   "A részecskefizika Standard Modelljének záróköve",
+   "Fejlett részecskegyorsítók technológiái (pl. szupravezető mágnesek)"
+  ],
+  "scientists": [
+   "peter-higgs"
+  ],
+  "theories": [
+   "schrodinger-egyenlet",
+   "dirac-egyenlet"
+  ]
+ },
+ {
+  "id": "paritassertes",
+  "title": "A paritássértés kísérleti kimutatása",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1956–1957",
+  "sortYear": 1956,
+  "summary": "Chien-Shiung Wu kísérlete megmutatta, hogy a gyenge kölcsönhatás nem tükörszimmetrikus.",
+  "story": "Tsung-Dao Lee és Yang Chen-Ning elméleti ötlete nyomán Wu kobalt-60 magokkal igazolta, hogy a béta-bomlás során a természet megkülönbözteti a jobbot a baltól. Az elméleti fizikusok kaptak Nobel-díjat (1957), Wu nem, ami máig vitatott.",
+  "today": [
+   "A részecskefizika Standard Modelljének alapja"
+  ],
+  "scientists": [
+   "chien-shiung-wu",
+   "chen-ning-yang"
+  ],
+  "theories": [
+   "pauli-elv",
+   "noether-tetel"
+  ]
+ },
+ {
+  "id": "raman-effektus",
+  "title": "A Raman-szórás",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1928",
+  "sortYear": 1928,
+  "summary": "C. V. Raman megfigyelte, hogy a szóródó fény egy része eltolódott hullámhosszú lesz, mert energiát cserél az anyag molekuláival.",
+  "story": "A felfedezés a molekulák rezgéseinek vizsgálatára adott módszert, és Raman 1930-ban fizikai Nobel-díjat kapott érte.",
+  "today": [
+   "Anyagok és gyógyszerek azonosítása",
+   "Műalkotások vizsgálata"
+  ],
+  "scientists": [
+   "c-v-raman"
+  ],
+  "theories": [
+   "planck-kvantum"
+  ]
+ },
+ {
+  "id": "femtokemia",
+  "title": "A femtokémia",
+  "kind": "találmány",
+  "field": "kemia",
+  "year": "1980-as évek",
+  "sortYear": 1987,
+  "summary": "Ahmed Zewail ultragyors lézerimpulzusokkal figyelte meg a kémiai reakciók pillanatait.",
+  "story": "A femtoszekundum a másodperc ezredmilliárdod milliomod része. Zewail ilyen rövid lézerfényvillanásokkal „videóra vette” a molekulák átalakulását. 1999-ben kapott kémiai Nobel-díjat.",
+  "today": [
+   "A reakciómechanizmusok megértése",
+   "Anyagtudomány, fotokémia"
+  ],
+  "scientists": [
+   "ahmed-zewail"
+  ],
+  "theories": [
+   "schrodinger-egyenlet"
+  ]
+ },
+ {
+  "id": "spektroszkopia",
+  "title": "A színképelemzés",
+  "kind": "találmány",
+  "field": "kemia",
+  "year": "1859",
+  "sortYear": 1859,
+  "summary": "Kirchhoff és Bunsen megmutatta, hogy minden elemnek egyedi színképe van, így távolról is azonosíthatók.",
+  "story": "A két tudós együtt dolgozta ki a színképelemzés módszerét, amellyel új elemeket (cézium, rubídium) is felfedeztek. Kirchhoff a Nap színképéből meg tudta állapítani a Nap légkörének összetételét.",
+  "today": [
+   "Anyagok elemzése",
+   "Csillagok összetételének meghatározása"
+  ],
+  "scientists": [
+   "gustav-kirchhoff",
+   "robert-bunsen"
+  ],
+  "theories": [
+   "bohr-modell",
+   "planck-kvantum"
+  ]
+ },
+ {
+  "id": "oxigen",
+  "title": "Az oxigén felfedezése",
+  "kind": "felfedezés",
+  "field": "kemia",
+  "year": "1774",
+  "sortYear": 1774,
+  "summary": "Joseph Priestley izolálta a levegő égést tápláló összetevőjét, Lavoisier pedig megmagyarázta a szerepét.",
+  "story": "Priestley higany-oxid hevítésével „flogisztonmentes levegőt” állított elő. Lavoisier ismerte fel, hogy ez az égésért és a légzésért felelős elem, és oxigénnek nevezte el.",
+  "today": [
+   "Orvosi oxigénterápia",
+   "Ipari égési és vegyi folyamatok"
+  ],
+  "scientists": [
+   "joseph-priestley",
+   "antoine-lavoisier"
+  ],
+  "theories": [
+   "tomegmegmaradas"
+  ]
+ },
+ {
+  "id": "fotoszintezis-feny",
+  "title": "A fotoszintézis fényigénye",
+  "kind": "felfedezés",
+  "field": "biologia",
+  "year": "1779",
+  "sortYear": 1779,
+  "summary": "Jan Ingenhousz kimutatta, hogy a növények csak fényben „javítják meg” a levegőt.",
+  "story": "Ingenhousz kísérleteiből kiderült, hogy a zöld növényi részek fény hatására oxigént bocsátanak ki, sötétben viszont nem. Ez a fotoszintézis tudományos megismerésének kezdete.",
+  "today": [
+   "Növénytermesztés, mezőgazdaság",
+   "Klímamodellek szénciklusa"
+  ],
+  "scientists": [
+   "jan-ingenhousz"
+  ],
+  "theories": []
+ },
+ {
+  "id": "ammoniakszintezis",
+  "title": "Az ammóniaszintézis (Haber–Bosch-eljárás)",
+  "kind": "találmány",
+  "field": "kemia",
+  "year": "1909",
+  "sortYear": 1909,
+  "summary": "A levegő nitrogénjéből ammóniát lehet előállítani, ami a műtrágyagyártás alapja.",
+  "story": "Fritz Haber 1909-ben laboratóriumban megvalósította a nitrogén és hidrogén közvetlen egyesítését, Carl Bosch pedig ipari méretűvé fejlesztette. A műtrágyák nélkül a mai népességet nem lehetne élelmiszerrel ellátni, de az eljárás robbanóanyag-gyártásra is felhasználható volt, Haber pedig a vegyi fegyverek első világháborús alkalmazásában is szerepet játszott. 1918-ban kapott kémiai Nobel-díjat.",
+  "today": [
+   "Műtrágyagyártás, a világ élelmiszer-termelése",
+   "Vegyipari alapanyagok"
+  ],
+  "scientists": [
+   "fritz-haber"
+  ],
+  "theories": [
+   "termodinamika-fotetelek"
+  ]
+ },
+ {
+  "id": "dinamit",
+  "title": "A dinamit",
+  "kind": "találmány",
+  "field": "kemia",
+  "year": "1867",
+  "sortYear": 1867,
+  "summary": "Alfred Nobel a nitroglicerint biztonságosan kezelhető anyaggá szelídítette.",
+  "story": "A nitroglicerin rendkívül érzékeny volt, balesetek sokaságát okozta. Nobel kovaföldbe itatva stabil és szállítható robbanóanyagot állított elő. A vagyonából alapította a Nobel-díjat.",
+  "today": [
+   "Bányászat, alagút- és útépítés",
+   "A Nobel-díj alapja"
+  ],
+  "scientists": [
+   "alfred-nobel"
+  ],
+  "theories": []
+ },
+ {
+  "id": "verkeringes",
+  "title": "A vér körforgása",
+  "kind": "felfedezés",
+  "field": "orvostudomany",
+  "year": "1628",
+  "sortYear": 1628,
+  "summary": "William Harvey kimutatta, hogy a szív pumpál, és a vér zárt körben kering.",
+  "story": "A korábbi, Galénosztól eredő felfogás szerint a vér a májban keletkezik, és a szövetekben elfogy. Harvey méréseivel és kísérleteivel bebizonyította, hogy a szív által kipumpált vér mennyisége túl nagy ahhoz, hogy folyamatosan újratermelődjék, tehát körben kering.",
+  "today": [
+   "Keringési rendszer vizsgálata, kardiológia",
+   "Műtéti beavatkozások"
+  ],
+  "scientists": [
+   "william-harvey"
+  ],
+  "theories": []
+ },
+ {
+  "id": "neuron-doktrina",
+  "title": "A neuron-doktrina",
+  "kind": "felfedezés",
+  "field": "biologia",
+  "year": "1888–1906",
+  "sortYear": 1888,
+  "summary": "Ramón y Cajal kimutatta, hogy az idegrendszert különálló idegsejtek építik fel.",
+  "story": "Golgi festési módszerét továbbfejlesztve Cajal részletes rajzokat készített az idegsejtekről és kapcsolataikról. 1906-ban Camillo Golgival közösen kapott orvosi Nobel-díjat.",
+  "today": [
+   "Idegtudomány, agykutatás",
+   "Neurológiai betegségek megértése"
+  ],
+  "scientists": [
+   "santiago-ramon-y-cajal"
+  ],
+  "theories": []
+ },
+ {
+  "id": "ugralo-genek",
+  "title": "Az ugráló gének (transzpozonok)",
+  "kind": "felfedezés",
+  "field": "biologia",
+  "year": "1940-es évek",
+  "sortYear": 1948,
+  "summary": "Barbara McClintock kukoricán kimutatta, hogy a genom egyes darabjai helyet tudnak változtatni.",
+  "story": "McClintock a kukoricaszemek színének mintázatait vizsgálta, és azt találta, hogy bizonyos genetikai elemek mozognak a kromoszómán. Ezt sokáig nem fogadták el, de később megerősítették. 1983-ban kapott Nobel-díjat.",
+  "today": [
+   "Genomkutatás, genetika",
+   "Gének szabályozásának megértése"
+  ],
+  "scientists": [
+   "barbara-mcclintock"
+  ],
+  "theories": [
+   "mendel-oroklodes",
+   "dns-kettos-helix"
+  ]
+ },
+ {
+  "id": "binomialis-nevtan",
+  "title": "A kettős nevezéktan",
+  "kind": "találmány",
+  "field": "biologia",
+  "year": "1753",
+  "sortYear": 1753,
+  "summary": "Linné rendszere minden élőlényt egy nemzetség- és egy fajnévvel azonosít.",
+  "story": "Carl von Linné a Species Plantarum című művében következetesen alkalmazta a kétnevű rendszert (például Homo sapiens). Ez a mai biológiai rendszertan alapja.",
+  "today": [
+   "A fajok egységes tudományos elnevezése",
+   "Természetvédelmi nyilvántartások"
+  ],
+  "scientists": [
+   "carl-linnaeus"
+  ],
+  "theories": [
+   "evolucio-termeszetes-szelekcio"
+  ]
+ },
+ {
+  "id": "ichthyosaurus",
+  "title": "Az első ichthyosaurus-lelet",
+  "kind": "felfedezés",
+  "field": "foldtudomanyok",
+  "year": "1811",
+  "sortYear": 1811,
+  "summary": "Mary Anning Lyme Regis partján teljes őshüllő-csontvázat tárt fel.",
+  "story": "Mary Anning gyerekként, a bátyjával együtt találta meg az első teljes ichthyosaurus-csontvázat. Később plesiosaurus-leleteket is feltárt. Munkája hozzájárult ahhoz, hogy a tudósok elfogadták a fajok kihalását és a Föld hosszú történetét.",
+  "today": [
+   "Őslénytan",
+   "A földtörténet és az evolúció megértése"
+  ],
+  "scientists": [
+   "mary-anning"
+  ],
+  "theories": [
+   "evolucio-termeszetes-szelekcio",
+   "lemeztektonika"
+  ]
+ },
+ {
+  "id": "richter-skala",
+  "title": "A Richter-skála",
+  "kind": "találmány",
+  "field": "foldtudomanyok",
+  "year": "1935",
+  "sortYear": 1935,
+  "summary": "Charles Richter logaritmikus skálát dolgozott ki a földrengések erősségének mérésére.",
+  "story": "A skála a szeizmográf által mért kitérésből számítja ki a rengés magnitúdóját, ahol egy egységnyi növekedés tízszeres amplitúdót jelent. Ma már a pontosabb momentum-magnitúdó skálát használják, de a Richter-skála népszerűsége megmaradt.",
+  "today": [
+   "Földrengések jellemzése",
+   "Földrengés-biztonságos építkezés"
+  ],
+  "scientists": [
+   "charles-richter"
+  ],
+  "theories": [
+   "lemeztektonika"
+  ]
+ },
+ {
+  "id": "nehezeg-kutatas",
+  "title": "A Föld belső magjának felfedezése",
+  "kind": "felfedezés",
+  "field": "foldtudomanyok",
+  "year": "1936",
+  "sortYear": 1936,
+  "summary": "Inge Lehmann szeizmikus hullámokból kimutatta, hogy a Föld magjában szilárd belső mag van.",
+  "story": "A földrengéshullámok viselkedéséből Lehmann arra jutott, hogy a folyékony külső mag belsejében szilárd mag rejlik. Ez a földtudományok egyik legfontosabb eredménye.",
+  "today": [
+   "A Föld belső szerkezetének modellje",
+   "Szeizmológia"
+  ],
+  "scientists": [
+   "inge-lehmann"
+  ],
+  "theories": [
+   "lemeztektonika"
+  ]
+ },
+ {
+  "id": "neumann-architektura",
+  "title": "A tárolt programú számítógép",
+  "kind": "találmány",
+  "field": "informatika",
+  "year": "1945",
+  "sortYear": 1945,
+  "summary": "Neumann János leírta azt az elvet, amely szerint a program és az adat ugyanabban a memóriában van.",
+  "story": "A „First Draft of a Report on the EDVAC” (1945) a későbbi számítógépek közös felépítését fogalmazta meg: központi feldolgozóegység, memória, bemenet és kimenet. Az elmélet gyökerei Turing 1936-os elméleti gépéhez nyúlnak vissza.",
+  "today": [
+   "Szinte minden mai számítógép és okostelefon"
+  ],
+  "scientists": [
+   "janos-neumann",
+   "alan-turing"
+  ],
+  "theories": [
+   "turing-kiszamithatosag"
+  ]
+ },
+ {
+  "id": "analitikai-gep",
+  "title": "Az Analitikai Gép és az első program",
+  "kind": "találmány",
+  "field": "informatika",
+  "year": "1837–1843",
+  "sortYear": 1837,
+  "summary": "Babbage programozható gépet tervezett, Ada Lovelace pedig az első ismert algoritmust írta hozzá.",
+  "story": "Charles Babbage soha nem készítette el a gépet, de a terve már tartalmazott aritmetikai egységet, memóriát és lyukkártyás vezérlést. Ada Lovelace 1843-as jegyzeteiben a Bernoulli-számok kiszámítására adott algoritmust, és felvetette, hogy a gép nemcsak számokkal dolgozhat.",
+  "today": [
+   "A programozás elméleti kezdetei"
+  ],
+  "scientists": [
+   "charles-babbage",
+   "ada-lovelace"
+  ],
+  "theories": [
+   "turing-kiszamithatosag"
+  ]
+ },
+ {
+  "id": "z3-szamitogep",
+  "title": "A Z3, az első működő programvezérelt számítógép",
+  "kind": "találmány",
+  "field": "informatika",
+  "year": "1941",
+  "sortYear": 1941,
+  "summary": "Konrad Zuse Berlinben elektromechanikus, bináris számítógépet épített.",
+  "story": "A Z3 relékből épült, bináris számokkal és lebegőpontos aritmetikával dolgozott, és programvezérelt volt. A gépet a háború alatt elpusztították, de Zuse munkája önálló úttörő eredmény.",
+  "today": [
+   "A bináris, programozható számítógépek elődje"
+  ],
+  "scientists": [
+   "konrad-zuse"
+  ],
+  "theories": [
+   "turing-kiszamithatosag"
+  ]
+ },
+ {
+  "id": "forditoprogram",
+  "title": "A fordítóprogram",
+  "kind": "találmány",
+  "field": "informatika",
+  "year": "1952",
+  "sortYear": 1952,
+  "summary": "Grace Hopper kitalálta, hogy a számítógép emberhez közelebbi nyelvről gépi kódra fordíthassa a programokat.",
+  "story": "Hopper A-0 rendszere az első fordítóprogramok egyike volt. Ő vezette a COBOL nyelv kialakítását is, amelynek célja az volt, hogy az üzleti programok angolhoz közeli nyelven íródjanak.",
+  "today": [
+   "Minden magas szintű programozási nyelv"
+  ],
+  "scientists": [
+   "grace-hopper"
+  ],
+  "theories": []
+ },
+ {
+  "id": "c-es-unix",
+  "title": "A C nyelv és a Unix",
+  "kind": "találmány",
+  "field": "informatika",
+  "year": "1972–1973",
+  "sortYear": 1972,
+  "summary": "Dennis Ritchie C nyelve és a Unix operációs rendszer a modern szoftverek alapja.",
+  "story": "Ritchie a Bell Labsban Ken Thompsonnal közösen fejlesztette a Unixot, és létrehozta a C nyelvet, amelyben a Unix átírása készült. A C és leszármazottai (C++, Java stb.) máig meghatározók.",
+  "today": [
+   "Operációs rendszerek (Linux, macOS, Android magja)",
+   "Beágyazott rendszerek"
+  ],
+  "scientists": [
+   "dennis-ritchie"
+  ],
+  "theories": []
+ },
+ {
+  "id": "cpp-nyelv",
+  "title": "A C++ programozási nyelv",
+  "kind": "találmány",
+  "field": "informatika",
+  "year": "1979–1985",
+  "sortYear": 1985,
+  "summary": "Bjarne Stroustrup objektumorientált kiterjesztést adott a C nyelvhez.",
+  "story": "Stroustrup a C nyelv hatékonyságát ötvözte az absztrakciós lehetőségekkel. A C++ ma is az egyik legfontosabb nyelv a játékfejlesztésben, a böngészőkben és a nagy teljesítményű szoftverekben.",
+  "today": [
+   "Játékok, böngészők, tervezőprogramok",
+   "Nagy teljesítményű szoftverek"
+  ],
+  "scientists": [
+   "bjarne-stroustrup",
+   "dennis-ritchie"
+  ],
+  "theories": []
+ },
+ {
+  "id": "dijkstra-algoritmus",
+  "title": "A legrövidebb út algoritmusa",
+  "kind": "találmány",
+  "field": "informatika",
+  "year": "1956",
+  "sortYear": 1956,
+  "summary": "Dijkstra módszere hatékonyan megtalálja a legrövidebb utat egy hálózatban.",
+  "story": "Edsger Dijkstra állítása szerint az algoritmus egy kávézós beszélgetés közben, papír és ceruza nélkül jutott eszébe. A gráfokon működő eljárás ma is alapja számos útvonaltervezőnek.",
+  "today": [
+   "Térképes útvonaltervezők",
+   "Hálózati útválasztás (internet)"
+  ],
+  "scientists": [
+   "edsger-wybe-dijkstra"
+  ],
+  "theories": [
+   "turing-kiszamithatosag"
+  ]
+ },
+ {
+  "id": "world-wide-web",
+  "title": "A világháló (WWW)",
+  "kind": "találmány",
+  "field": "informatika",
+  "year": "1989–1991",
+  "sortYear": 1989,
+  "summary": "Tim Berners-Lee a hiperszövegek, az URL-ek és a HTTP-protokoll összekapcsolásával megalkotta a webet.",
+  "story": "A CERN-ben dolgozó Berners-Lee 1989-ben javasolta, majd 1990–91-ben megvalósította a világhálót: az első böngészőt, szervert és a HTML nyelvet. A CERN 1993-ban szabadon felhasználhatóvá tette a technológiát.",
+  "today": [
+   "Weboldalak, webalkalmazások",
+   "A mai internetes szolgáltatások nagy része"
+  ],
+  "scientists": [
+   "tim-berners-lee"
+  ],
+  "theories": [
+   "shannon-entropia"
+  ]
+ },
+ {
+  "id": "rubik-kocka",
+  "title": "A Rubik-kocka",
+  "kind": "találmány",
+  "field": "matematika",
+  "year": "1974",
+  "sortYear": 1974,
+  "summary": "Rubik Ernő a térbeli gondolkodást tanító szerkezetként építette meg az első kockát.",
+  "story": "Rubik Ernő építészprofesszorként 1974-ben készítette el az első prototípust, amelyet eredetileg oktatási eszköznek szánt. A kocka a csoportelmélet szemléletes példája is, és világszerte több száz millió darabot adtak el.",
+  "today": [
+   "Játék, versenyek",
+   "A csoportelmélet szemléltetése"
+  ],
+  "scientists": [
+   "erno-rubik"
+  ],
+  "theories": []
+ },
+ {
+  "id": "logaritmus",
+  "title": "A logaritmus",
+  "kind": "találmány",
+  "field": "matematika",
+  "year": "1614",
+  "sortYear": 1614,
+  "summary": "John Napier eljárása a szorzást összeadássá egyszerűsítette.",
+  "story": "Napier logaritmus-táblázatai csillagászoknak és hajósoknak évszázadokra megkönnyítették a számolást. A logaritmus-vonalzó a 20. századig a mérnökök fő számolóeszköze volt.",
+  "today": [
+   "Tudományos számítások, Richter-skála, decibel",
+   "Pénzügyi és statisztikai modellek"
+  ],
+  "scientists": [
+   "john-napier"
+  ],
+  "theories": [
+   "euler-azonossag"
+  ]
+ },
+ {
+  "id": "algoritmus-es-algebra",
+  "title": "Az algebra és az algoritmus fogalma",
+  "kind": "felfedezés",
+  "field": "matematika",
+  "year": "9. század",
+  "sortYear": 820,
+  "summary": "Al-Hvárizmi könyve rendszerezte az egyenletek megoldását, és nevéből lett az „algoritmus” szó.",
+  "story": "Muhammad ibn Músza al-Hvárizmi bagdadi tudós „al-dzsabr” szóból ered az algebra szavunk. Az indiai számírást is terjesztette, a neve latinosított formájából született az algoritmus kifejezés.",
+  "today": [
+   "Algebra, programozás",
+   "A tízes számrendszer és a helyiérték elterjedése"
+  ],
+  "scientists": [
+   "al-hvarizmi"
+  ],
+  "theories": []
+ },
+ {
+  "id": "fold-kerulete",
+  "title": "A Föld kerületének megmérése",
+  "kind": "felfedezés",
+  "field": "csillagaszat",
+  "year": "i. e. 240 körül",
+  "sortYear": -240,
+  "summary": "Eratoszthenész két város napárnyékának különbségéből kiszámította a Föld méretét.",
+  "story": "Eratoszthenész megfigyelte, hogy Szüénében a Nap egy napon pontosan merőlegesen süt, Alexandriában viszont a függőlegestől kb. 7,2 fokkal eltér. A két város távolságából kiszámította a Föld kerületét, amely meglepően közel esett a valós értékhez.",
+  "today": [
+   "A geodézia és térképészet története",
+   "A tudományos mérés módszerének példája"
+  ],
+  "scientists": [
+   "eratoszthenesz"
+  ],
+  "theories": []
+ },
+ {
+  "id": "optika-konyve",
+  "title": "Az Optika könyve és a látás magyarázata",
+  "kind": "felfedezés",
+  "field": "fizika",
+  "year": "1011–1021",
+  "sortYear": 1015,
+  "summary": "Ibn al-Hajszam kísérletekkel bizonyította, hogy a látás a szembe jutó fényen alapul.",
+  "story": "Az arab tudós a camera obscura vizsgálatával és tudatos kísérletezéssel rendszerezte az optikát, és megmutatta, hogy a szem a tárgyakról érkező fényt fogja fel. Módszere a tudományos kísérletezés egyik előfutára.",
+  "today": [
+   "Optika, fényképezés",
+   "A kísérletező tudományos módszer történeti gyökerei"
+  ],
+  "scientists": [
+   "ibn-al-hajszam"
+  ],
+  "theories": []
+ },
+ {
+  "id": "orvostudomany-kanonja",
+  "title": "A Canon of Medicine",
+  "kind": "felfedezés",
+  "field": "orvostudomany",
+  "year": "1025",
+  "sortYear": 1025,
+  "summary": "Ibn Szína enciklopédiája évszázadokig meghatározta az orvoslást Európában és a Közel-Keleten.",
+  "story": "Az „Orvostudomány kánonja” a görög és arab orvosi ismereteket rendszerezte, leírta a fertőző betegségek terjedését és a karantén elvét. Európai egyetemeken a 17. századig tankönyvként használták.",
+  "today": [
+   "Az orvosi tankönyvek hagyománya",
+   "A karantén és a megelőzés ősi gondolata"
+  ],
+  "scientists": [
+   "ibn-szina-avicenna"
+  ],
+  "theories": []
+ },
+ {
+  "id": "nema-tavasz",
+  "title": "A Néma tavasz és a környezetvédelem",
+  "kind": "felfedezés",
+  "field": "biologia",
+  "year": "1962",
+  "sortYear": 1962,
+  "summary": "Rachel Carson könyve a peszticidek hatását leleplezve elindította a modern környezetvédő mozgalmat.",
+  "story": "A „Silent Spring” a DDT és más növényvédő szerek madarakra és az ökoszisztémákra gyakorolt hatását mutatta be. A könyv nyomán az Egyesült Államokban a DDT használatát később betiltották, és megszületett a környezetvédelmi hatóság.",
+  "today": [
+   "Környezetvédelmi szabályozás",
+   "A fenntarthatóság tudatossága"
+  ],
+  "scientists": [
+   "rachel-carson"
+  ],
+  "theories": [
+   "evolucio-termeszetes-szelekcio"
+  ]
+ },
+ {
+  "id": "nyomasmeres-es-gazok",
+  "title": "A gázok törvényei és az ideális gáz",
+  "kind": "felfedezés",
+  "field": "kemia",
+  "year": "1662–1811",
+  "sortYear": 1662,
+  "summary": "Boyle, Charles és Avogadro kísérletei feltárták a gázok viselkedésének szabályait.",
+  "story": "Robert Boyle megmérte, hogy állandó hőmérsékleten a gáz térfogata fordítottan arányos a nyomásával. Jacques Charles a hőmérséklet hatását vizsgálta, Avogadro pedig azt feltételezte, hogy azonos térfogatú gázokban azonos számú molekula van.",
+  "today": [
+   "Motorok, kompresszorok, hűtés",
+   "Meteorológia"
+  ],
+  "scientists": [
+   "robert-boyle",
+   "jacques-charles",
+   "amedeo-avogadro"
+  ],
+  "theories": [
+   "idealis-gaz"
+  ]
+ }
+]
